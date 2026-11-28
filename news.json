@@ -1,5 +1,5 @@
 {
-  "ts": "2026-11-28T06:59:59.427Z",
+  "ts": "2026-11-28T19:44:48.157Z",
   "lookback_days": 7,
   "generated_by": "AGRA GitHub Action",
   "sources_used": {
@@ -10,9 +10,35 @@
   "live_variables": {
     "oilPrice": 95,
     "oilStress": 45,
-    "updatedAt": "2026-11-28T06:59:59.427Z"
+    "updatedAt": "2026-11-28T19:44:48.157Z"
   },
   "items": [
+    {
+      "headline": "UN peacekeepers are preparing to leave southern Lebanon. There’s no plan for what comes next",
+      "summary": "The U.N. peacekeeping force in southern Lebanon is preparing to end a 50-year mission as tensions between Israel and Hezbollah remain high",
+      "source": "Abcnews.com",
+      "url": "https://abcnews.com/International/wireStory/peacekeepers-preparing-leave-southern-lebanon-plan-138476701",
+      "bloc": "western",
+      "date": "2026-11-27",
+      "datetime": "2026-11-27T07:23:18Z",
+      "leaders": [
+        "Mojtaba Khamenei",
+        "Donald J. Trump",
+        "Benjamin Netanyahu"
+      ],
+      "watch_terms": [
+        "Iran war ceasefire"
+      ],
+      "dimensions": [
+        "survival",
+        "impulsivity"
+      ],
+      "variable_key": "diplomaticChannels",
+      "event_type": "static_variable",
+      "escalation": 2,
+      "persian_only": false,
+      "_from": "newsapi"
+    },
     {
       "headline": "'Nowhere is safe' as civilians worldwide face rise of cheap drone warfare",
       "summary": "The use of armed drones has surged dramatically in global conflicts over the past year, turning cities and towns into dystopian landscapes where being hunted by cheap weapons is part of daily life.",
@@ -118,28 +144,80 @@
       "_from": "newsapi"
     },
     {
-      "headline": "The ‘eighth front’: Why Israel’s influence war in the US is failing",
-      "summary": "Despite quadrupling its hasbara budget, Israel is losing American hearts and minds, and its PR may be making it worse.",
-      "source": "Al Jazeera English",
-      "url": "https://www.aljazeera.com/news/2026/11/24/the-eighth-front-why-israels-influence-war-in-the-us-is-failing",
-      "bloc": "regional",
-      "date": "2026-11-24",
-      "datetime": "2026-11-24T11:30:07Z",
+      "headline": "US military disables tanker ship attempting to slip through Iran blockade on Thanksgiving Day",
+      "summary": "CENTCOM video shows a U.S. strike disabling a commercial vessel in the Gulf of Oman after it tried to evade the naval blockade of all Iranian ports.",
+      "source": "Fox News",
+      "url": "https://www.foxnews.com/world/us-military-disables-tanker-ship-attempting-slip-through-iran-blockade-thanksgiving-day",
+      "bloc": "western",
+      "date": "2026-11-27",
+      "datetime": "2026-11-27T18:48:07Z",
       "leaders": [
         "Mojtaba Khamenei",
-        "Donald J. Trump",
-        "Benjamin Netanyahu"
+        "Mohammed bin Salman",
+        "Xi Jinping"
       ],
       "watch_terms": [
-        "Iran war ceasefire"
+        "Strait of Hormuz"
       ],
       "dimensions": [
         "survival",
         "impulsivity"
       ],
-      "variable_key": "diplomaticChannels",
-      "event_type": "static_variable",
+      "variable_key": null,
+      "event_type": "leader_watch_term",
       "escalation": 2,
+      "persian_only": false,
+      "_from": "newsapi"
+    },
+    {
+      "headline": "US Military Says It Disabled Another Ship that Tried to Breach Naval Blockade on Iranian Ports",
+      "summary": "The U.S. military has disabled a merchant ship in the Gulf of Oman that was trying to run its blockade of Iranian ports, U.S. Central Command said.",
+      "source": "Military.com",
+      "url": "https://www.military.com/us-military-says-it-disabled-another-ship-that-tried-to-breach-naval-blockade-on-iranian-ports",
+      "bloc": "western",
+      "date": "2026-11-27",
+      "datetime": "2026-11-27T18:15:16Z",
+      "leaders": [
+        "Mojtaba Khamenei",
+        "Mohammed bin Salman",
+        "Xi Jinping"
+      ],
+      "watch_terms": [
+        "Strait of Hormuz"
+      ],
+      "dimensions": [
+        "survival",
+        "impulsivity"
+      ],
+      "variable_key": null,
+      "event_type": "leader_watch_term",
+      "escalation": 2,
+      "persian_only": false,
+      "_from": "newsapi"
+    },
+    {
+      "headline": "U.S. strikes another merchant ship as its blockade of Iranian ports continues",
+      "summary": "WASHINGTON (AP) — The U.S. military has disabled a merchant ship in the Gulf of Oman that was trying to run its blockade of Iranian ports, U.S. Central Command said Friday.\n A military aircraft fired “precision munitions” at the stern of the Palau-flagged M/V…",
+      "source": "Yahoo Entertainment",
+      "url": "https://www.yahoo.com/news/us/articles/us-military-says-disabled-another-172316006.html",
+      "bloc": "western",
+      "date": "2026-11-27",
+      "datetime": "2026-11-27T17:23:16Z",
+      "leaders": [
+        "Mojtaba Khamenei",
+        "Mohammed bin Salman",
+        "Xi Jinping"
+      ],
+      "watch_terms": [
+        "Strait of Hormuz"
+      ],
+      "dimensions": [
+        "survival",
+        "impulsivity"
+      ],
+      "variable_key": null,
+      "event_type": "leader_watch_term",
+      "escalation": 3,
       "persian_only": false,
       "_from": "newsapi"
     },
@@ -192,84 +270,6 @@
       "variable_key": null,
       "event_type": "leader_watch_term",
       "escalation": 3,
-      "persian_only": false,
-      "_from": "newsapi"
-    },
-    {
-      "headline": "Iran says three tankers hit mines in Hormuz despite U.S. escort, as Treasury widens sanctions",
-      "summary": "Iran said three oil tankers caught fire after hitting naval mines in the Strait of Hormuz, as the U.S. escalates sanctions aimed at cutting off Tehran's financial lifelines.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/11/24/iran-trump-hormuz-crude-.html",
-      "bloc": "western",
-      "date": "2026-11-24",
-      "datetime": "2026-11-24T05:05:08Z",
-      "leaders": [
-        "Mojtaba Khamenei",
-        "Mohammed bin Salman",
-        "Xi Jinping"
-      ],
-      "watch_terms": [
-        "Strait of Hormuz"
-      ],
-      "dimensions": [
-        "survival",
-        "impulsivity"
-      ],
-      "variable_key": null,
-      "event_type": "leader_watch_term",
-      "escalation": 3,
-      "persian_only": false,
-      "_from": "newsapi"
-    },
-    {
-      "headline": "Tehran demands $290 billion in compensation from US and threatens tough response to naval blockade",
-      "summary": "Iranian court rulings award damages over decades of US actions – “We will not tolerate the blockade; we will use every means at our disposal,” Iran’s Foreign Ministry warns\nThe post Tehran demands $290 billion in compensation from US and threatens tough respo…",
-      "source": "Protothema.gr",
-      "url": "https://en.protothema.gr/2026/11/23/tehran-demands-290-billion-in-compensation-from-us-and-threatens-tough-response-to-naval-blockade/",
-      "bloc": "western",
-      "date": "2026-11-23",
-      "datetime": "2026-11-23T17:53:00Z",
-      "leaders": [
-        "Mojtaba Khamenei",
-        "Mohammed bin Salman",
-        "Xi Jinping"
-      ],
-      "watch_terms": [
-        "Strait of Hormuz"
-      ],
-      "dimensions": [
-        "survival",
-        "impulsivity"
-      ],
-      "variable_key": null,
-      "event_type": "leader_watch_term",
-      "escalation": 3,
-      "persian_only": false,
-      "_from": "newsapi"
-    },
-    {
-      "headline": "Four oil tankers hit mines in Strait of Hormuz – Iran",
-      "summary": "Four oil tankers have reportedly struck mines in the Strait of Hormuz during an escalating confrontation between Iran and the US Read Full Article at RT.com",
-      "source": "Rt-english.com",
-      "url": "https://rt-english.com/news/649241-iran-hormuz-tankers-mines/",
-      "bloc": "western",
-      "date": "2026-11-23",
-      "datetime": "2026-11-23T13:31:04Z",
-      "leaders": [
-        "Mojtaba Khamenei",
-        "Mohammed bin Salman",
-        "Xi Jinping"
-      ],
-      "watch_terms": [
-        "Strait of Hormuz"
-      ],
-      "dimensions": [
-        "survival",
-        "impulsivity"
-      ],
-      "variable_key": null,
-      "event_type": "leader_watch_term",
-      "escalation": 2,
       "persian_only": false,
       "_from": "newsapi"
     },

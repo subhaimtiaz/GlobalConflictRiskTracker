@@ -1,6 +1,6 @@
 {
   "created": "2026-04-03T17:43:12.385Z",
-  "updated": "2026-11-28T06:58:54.213Z",
+  "updated": "2026-11-28T19:43:42.915Z",
   "retention_days": 30,
   "items": [
     {
@@ -5724,7 +5724,119 @@
       "_from": "newsapi",
       "first_seen": "2026-11-27T20:52:44.875Z",
       "run_id": "2026-11-27T20:52"
+    },
+    {
+      "headline": "UN peacekeepers are preparing to leave southern Lebanon. There’s no plan for what comes next",
+      "summary": "The U.N. peacekeeping force in southern Lebanon is preparing to end a 50-year mission as tensions between Israel and Hezbollah remain high",
+      "source": "Abcnews.com",
+      "url": "https://abcnews.com/International/wireStory/peacekeepers-preparing-leave-southern-lebanon-plan-138476701",
+      "bloc": "western",
+      "date": "2026-11-27",
+      "datetime": "2026-11-27T07:23:18Z",
+      "leaders": [
+        "Mojtaba Khamenei",
+        "Donald J. Trump",
+        "Benjamin Netanyahu"
+      ],
+      "watch_terms": [
+        "Iran war ceasefire"
+      ],
+      "dimensions": [
+        "survival",
+        "impulsivity"
+      ],
+      "variable_key": "diplomaticChannels",
+      "event_type": "static_variable",
+      "escalation": 2,
+      "persian_only": false,
+      "_from": "newsapi",
+      "first_seen": "2026-11-28T19:43:42.915Z",
+      "run_id": "2026-11-28T19:43"
+    },
+    {
+      "headline": "US military disables tanker ship attempting to slip through Iran blockade on Thanksgiving Day",
+      "summary": "CENTCOM video shows a U.S. strike disabling a commercial vessel in the Gulf of Oman after it tried to evade the naval blockade of all Iranian ports.",
+      "source": "Fox News",
+      "url": "https://www.foxnews.com/world/us-military-disables-tanker-ship-attempting-slip-through-iran-blockade-thanksgiving-day",
+      "bloc": "western",
+      "date": "2026-11-27",
+      "datetime": "2026-11-27T18:48:07Z",
+      "leaders": [
+        "Mojtaba Khamenei",
+        "Mohammed bin Salman",
+        "Xi Jinping"
+      ],
+      "watch_terms": [
+        "Strait of Hormuz"
+      ],
+      "dimensions": [
+        "survival",
+        "impulsivity"
+      ],
+      "variable_key": null,
+      "event_type": "leader_watch_term",
+      "escalation": 2,
+      "persian_only": false,
+      "_from": "newsapi",
+      "first_seen": "2026-11-28T19:43:42.915Z",
+      "run_id": "2026-11-28T19:43"
+    },
+    {
+      "headline": "US Military Says It Disabled Another Ship that Tried to Breach Naval Blockade on Iranian Ports",
+      "summary": "The U.S. military has disabled a merchant ship in the Gulf of Oman that was trying to run its blockade of Iranian ports, U.S. Central Command said.",
+      "source": "Military.com",
+      "url": "https://www.military.com/us-military-says-it-disabled-another-ship-that-tried-to-breach-naval-blockade-on-iranian-ports",
+      "bloc": "western",
+      "date": "2026-11-27",
+      "datetime": "2026-11-27T18:15:16Z",
+      "leaders": [
+        "Mojtaba Khamenei",
+        "Mohammed bin Salman",
+        "Xi Jinping"
+      ],
+      "watch_terms": [
+        "Strait of Hormuz"
+      ],
+      "dimensions": [
+        "survival",
+        "impulsivity"
+      ],
+      "variable_key": null,
+      "event_type": "leader_watch_term",
+      "escalation": 2,
+      "persian_only": false,
+      "_from": "newsapi",
+      "first_seen": "2026-11-28T19:43:42.915Z",
+      "run_id": "2026-11-28T19:43"
+    },
+    {
+      "headline": "U.S. strikes another merchant ship as its blockade of Iranian ports continues",
+      "summary": "WASHINGTON (AP) — The U.S. military has disabled a merchant ship in the Gulf of Oman that was trying to run its blockade of Iranian ports, U.S. Central Command said Friday.\n A military aircraft fired “precision munitions” at the stern of the Palau-flagged M/V…",
+      "source": "Yahoo Entertainment",
+      "url": "https://www.yahoo.com/news/us/articles/us-military-says-disabled-another-172316006.html",
+      "bloc": "western",
+      "date": "2026-11-27",
+      "datetime": "2026-11-27T17:23:16Z",
+      "leaders": [
+        "Mojtaba Khamenei",
+        "Mohammed bin Salman",
+        "Xi Jinping"
+      ],
+      "watch_terms": [
+        "Strait of Hormuz"
+      ],
+      "dimensions": [
+        "survival",
+        "impulsivity"
+      ],
+      "variable_key": null,
+      "event_type": "leader_watch_term",
+      "escalation": 3,
+      "persian_only": false,
+      "_from": "newsapi",
+      "first_seen": "2026-11-28T19:43:42.915Z",
+      "run_id": "2026-11-28T19:43"
     }
   ],
-  "total_items_ever": 3992
+  "total_items_ever": 3996
 }

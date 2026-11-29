@@ -1,6 +1,6 @@
 {
   "created": "2026-04-03T17:43:12.385Z",
-  "updated": "2026-11-29T06:26:41.701Z",
+  "updated": "2026-11-29T20:08:37.632Z",
   "retention_days": 30,
   "items": [
     {
@@ -5863,7 +5863,35 @@
       "_from": "newsapi",
       "first_seen": "2026-11-29T06:26:41.701Z",
       "run_id": "2026-11-29T06:26"
+    },
+    {
+      "headline": "How a school visit fueled outrage over Israel’s intensifying campaign in southern Lebanon",
+      "summary": "An Israeli military spokesperson’s visit to a school in southern Lebanon has sparked outrage and renewed focus on Israel’s occupation and displacement of families in the region despite a fragile ceasefire.",
+      "source": "NBC News",
+      "url": "https://www.nbcnews.com/world/middle-east/school-visit-fueled-outrage-israels-intensifying-campaign-southern-leb-rcna610827",
+      "bloc": "western",
+      "date": "2026-11-28",
+      "datetime": "2026-11-28T12:00:00Z",
+      "leaders": [
+        "Mojtaba Khamenei",
+        "Donald J. Trump",
+        "Benjamin Netanyahu"
+      ],
+      "watch_terms": [
+        "Iran war ceasefire"
+      ],
+      "dimensions": [
+        "survival",
+        "impulsivity"
+      ],
+      "variable_key": "diplomaticChannels",
+      "event_type": "static_variable",
+      "escalation": 2,
+      "persian_only": false,
+      "_from": "newsapi",
+      "first_seen": "2026-11-29T20:08:37.631Z",
+      "run_id": "2026-11-29T20:08"
     }
   ],
-  "total_items_ever": 3999
+  "total_items_ever": 4000
 }

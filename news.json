@@ -1,5 +1,5 @@
 {
-  "ts": "2026-11-28T19:44:48.157Z",
+  "ts": "2026-11-29T06:27:47.048Z",
   "lookback_days": 7,
   "generated_by": "AGRA GitHub Action",
   "sources_used": {
@@ -10,7 +10,7 @@
   "live_variables": {
     "oilPrice": 95,
     "oilStress": 45,
-    "updatedAt": "2026-11-28T19:44:48.157Z"
+    "updatedAt": "2026-11-29T06:27:47.048Z"
   },
   "items": [
     {
@@ -144,6 +144,58 @@
       "_from": "newsapi"
     },
     {
+      "headline": "US military disables merchant ship accused of trying to evade Iran port blockade",
+      "summary": "WASHINGTON (AP) — The U.S. military has disabled a merchant ship in the Gulf of Oman that was trying to run its blockade of Iranian ports, U.S. Central Command said Friday in a statement. According to the statement, the military disabled the Palau-flagged M/V…",
+      "source": "WISHTV.com",
+      "url": "https://www.wishtv.com/news/international/us-military-disables-merchant-ship-accused-of-trying-to-evade-iran-port-blockade/",
+      "bloc": "western",
+      "date": "2026-11-27",
+      "datetime": "2026-11-27T23:36:17Z",
+      "leaders": [
+        "Mojtaba Khamenei",
+        "Mohammed bin Salman",
+        "Xi Jinping"
+      ],
+      "watch_terms": [
+        "Strait of Hormuz"
+      ],
+      "dimensions": [
+        "survival",
+        "impulsivity"
+      ],
+      "variable_key": null,
+      "event_type": "leader_watch_term",
+      "escalation": 2,
+      "persian_only": false,
+      "_from": "newsapi"
+    },
+    {
+      "headline": "U.S. Says Military Disabled Ship That Tried To Speed Past Blockade On Iranian Ports",
+      "summary": "The Trump administration has been weighing options on how to proceed in the long-simmering conflict with Iran.",
+      "source": "HuffPost",
+      "url": "https://www.huffpost.com/entry/us-says-military-disabled-ship-that-tried-to-speed-past-blockade-on-iranian-ports_n_6b09e23ce4b084fa2e182ef4",
+      "bloc": "western",
+      "date": "2026-11-27",
+      "datetime": "2026-11-27T20:09:01Z",
+      "leaders": [
+        "Mojtaba Khamenei",
+        "Mohammed bin Salman",
+        "Xi Jinping"
+      ],
+      "watch_terms": [
+        "Strait of Hormuz"
+      ],
+      "dimensions": [
+        "survival",
+        "impulsivity"
+      ],
+      "variable_key": null,
+      "event_type": "leader_watch_term",
+      "escalation": 2,
+      "persian_only": false,
+      "_from": "newsapi"
+    },
+    {
       "headline": "US military disables tanker ship attempting to slip through Iran blockade on Thanksgiving Day",
       "summary": "CENTCOM video shows a U.S. strike disabling a commercial vessel in the Gulf of Oman after it tried to evade the naval blockade of all Iranian ports.",
       "source": "Fox News",
@@ -203,58 +255,6 @@
       "bloc": "western",
       "date": "2026-11-27",
       "datetime": "2026-11-27T17:23:16Z",
-      "leaders": [
-        "Mojtaba Khamenei",
-        "Mohammed bin Salman",
-        "Xi Jinping"
-      ],
-      "watch_terms": [
-        "Strait of Hormuz"
-      ],
-      "dimensions": [
-        "survival",
-        "impulsivity"
-      ],
-      "variable_key": null,
-      "event_type": "leader_watch_term",
-      "escalation": 3,
-      "persian_only": false,
-      "_from": "newsapi"
-    },
-    {
-      "headline": "Four More Ships Attacked as Iran Widens Hormuz Crackdown to Tugboats",
-      "summary": "Four more commercial vessels have been attacked in and around the Strait of Hormuz, bringing the number of reported tanker strikes in the strategic waterway to 10 in a single week, as Iran expands its crackdown to maritime service providers assisting vessels …",
-      "source": "gcaptain.com",
-      "url": "https://gcaptain.com/four-more-ships-attacked-as-iran-widens-hormuz-crackdown-to-tugboats/",
-      "bloc": "western",
-      "date": "2026-11-24",
-      "datetime": "2026-11-24T18:19:57Z",
-      "leaders": [
-        "Mojtaba Khamenei",
-        "Mohammed bin Salman",
-        "Xi Jinping"
-      ],
-      "watch_terms": [
-        "Strait of Hormuz"
-      ],
-      "dimensions": [
-        "survival",
-        "impulsivity"
-      ],
-      "variable_key": null,
-      "event_type": "leader_watch_term",
-      "escalation": 3,
-      "persian_only": false,
-      "_from": "newsapi"
-    },
-    {
-      "headline": "Hormuz oil traffic is down 40 percent: Are Iran’s tanker attacks working?",
-      "summary": "Attacks on tankers have increased, impacting the flow of oil through the Strait of Hormuz.",
-      "source": "Al Jazeera English",
-      "url": "https://www.aljazeera.com/news/2026/11/24/hormuz-oil-traffic-is-down-40-percent-are-irans-tanker-attacks-working",
-      "bloc": "regional",
-      "date": "2026-11-24",
-      "datetime": "2026-11-24T13:32:24Z",
       "leaders": [
         "Mojtaba Khamenei",
         "Mohammed bin Salman",
@@ -595,6 +595,31 @@
       "_from": "newsapi"
     },
     {
+      "headline": "Zelensky’s Libya attack, Merz freezes battle in Brussels, the USAID propaganda machine exposed: RT’s top stories of the week",
+      "summary": "RT’s top stories of the last seven days included Vladimir Zelensky’s attacks in Africa and the Baltic Sea and the exposure of the USAID/Soros/big tech propaganda machine",
+      "source": "Rt-english.com",
+      "url": "https://rt-english.com/news/649427-rt-top-stories-zelensky-eu-usaid/",
+      "bloc": "western",
+      "date": "2026-11-27",
+      "datetime": "2026-11-27T20:31:46Z",
+      "leaders": [
+        "Vladimir Putin",
+        "Donald J. Trump"
+      ],
+      "watch_terms": [
+        "arms control New"
+      ],
+      "dimensions": [
+        "accountability",
+        "values"
+      ],
+      "variable_key": "armsControlArchitecture",
+      "event_type": "static_variable",
+      "escalation": 3,
+      "persian_only": false,
+      "_from": "newsapi"
+    },
+    {
       "headline": "Kanwal Sibal: No G3, no new Yalta. What the Trump-Xi-Putin summit really revealed",
       "summary": "Behind the choreography and commentary, the Shenzhen trilateral delivered more spectacle than substance Read Full Article at RT.com",
       "source": "Rt-english.com",
@@ -641,56 +666,6 @@
       "variable_key": "armsControlArchitecture",
       "event_type": "static_variable",
       "escalation": 2,
-      "persian_only": false,
-      "_from": "newsapi"
-    },
-    {
-      "headline": "The 700 Club",
-      "summary": "The idea: The United States, Russia and China should each pledge to stay at or below 700 deployed ICBMs, SLBMs and heavy bombers, the limit in the expired New START treaty. In Shenzhen on November 19, Donald Trump, Xi Jinping…",
-      "source": "Armscontrolwonk.com",
-      "url": "https://www.armscontrolwonk.com/archive/1222567/the-700-club/",
-      "bloc": "western",
-      "date": "2026-11-21",
-      "datetime": "2026-11-21T22:03:34Z",
-      "leaders": [
-        "Vladimir Putin",
-        "Donald J. Trump"
-      ],
-      "watch_terms": [
-        "arms control New"
-      ],
-      "dimensions": [
-        "accountability",
-        "values"
-      ],
-      "variable_key": "armsControlArchitecture",
-      "event_type": "static_variable",
-      "escalation": 2,
-      "persian_only": false,
-      "_from": "newsapi"
-    },
-    {
-      "headline": "10 Things to Know About the Trump, Xi and Putin Meeting: Peace Declaration, Nuclear Pledge and What's Missing",
-      "summary": "Donald Trump, Xi Jinping and Vladimir Putin held their first three-way summit in Shenzhen, issuing a broad peace declaration but announcing no concrete measures on Ukraine, Iran, arms control or trade.",
-      "source": "Ibtimes.com.au",
-      "url": "https://www.ibtimes.com.au/trump-xi-putin-peace-declaration-summit-1879085",
-      "bloc": "western",
-      "date": "2026-11-21",
-      "datetime": "2026-11-21T11:31:48Z",
-      "leaders": [
-        "Vladimir Putin",
-        "Donald J. Trump"
-      ],
-      "watch_terms": [
-        "arms control New"
-      ],
-      "dimensions": [
-        "accountability",
-        "values"
-      ],
-      "variable_key": "armsControlArchitecture",
-      "event_type": "static_variable",
-      "escalation": 4,
       "persian_only": false,
       "_from": "newsapi"
     },

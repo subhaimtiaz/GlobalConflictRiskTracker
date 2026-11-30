@@ -1,5 +1,5 @@
 {
-  "ts": "2026-11-29T20:09:42.831Z",
+  "ts": "2026-11-30T07:07:55.478Z",
   "lookback_days": 7,
   "generated_by": "AGRA GitHub Action",
   "sources_used": {
@@ -8,11 +8,37 @@
     "claude": true
   },
   "live_variables": {
-    "oilPrice": 95,
-    "oilStress": 45,
-    "updatedAt": "2026-11-29T20:09:42.831Z"
+    "oilPrice": 97,
+    "oilStress": 47,
+    "updatedAt": "2026-11-30T07:07:55.478Z"
   },
   "items": [
+    {
+      "headline": "Israel’s Coalition Gambit: Netanyahu, Eisenkot and the Limits of Political Change",
+      "summary": "Could a change of government  end the normalization of occupation, Palestinian dispossession and regional confrontation? The short answer is: No",
+      "source": "Juancole.com",
+      "url": "https://www.juancole.com/2026/11/coalition-netanyahu-political.html",
+      "bloc": "western",
+      "date": "2026-11-29",
+      "datetime": "2026-11-29T05:15:40Z",
+      "leaders": [
+        "Mojtaba Khamenei",
+        "Donald J. Trump",
+        "Benjamin Netanyahu"
+      ],
+      "watch_terms": [
+        "Iran war ceasefire"
+      ],
+      "dimensions": [
+        "survival",
+        "impulsivity"
+      ],
+      "variable_key": "diplomaticChannels",
+      "event_type": "static_variable",
+      "escalation": 2,
+      "persian_only": false,
+      "_from": "newsapi"
+    },
     {
       "headline": "How a school visit fueled outrage over Israel’s intensifying campaign in southern Lebanon",
       "summary": "An Israeli military spokesperson’s visit to a school in southern Lebanon has sparked outrage and renewed focus on Israel’s occupation and displacement of families in the region despite a fragile ceasefire.",
@@ -118,28 +144,54 @@
       "_from": "newsapi"
     },
     {
-      "headline": "Spinning Genocide",
-      "summary": "Two new books explore the chasm between rhetoric and reality in Gaza.",
-      "source": "Foreign Policy",
-      "url": "https://foreignpolicy.com/2026/11/24/israel-gaza-genocide-biden-akbar-ahmed-assal-rad/",
+      "headline": "'We have no money': Iran's president describes toll of the U.S. blockade",
+      "summary": "The U.S. naval blockade against Iran has been in place for 137 consecutive days, and Tehran said it’s been worse than major combat operations.\n\n\n\nDuring the blockade, Iran hasn’t been able to export oil, depriving the regime of its top source of revenue and f…",
+      "source": "Yahoo Entertainment",
+      "url": "https://www.yahoo.com/news/us/articles/no-money-iran-president-admits-214310010.html",
       "bloc": "western",
-      "date": "2026-11-24",
-      "datetime": "2026-11-24T15:20:55Z",
+      "date": "2026-11-28",
+      "datetime": "2026-11-28T21:43:10Z",
       "leaders": [
         "Mojtaba Khamenei",
-        "Donald J. Trump",
-        "Benjamin Netanyahu"
+        "Mohammed bin Salman",
+        "Xi Jinping"
       ],
       "watch_terms": [
-        "Iran war ceasefire"
+        "Strait of Hormuz"
       ],
       "dimensions": [
         "survival",
         "impulsivity"
       ],
-      "variable_key": "diplomaticChannels",
-      "event_type": "static_variable",
+      "variable_key": null,
+      "event_type": "leader_watch_term",
       "escalation": 2,
+      "persian_only": false,
+      "_from": "newsapi"
+    },
+    {
+      "headline": "‘We have no money.’ Iran’s president admits U.S. economic warfare is far more difficult than destruction caused by missiles",
+      "summary": "“We are engaged in a silent war that is far more difficult than one in which missiles are launched and destruction is caused.”",
+      "source": "Fortune",
+      "url": "https://fortune.com/2026/11/28/iran-economy-us-blockade-economic-warfare-rationing-food-fuel-subsidies-inflation-oil-revenue/",
+      "bloc": "western",
+      "date": "2026-11-28",
+      "datetime": "2026-11-28T21:43:10Z",
+      "leaders": [
+        "Mojtaba Khamenei",
+        "Mohammed bin Salman",
+        "Xi Jinping"
+      ],
+      "watch_terms": [
+        "Strait of Hormuz"
+      ],
+      "dimensions": [
+        "survival",
+        "impulsivity"
+      ],
+      "variable_key": null,
+      "event_type": "leader_watch_term",
+      "escalation": 3,
       "persian_only": false,
       "_from": "newsapi"
     },
@@ -218,58 +270,6 @@
       "variable_key": null,
       "event_type": "leader_watch_term",
       "escalation": 2,
-      "persian_only": false,
-      "_from": "newsapi"
-    },
-    {
-      "headline": "US Military Says It Disabled Another Ship that Tried to Breach Naval Blockade on Iranian Ports",
-      "summary": "The U.S. military has disabled a merchant ship in the Gulf of Oman that was trying to run its blockade of Iranian ports, U.S. Central Command said.",
-      "source": "Military.com",
-      "url": "https://www.military.com/us-military-says-it-disabled-another-ship-that-tried-to-breach-naval-blockade-on-iranian-ports",
-      "bloc": "western",
-      "date": "2026-11-27",
-      "datetime": "2026-11-27T18:15:16Z",
-      "leaders": [
-        "Mojtaba Khamenei",
-        "Mohammed bin Salman",
-        "Xi Jinping"
-      ],
-      "watch_terms": [
-        "Strait of Hormuz"
-      ],
-      "dimensions": [
-        "survival",
-        "impulsivity"
-      ],
-      "variable_key": null,
-      "event_type": "leader_watch_term",
-      "escalation": 2,
-      "persian_only": false,
-      "_from": "newsapi"
-    },
-    {
-      "headline": "U.S. strikes another merchant ship as its blockade of Iranian ports continues",
-      "summary": "WASHINGTON (AP) — The U.S. military has disabled a merchant ship in the Gulf of Oman that was trying to run its blockade of Iranian ports, U.S. Central Command said Friday.\n A military aircraft fired “precision munitions” at the stern of the Palau-flagged M/V…",
-      "source": "Yahoo Entertainment",
-      "url": "https://www.yahoo.com/news/us/articles/us-military-says-disabled-another-172316006.html",
-      "bloc": "western",
-      "date": "2026-11-27",
-      "datetime": "2026-11-27T17:23:16Z",
-      "leaders": [
-        "Mojtaba Khamenei",
-        "Mohammed bin Salman",
-        "Xi Jinping"
-      ],
-      "watch_terms": [
-        "Strait of Hormuz"
-      ],
-      "dimensions": [
-        "survival",
-        "impulsivity"
-      ],
-      "variable_key": null,
-      "event_type": "leader_watch_term",
-      "escalation": 3,
       "persian_only": false,
       "_from": "newsapi"
     },
@@ -355,31 +355,6 @@
       "bloc": "western",
       "date": "2026-11-24",
       "datetime": "2026-11-24T07:13:31Z",
-      "leaders": [
-        "Vladimir Putin"
-      ],
-      "watch_terms": [
-        "Putin Ukraine ceasefire"
-      ],
-      "dimensions": [
-        "survival",
-        "impulsivity",
-        "narcissism"
-      ],
-      "variable_key": null,
-      "event_type": "leader_watch_term",
-      "escalation": 2,
-      "persian_only": false,
-      "_from": "newsapi"
-    },
-    {
-      "headline": "Two summits with different implications for Ukraine war",
-      "summary": "Two summits last Thursday - one in China, the other in Germany - had very different implications for the war in Ukraine.",
-      "source": "RTE",
-      "url": "https://www.rte.ie/news/analysis-and-comment/2026/1122/1600167-comment-analysis-ukraine-summits/",
-      "bloc": "western",
-      "date": "2026-11-22",
-      "datetime": "2026-11-22T08:02:01Z",
       "leaders": [
         "Vladimir Putin"
       ],

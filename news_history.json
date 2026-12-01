@@ -1,62 +1,8 @@
 {
   "created": "2026-04-03T17:43:12.385Z",
-  "updated": "2026-11-30T07:06:50.309Z",
+  "updated": "2026-12-01T01:27:45.141Z",
   "retention_days": 30,
   "items": [
-    {
-      "headline": "Trump Was Right to Take On Iran, and Two Years of Refilling Oil Tanks Is a Bargain",
-      "summary": "On October 22, the energy analysts at Kpler reported a number that the drive-by media refused to report. The volume of Iranian crude floating outside the blockade zone had fallen to zero, down from roughly 136 million barrels when the war began in February. N…",
-      "source": "Freerepublic.com",
-      "url": "https://freerepublic.com/focus/f-chat/4401275/posts",
-      "bloc": "western",
-      "date": "2026-10-31",
-      "datetime": "2026-10-31T17:43:46Z",
-      "leaders": [
-        "Mojtaba Khamenei",
-        "Mohammed bin Salman",
-        "Xi Jinping"
-      ],
-      "watch_terms": [
-        "Strait of Hormuz"
-      ],
-      "dimensions": [
-        "survival",
-        "impulsivity"
-      ],
-      "variable_key": null,
-      "event_type": "leader_watch_term",
-      "escalation": 2,
-      "persian_only": false,
-      "_from": "newsapi",
-      "first_seen": "2026-11-01T21:50:27.407Z",
-      "run_id": "2026-11-01T21:50"
-    },
-    {
-      "headline": "Anti-corruption and party discipline: takeaways from from this week's key political meeting in Beijing",
-      "summary": "The Communist party central committee meeting was focused on discipline and fighting corruption. It comes ahead of next year when Xi is widely expected to try to secure a fourth term.",
-      "source": "NPR",
-      "url": "https://www.npr.org/2026/10/31/nx-s1-6024695/political-meeting-beijing-takeaways",
-      "bloc": "western",
-      "date": "2026-10-31",
-      "datetime": "2026-10-31T18:42:33Z",
-      "leaders": [
-        "Xi Jinping"
-      ],
-      "watch_terms": [
-        "Xi Jinping China"
-      ],
-      "dimensions": [
-        "survival",
-        "impulsivity"
-      ],
-      "variable_key": null,
-      "event_type": "leader_watch_term",
-      "escalation": 2,
-      "persian_only": false,
-      "_from": "newsapi",
-      "first_seen": "2026-11-01T21:50:27.407Z",
-      "run_id": "2026-11-01T21:50"
-    },
     {
       "headline": "The Next Minab",
       "summary": "More important than who is right in a war is who is next: the child , the family in the next building, the stranger on the next flight.",
@@ -5835,7 +5781,63 @@
       "_from": "newsapi",
       "first_seen": "2026-11-30T07:06:50.309Z",
       "run_id": "2026-11-30T07:06"
+    },
+    {
+      "headline": "Levers of influence: Methodology",
+      "summary": "Levers of influence: Methodology\nchristian.diet…\nSun, 11/29/2026 - 18:56\n\n\n 42 minutes\n \n  \r\n\nMethodological note\r\n\nThis study maps the documented presence of selected external actors across Africa, the Middle East and the Gulf and, to the extent possible, as…",
+      "source": "Europa.eu",
+      "url": "https://www.iss.europa.eu/publications/analysis/levers-influence-methodology",
+      "bloc": "western",
+      "date": "2026-11-29",
+      "datetime": "2026-11-29T17:56:39Z",
+      "leaders": [
+        "Mojtaba Khamenei",
+        "Donald J. Trump",
+        "Benjamin Netanyahu"
+      ],
+      "watch_terms": [
+        "Iran war ceasefire"
+      ],
+      "dimensions": [
+        "survival",
+        "impulsivity"
+      ],
+      "variable_key": "diplomaticChannels",
+      "event_type": "static_variable",
+      "escalation": 2,
+      "persian_only": false,
+      "_from": "newsapi",
+      "first_seen": "2026-12-01T01:27:45.141Z",
+      "run_id": "2026-12-01T01:27"
+    },
+    {
+      "headline": "'Double-tap' attacks: How Iran is making Strait of Hormuz riskier for ships",
+      "summary": "Iran has stepped up its attacks on vessels passing through the Strait of Hormuz, adopting what security experts term as a “double-tap” tactic.",
+      "source": "The Times of India",
+      "url": "https://timesofindia.indiatimes.com/world/middle-east/double-tap-attacks-how-iran-is-making-strait-of-hormuz-riskier-for-ships/articleshow/136263248.cms",
+      "bloc": "regional",
+      "date": "2026-11-29",
+      "datetime": "2026-11-29T09:08:34Z",
+      "leaders": [
+        "Mojtaba Khamenei",
+        "Mohammed bin Salman",
+        "Xi Jinping"
+      ],
+      "watch_terms": [
+        "Strait of Hormuz"
+      ],
+      "dimensions": [
+        "survival",
+        "impulsivity"
+      ],
+      "variable_key": null,
+      "event_type": "leader_watch_term",
+      "escalation": 3,
+      "persian_only": false,
+      "_from": "newsapi",
+      "first_seen": "2026-12-01T01:27:45.141Z",
+      "run_id": "2026-12-01T01:27"
     }
   ],
-  "total_items_ever": 4003
+  "total_items_ever": 4005
 }

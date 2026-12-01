@@ -1,5 +1,5 @@
 {
-  "ts": "2026-11-30T07:07:55.478Z",
+  "ts": "2026-12-01T01:28:50.389Z",
   "lookback_days": 7,
   "generated_by": "AGRA GitHub Action",
   "sources_used": {
@@ -8,11 +8,37 @@
     "claude": true
   },
   "live_variables": {
-    "oilPrice": 97,
-    "oilStress": 47,
-    "updatedAt": "2026-11-30T07:07:55.478Z"
+    "oilPrice": 91,
+    "oilStress": 38,
+    "updatedAt": "2026-12-01T01:28:50.389Z"
   },
   "items": [
+    {
+      "headline": "Levers of influence: Methodology",
+      "summary": "Levers of influence: Methodology\nchristian.diet…\nSun, 11/29/2026 - 18:56\n\n\n 42 minutes\n \n  \r\n\nMethodological note\r\n\nThis study maps the documented presence of selected external actors across Africa, the Middle East and the Gulf and, to the extent possible, as…",
+      "source": "Europa.eu",
+      "url": "https://www.iss.europa.eu/publications/analysis/levers-influence-methodology",
+      "bloc": "western",
+      "date": "2026-11-29",
+      "datetime": "2026-11-29T17:56:39Z",
+      "leaders": [
+        "Mojtaba Khamenei",
+        "Donald J. Trump",
+        "Benjamin Netanyahu"
+      ],
+      "watch_terms": [
+        "Iran war ceasefire"
+      ],
+      "dimensions": [
+        "survival",
+        "impulsivity"
+      ],
+      "variable_key": "diplomaticChannels",
+      "event_type": "static_variable",
+      "escalation": 2,
+      "persian_only": false,
+      "_from": "newsapi"
+    },
     {
       "headline": "Israel’s Coalition Gambit: Netanyahu, Eisenkot and the Limits of Political Change",
       "summary": "Could a change of government  end the normalization of occupation, Palestinian dispossession and regional confrontation? The short answer is: No",
@@ -118,27 +144,27 @@
       "_from": "newsapi"
     },
     {
-      "headline": "‘Symbolic’: Why did UK sanction Yemen’s Houthis amid attacks on Saudi?",
-      "summary": "UK sanctions Iran-backed group and its leaders, accusing them of undermining stability in the Middle East.",
-      "source": "Al Jazeera English",
-      "url": "https://www.aljazeera.com/news/2026/11/26/symbolic-why-did-uk-sanction-yemens-houthis-amid-attacks-on-saudi",
+      "headline": "'Double-tap' attacks: How Iran is making Strait of Hormuz riskier for ships",
+      "summary": "Iran has stepped up its attacks on vessels passing through the Strait of Hormuz, adopting what security experts term as a “double-tap” tactic.",
+      "source": "The Times of India",
+      "url": "https://timesofindia.indiatimes.com/world/middle-east/double-tap-attacks-how-iran-is-making-strait-of-hormuz-riskier-for-ships/articleshow/136263248.cms",
       "bloc": "regional",
-      "date": "2026-11-26",
-      "datetime": "2026-11-26T12:10:49Z",
+      "date": "2026-11-29",
+      "datetime": "2026-11-29T09:08:34Z",
       "leaders": [
         "Mojtaba Khamenei",
-        "Donald J. Trump",
-        "Benjamin Netanyahu"
+        "Mohammed bin Salman",
+        "Xi Jinping"
       ],
       "watch_terms": [
-        "Iran war ceasefire"
+        "Strait of Hormuz"
       ],
       "dimensions": [
         "survival",
         "impulsivity"
       ],
-      "variable_key": "diplomaticChannels",
-      "event_type": "static_variable",
+      "variable_key": null,
+      "event_type": "leader_watch_term",
       "escalation": 3,
       "persian_only": false,
       "_from": "newsapi"
@@ -248,56 +274,6 @@
       "_from": "newsapi"
     },
     {
-      "headline": "US military disables tanker ship attempting to slip through Iran blockade on Thanksgiving Day",
-      "summary": "CENTCOM video shows a U.S. strike disabling a commercial vessel in the Gulf of Oman after it tried to evade the naval blockade of all Iranian ports.",
-      "source": "Fox News",
-      "url": "https://www.foxnews.com/world/us-military-disables-tanker-ship-attempting-slip-through-iran-blockade-thanksgiving-day",
-      "bloc": "western",
-      "date": "2026-11-27",
-      "datetime": "2026-11-27T18:48:07Z",
-      "leaders": [
-        "Mojtaba Khamenei",
-        "Mohammed bin Salman",
-        "Xi Jinping"
-      ],
-      "watch_terms": [
-        "Strait of Hormuz"
-      ],
-      "dimensions": [
-        "survival",
-        "impulsivity"
-      ],
-      "variable_key": null,
-      "event_type": "leader_watch_term",
-      "escalation": 2,
-      "persian_only": false,
-      "_from": "newsapi"
-    },
-    {
-      "headline": "How International Law Views the Congressional Vote on the Iran War",
-      "summary": "The Nuremberg Tribunal's core judgment was that waging an aggressive, non-defensive war is \"the supreme international crime\"",
-      "source": "Juancole.com",
-      "url": "https://www.juancole.com/2026/11/international-views-congressional.html",
-      "bloc": "western",
-      "date": "2026-11-23",
-      "datetime": "2026-11-23T05:15:56Z",
-      "leaders": [
-        "Donald J. Trump"
-      ],
-      "watch_terms": [
-        "Trump Iran war"
-      ],
-      "dimensions": [
-        "accountability",
-        "impulsivity"
-      ],
-      "variable_key": null,
-      "event_type": "leader_watch_term",
-      "escalation": 2,
-      "persian_only": false,
-      "_from": "newsapi"
-    },
-    {
       "headline": "Britain tells 100,000 reservists to get ready for war - as Streeting admits regular soldiers' training was cut to save money",
       "summary": "Troops from all three wings of the Armed Forces have been written to, asking them to update their contact details and offering them the chance to join large-scale Nato war games next year.",
       "source": "Dailymail.com",
@@ -365,31 +341,6 @@
         "survival",
         "impulsivity",
         "narcissism"
-      ],
-      "variable_key": null,
-      "event_type": "leader_watch_term",
-      "escalation": 2,
-      "persian_only": false,
-      "_from": "newsapi"
-    },
-    {
-      "headline": "Kim Jong Un receives credentials from India's newly appointed envoy to North Korea",
-      "summary": "North Korean leader Kim Jong Un on Sunday received the credentials of India's newly appointed ambassador to the Democratic People's Republic of Korea",
-      "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/world/rest-of-world/kim-jong-un-receives-credentials-from-indias-newly-appointed-envoy-to-north-korea/articleshow/136104681.cms",
-      "bloc": "regional",
-      "date": "2026-11-23",
-      "datetime": "2026-11-23T13:33:37Z",
-      "leaders": [
-        "Kim Jong-un"
-      ],
-      "watch_terms": [
-        "Kim Jong-un North"
-      ],
-      "dimensions": [
-        "impulsivity",
-        "narcissism",
-        "survival"
       ],
       "variable_key": null,
       "event_type": "leader_watch_term",
@@ -470,54 +421,6 @@
       "_from": "newsapi"
     },
     {
-      "headline": "After Japan's APEC snub, what's next for its China ties?",
-      "summary": "Japan has long-running concerns over Chinese military expansionism, and Beijing has bristled over Sanae Takaichi's comments on Taiwan. The frosty ties were on full display at last week's APEC summit.",
-      "source": "DW (English)",
-      "url": "https://www.dw.com/en/after-japans-apec-snub-whats-next-for-its-china-ties/a-80020823",
-      "bloc": "western",
-      "date": "2026-11-23",
-      "datetime": "2026-11-23T13:33:00Z",
-      "leaders": [
-        "Xi Jinping"
-      ],
-      "watch_terms": [
-        "Xi Jinping China"
-      ],
-      "dimensions": [
-        "survival",
-        "impulsivity"
-      ],
-      "variable_key": null,
-      "event_type": "leader_watch_term",
-      "escalation": 2,
-      "persian_only": false,
-      "_from": "newsapi"
-    },
-    {
-      "headline": "After Japan's APEC snub, what's ahead for China ties?",
-      "summary": "Japan has long-running concerns over Chinese military expansionism, and Beijing has bristled over Sanae Takaichi's comments on Taiwan. The frosty ties were on full display at last week's APEC summit. Japanese Prime Minister Sanae Takaichi received a cold shou…",
-      "source": "DW (English)",
-      "url": "https://www.dw.com/en/after-japans-apec-snub-whats-ahead-for-china-ties/a-80020823",
-      "bloc": "western",
-      "date": "2026-11-23",
-      "datetime": "2026-11-23T13:33:00Z",
-      "leaders": [
-        "Xi Jinping"
-      ],
-      "watch_terms": [
-        "Xi Jinping China"
-      ],
-      "dimensions": [
-        "survival",
-        "impulsivity"
-      ],
-      "variable_key": null,
-      "event_type": "leader_watch_term",
-      "escalation": 2,
-      "persian_only": false,
-      "_from": "newsapi"
-    },
-    {
       "headline": "Meeting of 28-29 October 2026",
       "summary": "The European Central Bank (ECB) is the central bank of the European Union countries which have adopted the euro. Our main task is to maintain price stability in the euro area and so preserve the purchasing power of the single currency.",
       "source": "Europa.eu",
@@ -525,32 +428,6 @@
       "bloc": "western",
       "date": "2026-11-26",
       "datetime": "2026-11-26T12:30:00Z",
-      "leaders": [
-        "Mohammed bin Salman",
-        "Mojtaba Khamenei",
-        "Donald J. Trump"
-      ],
-      "watch_terms": [
-        "oil Brent crude"
-      ],
-      "dimensions": [
-        "survival",
-        "values"
-      ],
-      "variable_key": "oilPrice",
-      "event_type": "static_variable",
-      "escalation": 2,
-      "persian_only": false,
-      "_from": "newsapi"
-    },
-    {
-      "headline": "Current price of oil as of November 23, 2026",
-      "summary": "When oil prices change, it affects your energy costs—and even the price of everyday items. Here’s why.",
-      "source": "Fortune",
-      "url": "https://fortune.com/article/price-of-oil-11-23-2026/",
-      "bloc": "western",
-      "date": "2026-11-23",
-      "datetime": "2026-11-23T13:00:00Z",
       "leaders": [
         "Mohammed bin Salman",
         "Mojtaba Khamenei",
@@ -602,31 +479,6 @@
       "bloc": "western",
       "date": "2026-11-25",
       "datetime": "2026-11-25T12:49:49Z",
-      "leaders": [
-        "Vladimir Putin",
-        "Donald J. Trump"
-      ],
-      "watch_terms": [
-        "arms control New"
-      ],
-      "dimensions": [
-        "accountability",
-        "values"
-      ],
-      "variable_key": "armsControlArchitecture",
-      "event_type": "static_variable",
-      "escalation": 2,
-      "persian_only": false,
-      "_from": "newsapi"
-    },
-    {
-      "headline": "Horror, Horror: Peace Is at Hand",
-      "summary": "On November 19, in Shenzhen, the presidents of China, Russia and the United States met together for the first time in history and issued a Declaration Toward Peace. They reaffirmed that a nuclear war cannot be won and must never be fought, agreed to a dialogu…",
-      "source": "Antiwar.com",
-      "url": "https://original.antiwar.com/jeffrey_sachs/2026/11/22/horror-horror-peace-is-at-hand/",
-      "bloc": "western",
-      "date": "2026-11-23",
-      "datetime": "2026-11-23T00:00:38Z",
       "leaders": [
         "Vladimir Putin",
         "Donald J. Trump"

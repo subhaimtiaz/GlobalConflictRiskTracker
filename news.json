@@ -1,5 +1,5 @@
 {
-  "ts": "2026-12-01T01:28:50.389Z",
+  "ts": "2026-12-02T01:42:16.201Z",
   "lookback_days": 7,
   "generated_by": "AGRA GitHub Action",
   "sources_used": {
@@ -8,11 +8,37 @@
     "claude": true
   },
   "live_variables": {
-    "oilPrice": 91,
-    "oilStress": 38,
-    "updatedAt": "2026-12-01T01:28:50.389Z"
+    "oilPrice": 95,
+    "oilStress": 44,
+    "updatedAt": "2026-12-02T01:42:16.201Z"
   },
   "items": [
+    {
+      "headline": "Israel’s Coalition Gambit: Netanyahu, Eisenkot, and the Limits of Political Change",
+      "summary": "Israel’s October 27, 2026 election produced a political deadlock, but also a significant repudiation of Benjamin Netanyahu’s governing alliance. His Likud party won 27 of 120 Knesset seats; and his far-right and ultra-Orthodox bloc secured 53 seats. Gadi Eise…",
+      "source": "Antiwar.com",
+      "url": "https://original.antiwar.com/dan_steinbock/2026/11/30/israels-coalition-gambit-netanyahu-eisenkot-and-the-limits-of-political-change/",
+      "bloc": "western",
+      "date": "2026-12-01",
+      "datetime": "2026-12-01T00:00:12Z",
+      "leaders": [
+        "Mojtaba Khamenei",
+        "Donald J. Trump",
+        "Benjamin Netanyahu"
+      ],
+      "watch_terms": [
+        "Iran war ceasefire"
+      ],
+      "dimensions": [
+        "survival",
+        "impulsivity"
+      ],
+      "variable_key": "diplomaticChannels",
+      "event_type": "static_variable",
+      "escalation": 2,
+      "persian_only": false,
+      "_from": "newsapi"
+    },
     {
       "headline": "Levers of influence: Methodology",
       "summary": "Levers of influence: Methodology\nchristian.diet…\nSun, 11/29/2026 - 18:56\n\n\n 42 minutes\n \n  \r\n\nMethodological note\r\n\nThis study maps the documented presence of selected external actors across Africa, the Middle East and the Gulf and, to the extent possible, as…",
@@ -118,28 +144,80 @@
       "_from": "newsapi"
     },
     {
-      "headline": "'Nowhere is safe' as civilians worldwide face rise of cheap drone warfare",
-      "summary": "The use of armed drones has surged dramatically in global conflicts over the past year, turning cities and towns into dystopian landscapes where being hunted by cheap weapons is part of daily life.",
-      "source": "ABC News (AU)",
-      "url": "https://www.abc.net.au/news/2026-11-27/global-drone-warfare-surge-fpv-quadcopters-ai-sudan-ukraine-gaza/107203470",
+      "headline": "5 Oil Stocks to Watch as OPEC+ Leaves 2027 Wide Open",
+      "summary": "Oil stocks are having a bad November, and it isn't because of anything the companies did. Exxon closed at a record $187.25 on Oct. 30 and was down to $160.18 by last Friday, a 14.5% drop that puts it on pace for its worst month since March 2020, according to …",
+      "source": "OilPrice.com",
+      "url": "https://oilprice.com/Energy/Energy-General/5-Oil-Stocks-to-Watch-as-OPEC-Leaves-2027-Wide-Open.html",
       "bloc": "western",
-      "date": "2026-11-26",
-      "datetime": "2026-11-26T18:00:00Z",
+      "date": "2026-11-30",
+      "datetime": "2026-11-30T16:00:00Z",
       "leaders": [
         "Mojtaba Khamenei",
-        "Donald J. Trump",
-        "Benjamin Netanyahu"
+        "Mohammed bin Salman",
+        "Xi Jinping"
       ],
       "watch_terms": [
-        "Iran war ceasefire"
+        "Strait of Hormuz"
       ],
       "dimensions": [
         "survival",
         "impulsivity"
       ],
-      "variable_key": "diplomaticChannels",
-      "event_type": "static_variable",
+      "variable_key": null,
+      "event_type": "leader_watch_term",
+      "escalation": 2,
+      "persian_only": false,
+      "_from": "newsapi"
+    },
+    {
+      "headline": "Is Iran carrying out double-tap attacks on ships passing through Hormuz?",
+      "summary": "Experts say repeated strikes are part of Iran's strategy to maximise damage and deter ships from transiting the strait.",
+      "source": "Al Jazeera English",
+      "url": "https://www.aljazeera.com/news/2026/11/30/is-iran-carrying-out-double-tap-attacks-on-ships-passing-through-hormuz",
+      "bloc": "regional",
+      "date": "2026-11-30",
+      "datetime": "2026-11-30T10:53:11Z",
+      "leaders": [
+        "Mojtaba Khamenei",
+        "Mohammed bin Salman",
+        "Xi Jinping"
+      ],
+      "watch_terms": [
+        "Strait of Hormuz"
+      ],
+      "dimensions": [
+        "survival",
+        "impulsivity"
+      ],
+      "variable_key": null,
+      "event_type": "leader_watch_term",
       "escalation": 3,
+      "persian_only": false,
+      "_from": "newsapi"
+    },
+    {
+      "headline": "IRGC Says Two Oil Tankers Struck Mines Near Strait of Hormuz, PressTV Reports",
+      "summary": "Iran’s Islamic Revolutionary Guard Corps (IRGC) said two oil tankers struck mines near the Strait of Hormuz, Iranian broadcaster PressTV reported. The report was published on Saturday, Nov. 28, according to Sputnik International‘s account of the PressTV repor…",
+      "source": "Naturalnews.com",
+      "url": "https://www.naturalnews.com/2026-11-30-irgc-says-tankers-struck-mines-strait-hormuz.html",
+      "bloc": "western",
+      "date": "2026-11-30",
+      "datetime": "2026-11-30T06:00:00Z",
+      "leaders": [
+        "Mojtaba Khamenei",
+        "Mohammed bin Salman",
+        "Xi Jinping"
+      ],
+      "watch_terms": [
+        "Strait of Hormuz"
+      ],
+      "dimensions": [
+        "survival",
+        "impulsivity"
+      ],
+      "variable_key": null,
+      "event_type": "leader_watch_term",
+      "escalation": 2,
       "persian_only": false,
       "_from": "newsapi"
     },
@@ -170,102 +248,23 @@
       "_from": "newsapi"
     },
     {
-      "headline": "'We have no money': Iran's president describes toll of the U.S. blockade",
-      "summary": "The U.S. naval blockade against Iran has been in place for 137 consecutive days, and Tehran said it’s been worse than major combat operations.\n\n\n\nDuring the blockade, Iran hasn’t been able to export oil, depriving the regime of its top source of revenue and f…",
-      "source": "Yahoo Entertainment",
-      "url": "https://www.yahoo.com/news/us/articles/no-money-iran-president-admits-214310010.html",
+      "headline": "Could Marine Le Pen break the EU?",
+      "summary": "The far-right frontrunner for the French presidency is the biggest populist challenge in the bloc’s history",
+      "source": "The Irish Times",
+      "url": "https://www.irishtimes.com/world/europe/2026/11/30/could-marine-le-pen-break-the-eu/",
       "bloc": "western",
-      "date": "2026-11-28",
-      "datetime": "2026-11-28T21:43:10Z",
+      "date": "2026-11-30",
+      "datetime": "2026-11-30T05:00:00Z",
       "leaders": [
-        "Mojtaba Khamenei",
-        "Mohammed bin Salman",
-        "Xi Jinping"
+        "Vladimir Putin"
       ],
       "watch_terms": [
-        "Strait of Hormuz"
+        "Putin Ukraine ceasefire"
       ],
       "dimensions": [
         "survival",
-        "impulsivity"
-      ],
-      "variable_key": null,
-      "event_type": "leader_watch_term",
-      "escalation": 2,
-      "persian_only": false,
-      "_from": "newsapi"
-    },
-    {
-      "headline": "‘We have no money.’ Iran’s president admits U.S. economic warfare is far more difficult than destruction caused by missiles",
-      "summary": "“We are engaged in a silent war that is far more difficult than one in which missiles are launched and destruction is caused.”",
-      "source": "Fortune",
-      "url": "https://fortune.com/2026/11/28/iran-economy-us-blockade-economic-warfare-rationing-food-fuel-subsidies-inflation-oil-revenue/",
-      "bloc": "western",
-      "date": "2026-11-28",
-      "datetime": "2026-11-28T21:43:10Z",
-      "leaders": [
-        "Mojtaba Khamenei",
-        "Mohammed bin Salman",
-        "Xi Jinping"
-      ],
-      "watch_terms": [
-        "Strait of Hormuz"
-      ],
-      "dimensions": [
-        "survival",
-        "impulsivity"
-      ],
-      "variable_key": null,
-      "event_type": "leader_watch_term",
-      "escalation": 3,
-      "persian_only": false,
-      "_from": "newsapi"
-    },
-    {
-      "headline": "US military disables merchant ship accused of trying to evade Iran port blockade",
-      "summary": "WASHINGTON (AP) — The U.S. military has disabled a merchant ship in the Gulf of Oman that was trying to run its blockade of Iranian ports, U.S. Central Command said Friday in a statement. According to the statement, the military disabled the Palau-flagged M/V…",
-      "source": "WISHTV.com",
-      "url": "https://www.wishtv.com/news/international/us-military-disables-merchant-ship-accused-of-trying-to-evade-iran-port-blockade/",
-      "bloc": "western",
-      "date": "2026-11-27",
-      "datetime": "2026-11-27T23:36:17Z",
-      "leaders": [
-        "Mojtaba Khamenei",
-        "Mohammed bin Salman",
-        "Xi Jinping"
-      ],
-      "watch_terms": [
-        "Strait of Hormuz"
-      ],
-      "dimensions": [
-        "survival",
-        "impulsivity"
-      ],
-      "variable_key": null,
-      "event_type": "leader_watch_term",
-      "escalation": 2,
-      "persian_only": false,
-      "_from": "newsapi"
-    },
-    {
-      "headline": "U.S. Says Military Disabled Ship That Tried To Speed Past Blockade On Iranian Ports",
-      "summary": "The Trump administration has been weighing options on how to proceed in the long-simmering conflict with Iran.",
-      "source": "HuffPost",
-      "url": "https://www.huffpost.com/entry/us-says-military-disabled-ship-that-tried-to-speed-past-blockade-on-iranian-ports_n_6b09e23ce4b084fa2e182ef4",
-      "bloc": "western",
-      "date": "2026-11-27",
-      "datetime": "2026-11-27T20:09:01Z",
-      "leaders": [
-        "Mojtaba Khamenei",
-        "Mohammed bin Salman",
-        "Xi Jinping"
-      ],
-      "watch_terms": [
-        "Strait of Hormuz"
-      ],
-      "dimensions": [
-        "survival",
-        "impulsivity"
+        "impulsivity",
+        "narcissism"
       ],
       "variable_key": null,
       "event_type": "leader_watch_term",
@@ -281,56 +280,6 @@
       "bloc": "western",
       "date": "2026-11-26",
       "datetime": "2026-11-26T10:48:00Z",
-      "leaders": [
-        "Vladimir Putin"
-      ],
-      "watch_terms": [
-        "Putin Ukraine ceasefire"
-      ],
-      "dimensions": [
-        "survival",
-        "impulsivity",
-        "narcissism"
-      ],
-      "variable_key": null,
-      "event_type": "leader_watch_term",
-      "escalation": 2,
-      "persian_only": false,
-      "_from": "newsapi"
-    },
-    {
-      "headline": "European leader warns Russian aggression could escalate within weeks or months",
-      "summary": "Latvian President Edgars Rinkēvičs warns Russia is escalating sabotage, arson and assassination plots against NATO countries that could worsen in weeks.",
-      "source": "Fox News",
-      "url": "https://www.foxnews.com/world/european-leader-warns-russian-aggression-could-escalate-within-weeks-months",
-      "bloc": "western",
-      "date": "2026-11-24",
-      "datetime": "2026-11-24T20:26:41Z",
-      "leaders": [
-        "Vladimir Putin"
-      ],
-      "watch_terms": [
-        "Putin Ukraine ceasefire"
-      ],
-      "dimensions": [
-        "survival",
-        "impulsivity",
-        "narcissism"
-      ],
-      "variable_key": null,
-      "event_type": "leader_watch_term",
-      "escalation": 3,
-      "persian_only": false,
-      "_from": "newsapi"
-    },
-    {
-      "headline": "Will Democrats Pour More Fuel on the Fire in Ukraine?",
-      "summary": "Why Democrats look set to do what they can to continue the war in Ukraine.",
-      "source": "Nakedcapitalism.com",
-      "url": "https://www.nakedcapitalism.com/2026/11/will-democrats-pour-more-fuel-on-the-fire-in-ukraine.html",
-      "bloc": "western",
-      "date": "2026-11-24",
-      "datetime": "2026-11-24T07:13:31Z",
       "leaders": [
         "Vladimir Putin"
       ],
@@ -373,49 +322,27 @@
       "_from": "newsapi"
     },
     {
-      "headline": "What Did Xi Jinping Get From the Shenzhen Summit?",
-      "summary": "China is looking to set the language of great-power discourse.",
-      "source": "Foreign Policy",
-      "url": "https://foreignpolicy.com/2026/11/24/china-xi-trump-shenzhen-putin-summit/",
+      "headline": "Current price of oil as of November 30, 2026",
+      "summary": "When oil prices change, it affects your energy costs—and even the price of everyday items. Here’s why.",
+      "source": "Fortune",
+      "url": "https://fortune.com/article/price-of-oil-11-30-2026/",
       "bloc": "western",
-      "date": "2026-11-24",
-      "datetime": "2026-11-24T20:42:25Z",
+      "date": "2026-11-30",
+      "datetime": "2026-11-30T13:15:00Z",
       "leaders": [
-        "Xi Jinping"
+        "Mohammed bin Salman",
+        "Mojtaba Khamenei",
+        "Donald J. Trump"
       ],
       "watch_terms": [
-        "Xi Jinping China"
+        "oil Brent crude"
       ],
       "dimensions": [
         "survival",
-        "impulsivity"
+        "values"
       ],
-      "variable_key": null,
-      "event_type": "leader_watch_term",
-      "escalation": 2,
-      "persian_only": false,
-      "_from": "newsapi"
-    },
-    {
-      "headline": "Taiwan Is the West Berlin of Our Time",
-      "summary": "The fall of the Berlin Wall cemented the U.S.-led world order. Taiwan’s fall would be its undoing. Paul Wolfowitz, former deputy secretary of defense, once told me that Taiwan is the West Berlin of today’s world—a symbol of the glittering, capitalist, democra…",
-      "source": "Freerepublic.com",
-      "url": "https://freerepublic.com/focus/f-news/4404180/posts",
-      "bloc": "western",
-      "date": "2026-11-24",
-      "datetime": "2026-11-24T19:25:00Z",
-      "leaders": [
-        "Xi Jinping"
-      ],
-      "watch_terms": [
-        "Xi Jinping China"
-      ],
-      "dimensions": [
-        "survival",
-        "impulsivity"
-      ],
-      "variable_key": null,
-      "event_type": "leader_watch_term",
+      "variable_key": "oilPrice",
+      "event_type": "static_variable",
       "escalation": 2,
       "persian_only": false,
       "_from": "newsapi"

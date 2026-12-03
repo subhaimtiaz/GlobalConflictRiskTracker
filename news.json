@@ -1,5 +1,5 @@
 {
-  "ts": "2026-12-02T01:42:16.201Z",
+  "ts": "2026-12-03T06:38:40.237Z",
   "lookback_days": 7,
   "generated_by": "AGRA GitHub Action",
   "sources_used": {
@@ -10,9 +10,35 @@
   "live_variables": {
     "oilPrice": 95,
     "oilStress": 44,
-    "updatedAt": "2026-12-02T01:42:16.201Z"
+    "updatedAt": "2026-12-03T06:38:40.237Z"
   },
   "items": [
+    {
+      "headline": "UN Rights Chief Says Israel Must Be Held to Account for ‘Crimes Against Humanity’ in Lebanon",
+      "summary": "A report released Tuesday by the top human rights agency at the United Nations issued a warning not only to Israel, which was accused of committing war crimes and crimes against humanity in its war in Lebanon this year, but also to the international community…",
+      "source": "Common Dreams",
+      "url": "https://www.commondreams.org/news/israeli-war-crimes-in-lebanon",
+      "bloc": "western",
+      "date": "2026-12-01",
+      "datetime": "2026-12-01T17:36:58Z",
+      "leaders": [
+        "Mojtaba Khamenei",
+        "Donald J. Trump",
+        "Benjamin Netanyahu"
+      ],
+      "watch_terms": [
+        "Iran war ceasefire"
+      ],
+      "dimensions": [
+        "survival",
+        "impulsivity"
+      ],
+      "variable_key": "diplomaticChannels",
+      "event_type": "static_variable",
+      "escalation": 2,
+      "persian_only": false,
+      "_from": "newsapi"
+    },
     {
       "headline": "Israel’s Coalition Gambit: Netanyahu, Eisenkot, and the Limits of Political Change",
       "summary": "Israel’s October 27, 2026 election produced a political deadlock, but also a significant repudiation of Benjamin Netanyahu’s governing alliance. His Likud party won 27 of 120 Knesset seats; and his far-right and ultra-Orthodox bloc secured 53 seats. Gadi Eise…",
@@ -118,65 +144,13 @@
       "_from": "newsapi"
     },
     {
-      "headline": "UN peacekeepers are preparing to leave southern Lebanon. There’s no plan for what comes next",
-      "summary": "The U.N. peacekeeping force in southern Lebanon is preparing to end a 50-year mission as tensions between Israel and Hezbollah remain high",
-      "source": "Abcnews.com",
-      "url": "https://abcnews.com/International/wireStory/peacekeepers-preparing-leave-southern-lebanon-plan-138476701",
-      "bloc": "western",
-      "date": "2026-11-27",
-      "datetime": "2026-11-27T07:23:18Z",
-      "leaders": [
-        "Mojtaba Khamenei",
-        "Donald J. Trump",
-        "Benjamin Netanyahu"
-      ],
-      "watch_terms": [
-        "Iran war ceasefire"
-      ],
-      "dimensions": [
-        "survival",
-        "impulsivity"
-      ],
-      "variable_key": "diplomaticChannels",
-      "event_type": "static_variable",
-      "escalation": 2,
-      "persian_only": false,
-      "_from": "newsapi"
-    },
-    {
-      "headline": "5 Oil Stocks to Watch as OPEC+ Leaves 2027 Wide Open",
-      "summary": "Oil stocks are having a bad November, and it isn't because of anything the companies did. Exxon closed at a record $187.25 on Oct. 30 and was down to $160.18 by last Friday, a 14.5% drop that puts it on pace for its worst month since March 2020, according to …",
-      "source": "OilPrice.com",
-      "url": "https://oilprice.com/Energy/Energy-General/5-Oil-Stocks-to-Watch-as-OPEC-Leaves-2027-Wide-Open.html",
-      "bloc": "western",
-      "date": "2026-11-30",
-      "datetime": "2026-11-30T16:00:00Z",
-      "leaders": [
-        "Mojtaba Khamenei",
-        "Mohammed bin Salman",
-        "Xi Jinping"
-      ],
-      "watch_terms": [
-        "Strait of Hormuz"
-      ],
-      "dimensions": [
-        "survival",
-        "impulsivity"
-      ],
-      "variable_key": null,
-      "event_type": "leader_watch_term",
-      "escalation": 2,
-      "persian_only": false,
-      "_from": "newsapi"
-    },
-    {
-      "headline": "Is Iran carrying out double-tap attacks on ships passing through Hormuz?",
-      "summary": "Experts say repeated strikes are part of Iran's strategy to maximise damage and deter ships from transiting the strait.",
+      "headline": "Iran threatens Gulf oil exports as Trump says he’s not looking for a deal",
+      "summary": "Iran's parliament speaker warns of retaliation unless the US lifts its blockade of Iranian ports.",
       "source": "Al Jazeera English",
-      "url": "https://www.aljazeera.com/news/2026/11/30/is-iran-carrying-out-double-tap-attacks-on-ships-passing-through-hormuz",
+      "url": "https://www.aljazeera.com/news/2026/12/2/iran-threatens-gulf-oil-exports-as-trump-says-hes-not-looking-for-a-deal",
       "bloc": "regional",
-      "date": "2026-11-30",
-      "datetime": "2026-11-30T10:53:11Z",
+      "date": "2026-12-02",
+      "datetime": "2026-12-02T04:44:15Z",
       "leaders": [
         "Mojtaba Khamenei",
         "Mohammed bin Salman",
@@ -196,13 +170,65 @@
       "_from": "newsapi"
     },
     {
-      "headline": "IRGC Says Two Oil Tankers Struck Mines Near Strait of Hormuz, PressTV Reports",
-      "summary": "Iran’s Islamic Revolutionary Guard Corps (IRGC) said two oil tankers struck mines near the Strait of Hormuz, Iranian broadcaster PressTV reported. The report was published on Saturday, Nov. 28, according to Sputnik International‘s account of the PressTV repor…",
-      "source": "Naturalnews.com",
-      "url": "https://www.naturalnews.com/2026-11-30-irgc-says-tankers-struck-mines-strait-hormuz.html",
+      "headline": "Oil Markets Have Become Dangerously Comfortable With Tanker Attacks",
+      "summary": "Brent slips to $95 as tanker attacks fail to rattle oil markets, with traders increasingly focused on Houthi strikes against Saudi energy infrastructure. The Oil Glut Is Looking Smaller Than Feared- Ever since the International Energy Agency (IEA) projected a…",
+      "source": "OilPrice.com",
+      "url": "https://oilprice.com/Energy/Crude-Oil/Oil-Markets-Have-Become-Dangerously-Comfortable-With-Tanker-Attacks.html",
       "bloc": "western",
-      "date": "2026-11-30",
-      "datetime": "2026-11-30T06:00:00Z",
+      "date": "2026-12-01",
+      "datetime": "2026-12-01T16:15:00Z",
+      "leaders": [
+        "Mojtaba Khamenei",
+        "Mohammed bin Salman",
+        "Xi Jinping"
+      ],
+      "watch_terms": [
+        "Strait of Hormuz"
+      ],
+      "dimensions": [
+        "survival",
+        "impulsivity"
+      ],
+      "variable_key": null,
+      "event_type": "leader_watch_term",
+      "escalation": 3,
+      "persian_only": false,
+      "_from": "newsapi"
+    },
+    {
+      "headline": "Oil Markets Shrug Off Renewed Military Escalation in the Strait of Hormuz",
+      "summary": "Recent days have seen more tit-for-tat explosions and military action in the Strait of Hormuz area. PVM Oil Associates analyst John Evans briefly explains why crude prices aren't taking off just yet, despite tankers being on fire now being a daily occurrence …",
+      "source": "OilPrice.com",
+      "url": "https://oilprice.com/Energy/Energy-General/Oil-Markets-Shrug-Off-Renewed-Military-Escalation-in-the-Strait-of-Hormuz.html",
+      "bloc": "western",
+      "date": "2026-12-01",
+      "datetime": "2026-12-01T15:00:00Z",
+      "leaders": [
+        "Mojtaba Khamenei",
+        "Mohammed bin Salman",
+        "Xi Jinping"
+      ],
+      "watch_terms": [
+        "Strait of Hormuz"
+      ],
+      "dimensions": [
+        "survival",
+        "impulsivity"
+      ],
+      "variable_key": null,
+      "event_type": "leader_watch_term",
+      "escalation": 3,
+      "persian_only": false,
+      "_from": "newsapi"
+    },
+    {
+      "headline": "Iran Says Three Tankers Hit Naval Mines Near the Strait of Hormuz",
+      "summary": "Three oil tankers struck mines while attempting to leave the Strait of Hormuz on Tuesday, causing explosions and fires, Iran’s Revolutionary Guards navy said. In a statement carried by Iranian state media, the Guards said a third oil tanker had …",
+      "source": "Insurance Journal",
+      "url": "https://www.insurancejournal.com/news/international/2026/12/01/894064.htm",
+      "bloc": "western",
+      "date": "2026-12-01",
+      "datetime": "2026-12-01T12:32:04Z",
       "leaders": [
         "Mojtaba Khamenei",
         "Mohammed bin Salman",
@@ -222,13 +248,13 @@
       "_from": "newsapi"
     },
     {
-      "headline": "'Double-tap' attacks: How Iran is making Strait of Hormuz riskier for ships",
-      "summary": "Iran has stepped up its attacks on vessels passing through the Strait of Hormuz, adopting what security experts term as a “double-tap” tactic.",
-      "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/world/middle-east/double-tap-attacks-how-iran-is-making-strait-of-hormuz-riskier-for-ships/articleshow/136263248.cms",
-      "bloc": "regional",
-      "date": "2026-11-29",
-      "datetime": "2026-11-29T09:08:34Z",
+      "headline": "Strait of Hormuz Still Choked as US Destroys Iranian Mine-Laying Drone and 17 Tankers Are Hit in One Month",
+      "summary": "Shipping through the Strait of Hormuz has fallen sharply amid US-Iran tensions, with Washington reporting safe escorted routes and Tehran warning unauthorised vessels face danger.",
+      "source": "Ibtimes.com.au",
+      "url": "https://www.ibtimes.com.au/strait-hormuz-traffic-restricted-amid-us-iran-tensions-1879647",
+      "bloc": "western",
+      "date": "2026-12-01",
+      "datetime": "2026-12-01T07:27:43Z",
       "leaders": [
         "Mojtaba Khamenei",
         "Mohammed bin Salman",
@@ -298,6 +324,31 @@
       "_from": "newsapi"
     },
     {
+      "headline": "North Korea won’t give up its nukes – the view from Beijing on Kim’s China visit (VIDEO)",
+      "summary": "North Korea won’t give up its nuclear weapons, Chinese political analyst Qinduo Xu told RT as North Korean leader Kim Jong-un and Chinese President Xi Jinping met in Beijing",
+      "source": "Rt-english.com",
+      "url": "https://rt-english.com/news/649547-north-korea-wont-give-up-nukes-political-analyst-kim-china-visit/",
+      "bloc": "western",
+      "date": "2026-12-01",
+      "datetime": "2026-12-01T18:43:41Z",
+      "leaders": [
+        "Kim Jong-un"
+      ],
+      "watch_terms": [
+        "Kim Jong-un North"
+      ],
+      "dimensions": [
+        "impulsivity",
+        "narcissism",
+        "survival"
+      ],
+      "variable_key": null,
+      "event_type": "leader_watch_term",
+      "escalation": 2,
+      "persian_only": false,
+      "_from": "newsapi"
+    },
+    {
       "headline": "United States, China & Russia Trilateral Summit:",
       "summary": "A Projection of Power, with Little Substance By Shashi P.B.B. Malla The meeting between President Donald J. Trump, Xi Jinping and Vladimir V. Putin marked the first time in history that the leaders — presidents of the United States, China and Russia – possess…",
       "source": "Peoplesreview.com.np",
@@ -317,6 +368,32 @@
       ],
       "variable_key": null,
       "event_type": "leader_watch_term",
+      "escalation": 2,
+      "persian_only": false,
+      "_from": "newsapi"
+    },
+    {
+      "headline": "Oil Surges as Middle East Risks Intensify",
+      "summary": "Brent climbed toward $95 as geopolitical risks overshadowed forecasts of oversupply.",
+      "source": "Rigzone",
+      "url": "https://www.rigzone.com/news/wire/oil_surges_as_middle_east_risks_intensify-01-dec-2026-185213-article/",
+      "bloc": "western",
+      "date": "2026-12-01",
+      "datetime": "2026-12-01T21:07:55Z",
+      "leaders": [
+        "Mohammed bin Salman",
+        "Mojtaba Khamenei",
+        "Donald J. Trump"
+      ],
+      "watch_terms": [
+        "oil Brent crude"
+      ],
+      "dimensions": [
+        "survival",
+        "values"
+      ],
+      "variable_key": "oilPrice",
+      "event_type": "static_variable",
       "escalation": 2,
       "persian_only": false,
       "_from": "newsapi"
@@ -374,6 +451,33 @@
       "_from": "newsapi"
     },
     {
+      "headline": "US no longer seeking agreement with Iran, wants end to war: Trump",
+      "summary": "The US president said Washington was pursuing a long-term resolution to the conflict, while adding that he would not object to a change in Iran's leadership",
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/world-news/us-no-longer-seeking-agreement-with-iran-wants-end-to-war-trump-126120200044_1.html",
+      "bloc": "western",
+      "date": "2026-12-02",
+      "datetime": "2026-12-02T04:18:58Z",
+      "leaders": [
+        "Kim Jong-un",
+        "Vladimir Putin",
+        "General Asim Munir"
+      ],
+      "watch_terms": [
+        "nuclear signalling threat"
+      ],
+      "dimensions": [
+        "impulsivity",
+        "survival",
+        "narcissism"
+      ],
+      "variable_key": "nuclearSignalling",
+      "event_type": "static_variable",
+      "escalation": 4,
+      "persian_only": false,
+      "_from": "newsapi"
+    },
+    {
       "headline": "Zelensky’s Libya attack, Merz freezes battle in Brussels, the USAID propaganda machine exposed: RT’s top stories of the week",
       "summary": "RT’s top stories of the last seven days included Vladimir Zelensky’s attacks in Africa and the Baltic Sea and the exposure of the USAID/Soros/big tech propaganda machine",
       "source": "Rt-english.com",
@@ -399,31 +503,6 @@
       "_from": "newsapi"
     },
     {
-      "headline": "Kanwal Sibal: No G3, no new Yalta. What the Trump-Xi-Putin summit really revealed",
-      "summary": "Behind the choreography and commentary, the Shenzhen trilateral delivered more spectacle than substance Read Full Article at RT.com",
-      "source": "Rt-english.com",
-      "url": "https://rt-english.com/india/649336-putin-xi-trump-summit-shenzhen/",
-      "bloc": "western",
-      "date": "2026-11-25",
-      "datetime": "2026-11-25T12:49:49Z",
-      "leaders": [
-        "Vladimir Putin",
-        "Donald J. Trump"
-      ],
-      "watch_terms": [
-        "arms control New"
-      ],
-      "dimensions": [
-        "accountability",
-        "values"
-      ],
-      "variable_key": "armsControlArchitecture",
-      "event_type": "static_variable",
-      "escalation": 2,
-      "persian_only": false,
-      "_from": "newsapi"
-    },
-    {
       "headline": "Ukrainian drone attack injures four, causes oil spill in southern Russia",
       "summary": "A Ukrainian drone strike has caused fires and an oil spill at a Russian refinery already shut since September following an earlier attack, its operator has said",
       "source": "Rt-english.com",
@@ -431,29 +510,6 @@
       "bloc": "western",
       "date": "2026-11-26",
       "datetime": "2026-11-26T19:38:52Z",
-      "leaders": [],
-      "watch_terms": [
-        "oil refinery port"
-      ],
-      "dimensions": [
-        "survival",
-        "impulsivity",
-        "accountability"
-      ],
-      "variable_key": null,
-      "event_type": "infrastructure_attack",
-      "escalation": 3,
-      "persian_only": false,
-      "_from": "newsapi"
-    },
-    {
-      "headline": "Oil Jumps Over 2% as Saudi Arabia Downs Drones Over Ras Tanura",
-      "summary": "Oil prices climbed on Wednesday after Yemen's Houthis claimed a strike on Saudi Arabia's Ras Tanura refinery, the kingdom's largest, and Saudi Arabia said it had shot down four drones over the site. As of 10:16 a.m. ET, Brent crude traded at $93.60 per barrel…",
-      "source": "OilPrice.com",
-      "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Jumps-Over-2-as-Saudi-Arabia-Downs-Drones-Over-Ras-Tanura.html",
-      "bloc": "western",
-      "date": "2026-11-25",
-      "datetime": "2026-11-25T15:30:00Z",
       "leaders": [],
       "watch_terms": [
         "oil refinery port"

@@ -1,5 +1,5 @@
 {
-  "ts": "2026-12-04T07:38:30.438Z",
+  "ts": "2026-12-04T20:31:38.936Z",
   "lookback_days": 7,
   "generated_by": "AGRA GitHub Action",
   "sources_used": {
@@ -8,9 +8,9 @@
     "claude": true
   },
   "live_variables": {
-    "oilPrice": 92,
-    "oilStress": 40,
-    "updatedAt": "2026-12-04T07:38:30.438Z"
+    "oilPrice": 91,
+    "oilStress": 39,
+    "updatedAt": "2026-12-04T20:31:38.936Z"
   },
   "items": [
     {
@@ -144,6 +144,58 @@
       "_from": "newsapi"
     },
     {
+      "headline": "Iran says five ships hit mines in Hormuz",
+      "summary": "Iran has reported fresh tanker blasts in the Strait of Hormuz after US President Donald Trump dismissed the need for a peace deal and vowed to maintain a naval blockade",
+      "source": "Rt-english.com",
+      "url": "https://rt-english.com/news/649653-iran-hormuz-tanker-mines-trump-peace-deal/",
+      "bloc": "western",
+      "date": "2026-12-03",
+      "datetime": "2026-12-03T14:17:11Z",
+      "leaders": [
+        "Mojtaba Khamenei",
+        "Mohammed bin Salman",
+        "Xi Jinping"
+      ],
+      "watch_terms": [
+        "Strait of Hormuz"
+      ],
+      "dimensions": [
+        "survival",
+        "impulsivity"
+      ],
+      "variable_key": null,
+      "event_type": "leader_watch_term",
+      "escalation": 2,
+      "persian_only": false,
+      "_from": "newsapi"
+    },
+    {
+      "headline": "Second tanker carrying Indian seafarers attacked in Hormuz in two days",
+      "summary": "A Liberia-flagged LNG tanker carrying Indian seafarers was attacked in the Strait of Hormuz a day after a similar incident, though all crew members are safe",
+      "source": "Rt-english.com",
+      "url": "https://rt-english.com/india/649644-india-hormuz-tanker-attacks/",
+      "bloc": "western",
+      "date": "2026-12-03",
+      "datetime": "2026-12-03T10:01:57Z",
+      "leaders": [
+        "Mojtaba Khamenei",
+        "Mohammed bin Salman",
+        "Xi Jinping"
+      ],
+      "watch_terms": [
+        "Strait of Hormuz"
+      ],
+      "dimensions": [
+        "survival",
+        "impulsivity"
+      ],
+      "variable_key": null,
+      "event_type": "leader_watch_term",
+      "escalation": 3,
+      "persian_only": false,
+      "_from": "newsapi"
+    },
+    {
       "headline": "India deploys 20 warships to protect maritime trade",
       "summary": "India has deployed 20 warships in the western Arabian Sea to protect maritime trade, escorting 33 vessels carrying oil and cargo worth over $1.7 billion",
       "source": "Rt-english.com",
@@ -218,58 +270,6 @@
       "variable_key": null,
       "event_type": "leader_watch_term",
       "escalation": 3,
-      "persian_only": false,
-      "_from": "newsapi"
-    },
-    {
-      "headline": "Oil Markets Shrug Off Renewed Military Escalation in the Strait of Hormuz",
-      "summary": "Recent days have seen more tit-for-tat explosions and military action in the Strait of Hormuz area. PVM Oil Associates analyst John Evans briefly explains why crude prices aren't taking off just yet, despite tankers being on fire now being a daily occurrence …",
-      "source": "OilPrice.com",
-      "url": "https://oilprice.com/Energy/Energy-General/Oil-Markets-Shrug-Off-Renewed-Military-Escalation-in-the-Strait-of-Hormuz.html",
-      "bloc": "western",
-      "date": "2026-12-01",
-      "datetime": "2026-12-01T15:00:00Z",
-      "leaders": [
-        "Mojtaba Khamenei",
-        "Mohammed bin Salman",
-        "Xi Jinping"
-      ],
-      "watch_terms": [
-        "Strait of Hormuz"
-      ],
-      "dimensions": [
-        "survival",
-        "impulsivity"
-      ],
-      "variable_key": null,
-      "event_type": "leader_watch_term",
-      "escalation": 3,
-      "persian_only": false,
-      "_from": "newsapi"
-    },
-    {
-      "headline": "Iran Says Three Tankers Hit Naval Mines Near the Strait of Hormuz",
-      "summary": "Three oil tankers struck mines while attempting to leave the Strait of Hormuz on Tuesday, causing explosions and fires, Iran’s Revolutionary Guards navy said. In a statement carried by Iranian state media, the Guards said a third oil tanker had …",
-      "source": "Insurance Journal",
-      "url": "https://www.insurancejournal.com/news/international/2026/12/01/894064.htm",
-      "bloc": "western",
-      "date": "2026-12-01",
-      "datetime": "2026-12-01T12:32:04Z",
-      "leaders": [
-        "Mojtaba Khamenei",
-        "Mohammed bin Salman",
-        "Xi Jinping"
-      ],
-      "watch_terms": [
-        "Strait of Hormuz"
-      ],
-      "dimensions": [
-        "survival",
-        "impulsivity"
-      ],
-      "variable_key": null,
-      "event_type": "leader_watch_term",
-      "escalation": 2,
       "persian_only": false,
       "_from": "newsapi"
     },

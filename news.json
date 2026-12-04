@@ -1,5 +1,5 @@
 {
-  "ts": "2026-12-03T06:38:40.237Z",
+  "ts": "2026-12-04T07:38:30.438Z",
   "lookback_days": 7,
   "generated_by": "AGRA GitHub Action",
   "sources_used": {
@@ -8,11 +8,89 @@
     "claude": true
   },
   "live_variables": {
-    "oilPrice": 95,
-    "oilStress": 44,
-    "updatedAt": "2026-12-03T06:38:40.237Z"
+    "oilPrice": 92,
+    "oilStress": 40,
+    "updatedAt": "2026-12-04T07:38:30.438Z"
   },
   "items": [
+    {
+      "headline": "Trump Draws the Line on Iran: Nuclear Weapons Must Be Stopped, but Regime Change Isn’t His Goal",
+      "summary": "President Donald Trump said that his war effort with Iran is “funded” through January 2027, as he criticized congressional Democrats threatening to bring a halt to the conflict, which the commander in chief said would turn a “total win” into “a loss” [1]. In …",
+      "source": "Naturalnews.com",
+      "url": "https://www.naturalnews.com/2026-12-03-trump-draws-line-iran-no-nuclear-weapons.html",
+      "bloc": "western",
+      "date": "2026-12-03",
+      "datetime": "2026-12-03T06:00:00Z",
+      "leaders": [
+        "Mojtaba Khamenei",
+        "Donald J. Trump",
+        "Benjamin Netanyahu"
+      ],
+      "watch_terms": [
+        "Iran war ceasefire"
+      ],
+      "dimensions": [
+        "survival",
+        "impulsivity"
+      ],
+      "variable_key": "diplomaticChannels",
+      "event_type": "static_variable",
+      "escalation": 4,
+      "persian_only": false,
+      "_from": "newsapi"
+    },
+    {
+      "headline": "State Dept slams UN’s ‘anti-American rhetoric’ and calls Lebanon war crimes report biased against Israel",
+      "summary": "The U.S. State Department slams a UN report claiming reasonable grounds to believe Israel committed war crimes in Lebanon, calling it biased.",
+      "source": "Fox News",
+      "url": "https://www.foxnews.com/world/state-dept-slams-uns-anti-american-rhetoric-calls-lebanon-war-crimes-report-biased-against-israel",
+      "bloc": "western",
+      "date": "2026-12-02",
+      "datetime": "2026-12-02T16:03:03Z",
+      "leaders": [
+        "Mojtaba Khamenei",
+        "Donald J. Trump",
+        "Benjamin Netanyahu"
+      ],
+      "watch_terms": [
+        "Iran war ceasefire"
+      ],
+      "dimensions": [
+        "survival",
+        "impulsivity"
+      ],
+      "variable_key": "diplomaticChannels",
+      "event_type": "static_variable",
+      "escalation": 2,
+      "persian_only": false,
+      "_from": "newsapi"
+    },
+    {
+      "headline": "Everyone can break the Middle East, but who can rebuild it?",
+      "summary": "The forces that broke the old regional order are also preventing a new one from emerging.",
+      "source": "Al Jazeera English",
+      "url": "https://www.aljazeera.com/opinions/2026/12/2/everyone-can-break-the-middle-east-but-who-can-rebuild-it",
+      "bloc": "regional",
+      "date": "2026-12-02",
+      "datetime": "2026-12-02T07:07:44Z",
+      "leaders": [
+        "Mojtaba Khamenei",
+        "Donald J. Trump",
+        "Benjamin Netanyahu"
+      ],
+      "watch_terms": [
+        "Iran war ceasefire"
+      ],
+      "dimensions": [
+        "survival",
+        "impulsivity"
+      ],
+      "variable_key": "diplomaticChannels",
+      "event_type": "static_variable",
+      "escalation": 2,
+      "persian_only": false,
+      "_from": "newsapi"
+    },
     {
       "headline": "UN Rights Chief Says Israel Must Be Held to Account for ‘Crimes Against Humanity’ in Lebanon",
       "summary": "A report released Tuesday by the top human rights agency at the United Nations issued a warning not only to Israel, which was accused of committing war crimes and crimes against humanity in its war in Lebanon this year, but also to the international community…",
@@ -66,80 +144,28 @@
       "_from": "newsapi"
     },
     {
-      "headline": "Levers of influence: Methodology",
-      "summary": "Levers of influence: Methodology\nchristian.diet…\nSun, 11/29/2026 - 18:56\n\n\n 42 minutes\n \n  \r\n\nMethodological note\r\n\nThis study maps the documented presence of selected external actors across Africa, the Middle East and the Gulf and, to the extent possible, as…",
-      "source": "Europa.eu",
-      "url": "https://www.iss.europa.eu/publications/analysis/levers-influence-methodology",
+      "headline": "India deploys 20 warships to protect maritime trade",
+      "summary": "India has deployed 20 warships in the western Arabian Sea to protect maritime trade, escorting 33 vessels carrying oil and cargo worth over $1.7 billion",
+      "source": "Rt-english.com",
+      "url": "https://rt-english.com/india/649606-india-warships-hormuz-security/",
       "bloc": "western",
-      "date": "2026-11-29",
-      "datetime": "2026-11-29T17:56:39Z",
+      "date": "2026-12-02",
+      "datetime": "2026-12-02T11:54:16Z",
       "leaders": [
         "Mojtaba Khamenei",
-        "Donald J. Trump",
-        "Benjamin Netanyahu"
+        "Mohammed bin Salman",
+        "Xi Jinping"
       ],
       "watch_terms": [
-        "Iran war ceasefire"
+        "Strait of Hormuz"
       ],
       "dimensions": [
         "survival",
         "impulsivity"
       ],
-      "variable_key": "diplomaticChannels",
-      "event_type": "static_variable",
-      "escalation": 2,
-      "persian_only": false,
-      "_from": "newsapi"
-    },
-    {
-      "headline": "Israel’s Coalition Gambit: Netanyahu, Eisenkot and the Limits of Political Change",
-      "summary": "Could a change of government  end the normalization of occupation, Palestinian dispossession and regional confrontation? The short answer is: No",
-      "source": "Juancole.com",
-      "url": "https://www.juancole.com/2026/11/coalition-netanyahu-political.html",
-      "bloc": "western",
-      "date": "2026-11-29",
-      "datetime": "2026-11-29T05:15:40Z",
-      "leaders": [
-        "Mojtaba Khamenei",
-        "Donald J. Trump",
-        "Benjamin Netanyahu"
-      ],
-      "watch_terms": [
-        "Iran war ceasefire"
-      ],
-      "dimensions": [
-        "survival",
-        "impulsivity"
-      ],
-      "variable_key": "diplomaticChannels",
-      "event_type": "static_variable",
-      "escalation": 2,
-      "persian_only": false,
-      "_from": "newsapi"
-    },
-    {
-      "headline": "How a school visit fueled outrage over Israel’s intensifying campaign in southern Lebanon",
-      "summary": "An Israeli military spokesperson’s visit to a school in southern Lebanon has sparked outrage and renewed focus on Israel’s occupation and displacement of families in the region despite a fragile ceasefire.",
-      "source": "NBC News",
-      "url": "https://www.nbcnews.com/world/middle-east/school-visit-fueled-outrage-israels-intensifying-campaign-southern-leb-rcna610827",
-      "bloc": "western",
-      "date": "2026-11-28",
-      "datetime": "2026-11-28T12:00:00Z",
-      "leaders": [
-        "Mojtaba Khamenei",
-        "Donald J. Trump",
-        "Benjamin Netanyahu"
-      ],
-      "watch_terms": [
-        "Iran war ceasefire"
-      ],
-      "dimensions": [
-        "survival",
-        "impulsivity"
-      ],
-      "variable_key": "diplomaticChannels",
-      "event_type": "static_variable",
-      "escalation": 2,
+      "variable_key": null,
+      "event_type": "leader_watch_term",
+      "escalation": 3,
       "persian_only": false,
       "_from": "newsapi"
     },
@@ -248,32 +274,6 @@
       "_from": "newsapi"
     },
     {
-      "headline": "Strait of Hormuz Still Choked as US Destroys Iranian Mine-Laying Drone and 17 Tankers Are Hit in One Month",
-      "summary": "Shipping through the Strait of Hormuz has fallen sharply amid US-Iran tensions, with Washington reporting safe escorted routes and Tehran warning unauthorised vessels face danger.",
-      "source": "Ibtimes.com.au",
-      "url": "https://www.ibtimes.com.au/strait-hormuz-traffic-restricted-amid-us-iran-tensions-1879647",
-      "bloc": "western",
-      "date": "2026-12-01",
-      "datetime": "2026-12-01T07:27:43Z",
-      "leaders": [
-        "Mojtaba Khamenei",
-        "Mohammed bin Salman",
-        "Xi Jinping"
-      ],
-      "watch_terms": [
-        "Strait of Hormuz"
-      ],
-      "dimensions": [
-        "survival",
-        "impulsivity"
-      ],
-      "variable_key": null,
-      "event_type": "leader_watch_term",
-      "escalation": 3,
-      "persian_only": false,
-      "_from": "newsapi"
-    },
-    {
       "headline": "Could Marine Le Pen break the EU?",
       "summary": "The far-right frontrunner for the French presidency is the biggest populist challenge in the bloc’s history",
       "source": "The Irish Times",
@@ -281,31 +281,6 @@
       "bloc": "western",
       "date": "2026-11-30",
       "datetime": "2026-11-30T05:00:00Z",
-      "leaders": [
-        "Vladimir Putin"
-      ],
-      "watch_terms": [
-        "Putin Ukraine ceasefire"
-      ],
-      "dimensions": [
-        "survival",
-        "impulsivity",
-        "narcissism"
-      ],
-      "variable_key": null,
-      "event_type": "leader_watch_term",
-      "escalation": 2,
-      "persian_only": false,
-      "_from": "newsapi"
-    },
-    {
-      "headline": "Britain tells 100,000 reservists to get ready for war - as Streeting admits regular soldiers' training was cut to save money",
-      "summary": "Troops from all three wings of the Armed Forces have been written to, asking them to update their contact details and offering them the chance to join large-scale Nato war games next year.",
-      "source": "Dailymail.com",
-      "url": "https://www.dailymail.com/news/article-16323805/Ministry-Defence-letters-veterans-warning-prepare-war.html",
-      "bloc": "western",
-      "date": "2026-11-26",
-      "datetime": "2026-11-26T10:48:00Z",
       "leaders": [
         "Vladimir Putin"
       ],
@@ -341,30 +316,6 @@
         "impulsivity",
         "narcissism",
         "survival"
-      ],
-      "variable_key": null,
-      "event_type": "leader_watch_term",
-      "escalation": 2,
-      "persian_only": false,
-      "_from": "newsapi"
-    },
-    {
-      "headline": "United States, China & Russia Trilateral Summit:",
-      "summary": "A Projection of Power, with Little Substance By Shashi P.B.B. Malla The meeting between President Donald J. Trump, Xi Jinping and Vladimir V. Putin marked the first time in history that the leaders — presidents of the United States, China and Russia – possess…",
-      "source": "Peoplesreview.com.np",
-      "url": "https://peoplesreview.com.np/2026/11/26/united-states-china-russia-trilateral-summit/",
-      "bloc": "western",
-      "date": "2026-11-26",
-      "datetime": "2026-11-26T08:45:00Z",
-      "leaders": [
-        "Xi Jinping"
-      ],
-      "watch_terms": [
-        "Xi Jinping China"
-      ],
-      "dimensions": [
-        "survival",
-        "impulsivity"
       ],
       "variable_key": null,
       "event_type": "leader_watch_term",
@@ -425,32 +376,6 @@
       "_from": "newsapi"
     },
     {
-      "headline": "Meeting of 28-29 October 2026",
-      "summary": "The European Central Bank (ECB) is the central bank of the European Union countries which have adopted the euro. Our main task is to maintain price stability in the euro area and so preserve the purchasing power of the single currency.",
-      "source": "Europa.eu",
-      "url": "https://www.ecb.europa.eu/press/accounts/2026/html/ecb.mg261126~ccf28c8071.en.html",
-      "bloc": "western",
-      "date": "2026-11-26",
-      "datetime": "2026-11-26T12:30:00Z",
-      "leaders": [
-        "Mohammed bin Salman",
-        "Mojtaba Khamenei",
-        "Donald J. Trump"
-      ],
-      "watch_terms": [
-        "oil Brent crude"
-      ],
-      "dimensions": [
-        "survival",
-        "values"
-      ],
-      "variable_key": "oilPrice",
-      "event_type": "static_variable",
-      "escalation": 2,
-      "persian_only": false,
-      "_from": "newsapi"
-    },
-    {
       "headline": "US no longer seeking agreement with Iran, wants end to war: Trump",
       "summary": "The US president said Washington was pursuing a long-term resolution to the conflict, while adding that he would not object to a change in Iran's leadership",
       "source": "Business Standard",
@@ -478,6 +403,56 @@
       "_from": "newsapi"
     },
     {
+      "headline": "Why AI Is Artificial Idiocy",
+      "summary": "Nadezhda Azhgikhina\n\n\n\nAn interview with Grigory Yavlinsky.\r\n\n\r\n\n\nThe post Why AI Is Artificial Idiocy appeared first on The Nation.",
+      "source": "Thenation.com",
+      "url": "https://www.thenation.com/article/world/russian-opposition-yabloko-ukraine-ceasefire/",
+      "bloc": "western",
+      "date": "2026-12-02",
+      "datetime": "2026-12-02T10:00:00Z",
+      "leaders": [
+        "Vladimir Putin",
+        "Donald J. Trump"
+      ],
+      "watch_terms": [
+        "arms control New"
+      ],
+      "dimensions": [
+        "accountability",
+        "values"
+      ],
+      "variable_key": "armsControlArchitecture",
+      "event_type": "static_variable",
+      "escalation": 2,
+      "persian_only": false,
+      "_from": "newsapi"
+    },
+    {
+      "headline": "Spacepower without ownership: Dependence in an age of eroding restraint",
+      "summary": "Recent conflicts have shown the growing importance of space capabilities, but also their vulnerabilities. Meir Moalem discusses the issues countries face when they depend on other nations or companies for space capabilities.",
+      "source": "The Space Review",
+      "url": "https://www.thespacereview.com/article/5372/1",
+      "bloc": "western",
+      "date": "2026-11-30",
+      "datetime": "2026-11-30T11:59:00Z",
+      "leaders": [
+        "Vladimir Putin",
+        "Donald J. Trump"
+      ],
+      "watch_terms": [
+        "arms control New"
+      ],
+      "dimensions": [
+        "accountability",
+        "values"
+      ],
+      "variable_key": "armsControlArchitecture",
+      "event_type": "static_variable",
+      "escalation": 2,
+      "persian_only": false,
+      "_from": "newsapi"
+    },
+    {
       "headline": "Zelensky’s Libya attack, Merz freezes battle in Brussels, the USAID propaganda machine exposed: RT’s top stories of the week",
       "summary": "RT’s top stories of the last seven days included Vladimir Zelensky’s attacks in Africa and the Baltic Sea and the exposure of the USAID/Soros/big tech propaganda machine",
       "source": "Rt-english.com",
@@ -498,29 +473,6 @@
       ],
       "variable_key": "armsControlArchitecture",
       "event_type": "static_variable",
-      "escalation": 3,
-      "persian_only": false,
-      "_from": "newsapi"
-    },
-    {
-      "headline": "Ukrainian drone attack injures four, causes oil spill in southern Russia",
-      "summary": "A Ukrainian drone strike has caused fires and an oil spill at a Russian refinery already shut since September following an earlier attack, its operator has said",
-      "source": "Rt-english.com",
-      "url": "https://rt-english.com/russia/649399-ukraine-drone-russia-oil-spill/",
-      "bloc": "western",
-      "date": "2026-11-26",
-      "datetime": "2026-11-26T19:38:52Z",
-      "leaders": [],
-      "watch_terms": [
-        "oil refinery port"
-      ],
-      "dimensions": [
-        "survival",
-        "impulsivity",
-        "accountability"
-      ],
-      "variable_key": null,
-      "event_type": "infrastructure_attack",
       "escalation": 3,
       "persian_only": false,
       "_from": "newsapi"

@@ -1,5 +1,5 @@
 {
-  "ts": "2026-12-05T06:49:50.263Z",
+  "ts": "2026-12-05T20:06:07.613Z",
   "lookback_days": 7,
   "generated_by": "AGRA GitHub Action",
   "sources_used": {
@@ -10,9 +10,35 @@
   "live_variables": {
     "oilPrice": 91,
     "oilStress": 38,
-    "updatedAt": "2026-12-05T06:49:50.263Z"
+    "updatedAt": "2026-12-05T20:06:07.613Z"
   },
   "items": [
+    {
+      "headline": "Israeli opposition leader Eisenkot still working on forming government, and other Mideast news - Newsday",
+      "summary": "Israeli opposition leader Gadi Eisenkot says he's still working to form a new government that would sideline Benjamin Netanyahu.",
+      "source": "Newsday",
+      "url": "https://www.newsday.com/news/nation/mideast-iran-saudi-yemen-israel-december-4-2026-m66888",
+      "bloc": "western",
+      "date": "2026-12-04",
+      "datetime": "2026-12-04T17:03:46Z",
+      "leaders": [
+        "Mojtaba Khamenei",
+        "Donald J. Trump",
+        "Benjamin Netanyahu"
+      ],
+      "watch_terms": [
+        "Iran war ceasefire"
+      ],
+      "dimensions": [
+        "survival",
+        "impulsivity"
+      ],
+      "variable_key": "diplomaticChannels",
+      "event_type": "static_variable",
+      "escalation": 2,
+      "persian_only": false,
+      "_from": "newsapi"
+    },
     {
       "headline": "Beyond Netanyahu: Delusional thinking",
       "summary": "Those who think replacing Netanyahu will bring peace closer should realize that they may shift Israel’s negotiating posture, coalition politics, and ties with Western governments, but they will not transform the Arab political establishment-its schools, offic…",
@@ -118,28 +144,28 @@
       "_from": "newsapi"
     },
     {
-      "headline": "UN Rights Chief Says Israel Must Be Held to Account for ‘Crimes Against Humanity’ in Lebanon",
-      "summary": "A report released Tuesday by the top human rights agency at the United Nations issued a warning not only to Israel, which was accused of committing war crimes and crimes against humanity in its war in Lebanon this year, but also to the international community…",
-      "source": "Common Dreams",
-      "url": "https://www.commondreams.org/news/israeli-war-crimes-in-lebanon",
-      "bloc": "western",
-      "date": "2026-12-01",
-      "datetime": "2026-12-01T17:36:58Z",
+      "headline": "Why are attacks intensifying in the Strait of Hormuz and what’s next?",
+      "summary": "The escalation in the Strait of Hormuz reflects Iran’s efforts to break the US blockade.",
+      "source": "Al Jazeera English",
+      "url": "https://www.aljazeera.com/news/2026/12/4/why-are-attacks-intensifying-in-the-strait-of-hormuz-and-whats-next",
+      "bloc": "regional",
+      "date": "2026-12-04",
+      "datetime": "2026-12-04T12:02:10Z",
       "leaders": [
         "Mojtaba Khamenei",
-        "Donald J. Trump",
-        "Benjamin Netanyahu"
+        "Mohammed bin Salman",
+        "Xi Jinping"
       ],
       "watch_terms": [
-        "Iran war ceasefire"
+        "Strait of Hormuz"
       ],
       "dimensions": [
         "survival",
         "impulsivity"
       ],
-      "variable_key": "diplomaticChannels",
-      "event_type": "static_variable",
-      "escalation": 2,
+      "variable_key": null,
+      "event_type": "leader_watch_term",
+      "escalation": 3,
       "persian_only": false,
       "_from": "newsapi"
     },
@@ -222,54 +248,27 @@
       "_from": "newsapi"
     },
     {
-      "headline": "Iran threatens Gulf oil exports as Trump says he’s not looking for a deal",
-      "summary": "Iran's parliament speaker warns of retaliation unless the US lifts its blockade of Iranian ports.",
-      "source": "Al Jazeera English",
-      "url": "https://www.aljazeera.com/news/2026/12/2/iran-threatens-gulf-oil-exports-as-trump-says-hes-not-looking-for-a-deal",
-      "bloc": "regional",
-      "date": "2026-12-02",
-      "datetime": "2026-12-02T04:44:15Z",
-      "leaders": [
-        "Mojtaba Khamenei",
-        "Mohammed bin Salman",
-        "Xi Jinping"
-      ],
-      "watch_terms": [
-        "Strait of Hormuz"
-      ],
-      "dimensions": [
-        "survival",
-        "impulsivity"
-      ],
-      "variable_key": null,
-      "event_type": "leader_watch_term",
-      "escalation": 3,
-      "persian_only": false,
-      "_from": "newsapi"
-    },
-    {
-      "headline": "Oil Markets Have Become Dangerously Comfortable With Tanker Attacks",
-      "summary": "Brent slips to $95 as tanker attacks fail to rattle oil markets, with traders increasingly focused on Houthi strikes against Saudi energy infrastructure. The Oil Glut Is Looking Smaller Than Feared- Ever since the International Energy Agency (IEA) projected a…",
-      "source": "OilPrice.com",
-      "url": "https://oilprice.com/Energy/Crude-Oil/Oil-Markets-Have-Become-Dangerously-Comfortable-With-Tanker-Attacks.html",
+      "headline": "Why Russia is treating a crude, fake Burnham-Macron 'wiretap' as the real thing",
+      "summary": "Even though Russia's own pro-war bloggers admit a leaked call between U.K. and French leaders looks like a crude fake, the Kremlin is pushing it anyway to rattle NATO and keep Europe away from the negotiating table, experts say.",
+      "source": "CBC News",
+      "url": "https://www.cbc.ca/news/world/fake-conversation-burnham-macron-russia-9.7448108",
       "bloc": "western",
-      "date": "2026-12-01",
-      "datetime": "2026-12-01T16:15:00Z",
+      "date": "2026-12-04",
+      "datetime": "2026-12-04T19:14:23Z",
       "leaders": [
-        "Mojtaba Khamenei",
-        "Mohammed bin Salman",
-        "Xi Jinping"
+        "Vladimir Putin"
       ],
       "watch_terms": [
-        "Strait of Hormuz"
+        "Putin Ukraine ceasefire"
       ],
       "dimensions": [
         "survival",
-        "impulsivity"
+        "impulsivity",
+        "narcissism"
       ],
       "variable_key": null,
       "event_type": "leader_watch_term",
-      "escalation": 3,
+      "escalation": 2,
       "persian_only": false,
       "_from": "newsapi"
     },
@@ -449,6 +448,29 @@
       "variable_key": "armsControlArchitecture",
       "event_type": "static_variable",
       "escalation": 2,
+      "persian_only": false,
+      "_from": "newsapi"
+    },
+    {
+      "headline": "Saudi Arabia’s Oil Infrastructure Faces a Growing Houthi Threat",
+      "summary": "Politics, Geopolitics & Conflict Saudi Arabia is shooting down most of what the Houthis fire and still cannot protect its oil infrastructure. Two Houthi strikes got through at Ras Tanura, the kingdom's largest refinery, one hitting the refinery and one the ex…",
+      "source": "OilPrice.com",
+      "url": "https://oilprice.com/Energy/Energy-General/Saudi-Arabias-Oil-Infrastructure-Faces-a-Growing-Houthi-Threat.html",
+      "bloc": "western",
+      "date": "2026-12-04",
+      "datetime": "2026-12-04T12:30:00Z",
+      "leaders": [],
+      "watch_terms": [
+        "oil refinery port"
+      ],
+      "dimensions": [
+        "survival",
+        "impulsivity",
+        "accountability"
+      ],
+      "variable_key": null,
+      "event_type": "infrastructure_attack",
+      "escalation": 3,
       "persian_only": false,
       "_from": "newsapi"
     }

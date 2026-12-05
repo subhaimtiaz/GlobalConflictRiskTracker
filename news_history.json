@@ -1,6 +1,6 @@
 {
   "created": "2026-04-03T17:43:12.385Z",
-  "updated": "2026-12-05T06:48:45.008Z",
+  "updated": "2026-12-05T20:05:02.389Z",
   "retention_days": 30,
   "items": [
     {
@@ -5675,7 +5675,115 @@
       "_from": "newsapi",
       "first_seen": "2026-12-05T06:48:45.008Z",
       "run_id": "2026-12-05T06:48"
+    },
+    {
+      "headline": "Israeli opposition leader Eisenkot still working on forming government, and other Mideast news - Newsday",
+      "summary": "Israeli opposition leader Gadi Eisenkot says he's still working to form a new government that would sideline Benjamin Netanyahu.",
+      "source": "Newsday",
+      "url": "https://www.newsday.com/news/nation/mideast-iran-saudi-yemen-israel-december-4-2026-m66888",
+      "bloc": "western",
+      "date": "2026-12-04",
+      "datetime": "2026-12-04T17:03:46Z",
+      "leaders": [
+        "Mojtaba Khamenei",
+        "Donald J. Trump",
+        "Benjamin Netanyahu"
+      ],
+      "watch_terms": [
+        "Iran war ceasefire"
+      ],
+      "dimensions": [
+        "survival",
+        "impulsivity"
+      ],
+      "variable_key": "diplomaticChannels",
+      "event_type": "static_variable",
+      "escalation": 2,
+      "persian_only": false,
+      "_from": "newsapi",
+      "first_seen": "2026-12-05T20:05:02.389Z",
+      "run_id": "2026-12-05T20:05"
+    },
+    {
+      "headline": "Why are attacks intensifying in the Strait of Hormuz and what’s next?",
+      "summary": "The escalation in the Strait of Hormuz reflects Iran’s efforts to break the US blockade.",
+      "source": "Al Jazeera English",
+      "url": "https://www.aljazeera.com/news/2026/12/4/why-are-attacks-intensifying-in-the-strait-of-hormuz-and-whats-next",
+      "bloc": "regional",
+      "date": "2026-12-04",
+      "datetime": "2026-12-04T12:02:10Z",
+      "leaders": [
+        "Mojtaba Khamenei",
+        "Mohammed bin Salman",
+        "Xi Jinping"
+      ],
+      "watch_terms": [
+        "Strait of Hormuz"
+      ],
+      "dimensions": [
+        "survival",
+        "impulsivity"
+      ],
+      "variable_key": null,
+      "event_type": "leader_watch_term",
+      "escalation": 3,
+      "persian_only": false,
+      "_from": "newsapi",
+      "first_seen": "2026-12-05T20:05:02.389Z",
+      "run_id": "2026-12-05T20:05"
+    },
+    {
+      "headline": "Why Russia is treating a crude, fake Burnham-Macron 'wiretap' as the real thing",
+      "summary": "Even though Russia's own pro-war bloggers admit a leaked call between U.K. and French leaders looks like a crude fake, the Kremlin is pushing it anyway to rattle NATO and keep Europe away from the negotiating table, experts say.",
+      "source": "CBC News",
+      "url": "https://www.cbc.ca/news/world/fake-conversation-burnham-macron-russia-9.7448108",
+      "bloc": "western",
+      "date": "2026-12-04",
+      "datetime": "2026-12-04T19:14:23Z",
+      "leaders": [
+        "Vladimir Putin"
+      ],
+      "watch_terms": [
+        "Putin Ukraine ceasefire"
+      ],
+      "dimensions": [
+        "survival",
+        "impulsivity",
+        "narcissism"
+      ],
+      "variable_key": null,
+      "event_type": "leader_watch_term",
+      "escalation": 2,
+      "persian_only": false,
+      "_from": "newsapi",
+      "first_seen": "2026-12-05T20:05:02.389Z",
+      "run_id": "2026-12-05T20:05"
+    },
+    {
+      "headline": "Saudi Arabia’s Oil Infrastructure Faces a Growing Houthi Threat",
+      "summary": "Politics, Geopolitics & Conflict Saudi Arabia is shooting down most of what the Houthis fire and still cannot protect its oil infrastructure. Two Houthi strikes got through at Ras Tanura, the kingdom's largest refinery, one hitting the refinery and one the ex…",
+      "source": "OilPrice.com",
+      "url": "https://oilprice.com/Energy/Energy-General/Saudi-Arabias-Oil-Infrastructure-Faces-a-Growing-Houthi-Threat.html",
+      "bloc": "western",
+      "date": "2026-12-04",
+      "datetime": "2026-12-04T12:30:00Z",
+      "leaders": [],
+      "watch_terms": [
+        "oil refinery port"
+      ],
+      "dimensions": [
+        "survival",
+        "impulsivity",
+        "accountability"
+      ],
+      "variable_key": null,
+      "event_type": "infrastructure_attack",
+      "escalation": 3,
+      "persian_only": false,
+      "_from": "newsapi",
+      "first_seen": "2026-12-05T20:05:02.389Z",
+      "run_id": "2026-12-05T20:05"
     }
   ],
-  "total_items_ever": 4029
+  "total_items_ever": 4033
 }

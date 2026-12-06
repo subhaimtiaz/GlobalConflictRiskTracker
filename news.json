@@ -1,5 +1,5 @@
 {
-  "ts": "2026-12-05T20:06:07.613Z",
+  "ts": "2026-12-06T06:37:29.321Z",
   "lookback_days": 7,
   "generated_by": "AGRA GitHub Action",
   "sources_used": {
@@ -10,7 +10,7 @@
   "live_variables": {
     "oilPrice": 91,
     "oilStress": 38,
-    "updatedAt": "2026-12-05T20:06:07.613Z"
+    "updatedAt": "2026-12-06T06:37:29.321Z"
   },
   "items": [
     {
@@ -244,6 +244,31 @@
       "variable_key": null,
       "event_type": "leader_watch_term",
       "escalation": 3,
+      "persian_only": false,
+      "_from": "newsapi"
+    },
+    {
+      "headline": "Defence Secretary Wes Streeting signals support for Nato to shoot down Russian missiles and drones - as five are killed in blast at nuclear weapons research base",
+      "summary": "Streeting said Poland is right about the importance of protecting Nato airspace around the Ukrainian border, after Poland urged the alliance to consider shooting down missiles and drones over Ukraine.",
+      "source": "Dailymail.com",
+      "url": "https://www.dailymail.com/news/article-16346761/Defence-Secretary-Wes-Streeting-Nato-shoot-Russian-missiles-drones-five-killed-blast-nuclear-weapons-research-base.html",
+      "bloc": "western",
+      "date": "2026-12-05",
+      "datetime": "2026-12-05T01:50:41Z",
+      "leaders": [
+        "Vladimir Putin"
+      ],
+      "watch_terms": [
+        "Putin Ukraine ceasefire"
+      ],
+      "dimensions": [
+        "survival",
+        "impulsivity",
+        "narcissism"
+      ],
+      "variable_key": null,
+      "event_type": "leader_watch_term",
+      "escalation": 4,
       "persian_only": false,
       "_from": "newsapi"
     },

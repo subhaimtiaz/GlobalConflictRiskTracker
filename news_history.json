@@ -1,6 +1,6 @@
 {
   "created": "2026-04-03T17:43:12.385Z",
-  "updated": "2026-12-06T06:36:24.114Z",
+  "updated": "2026-12-06T20:03:54.285Z",
   "retention_days": 30,
   "items": [
     {
@@ -5670,7 +5670,63 @@
       "_from": "newsapi",
       "first_seen": "2026-12-06T06:36:24.114Z",
       "run_id": "2026-12-06T06:36"
+    },
+    {
+      "headline": "What’s next for Lebanon; could Hezbollah clash with the government?",
+      "summary": "Protests continue to rage as government aims to disarm Iran-backed group - could it lead to a conflict?",
+      "source": "Al Jazeera English",
+      "url": "https://www.aljazeera.com/news/2026/12/5/whats-next-for-lebanon-could-hezbollah-clash-with-the-government",
+      "bloc": "regional",
+      "date": "2026-12-05",
+      "datetime": "2026-12-05T10:42:21Z",
+      "leaders": [
+        "Mojtaba Khamenei",
+        "Donald J. Trump",
+        "Benjamin Netanyahu"
+      ],
+      "watch_terms": [
+        "Iran war ceasefire"
+      ],
+      "dimensions": [
+        "survival",
+        "impulsivity"
+      ],
+      "variable_key": "diplomaticChannels",
+      "event_type": "static_variable",
+      "escalation": 2,
+      "persian_only": false,
+      "_from": "newsapi",
+      "first_seen": "2026-12-06T20:03:54.285Z",
+      "run_id": "2026-12-06T20:03"
+    },
+    {
+      "headline": "Trump confirms rescue of pilot after loss of US fighter jet",
+      "summary": "Trump says the F-16 pilot is in “great shape” after being rescued near Oman’s coast. CENTCOM says the cause of the jet’s loss is under investigation.\n\nRead More: https://punchng.com/trump-confirms-rescue-of-pilot-after-loss-of-us-fighter-jet/",
+      "source": "The Punch",
+      "url": "https://punchng.com/trump-confirms-rescue-of-pilot-after-loss-of-us-fighter-jet/",
+      "bloc": "western",
+      "date": "2026-12-05",
+      "datetime": "2026-12-05T06:51:56Z",
+      "leaders": [
+        "Mojtaba Khamenei",
+        "Mohammed bin Salman",
+        "Xi Jinping"
+      ],
+      "watch_terms": [
+        "Strait of Hormuz"
+      ],
+      "dimensions": [
+        "survival",
+        "impulsivity"
+      ],
+      "variable_key": null,
+      "event_type": "leader_watch_term",
+      "escalation": 2,
+      "persian_only": false,
+      "_from": "newsapi",
+      "first_seen": "2026-12-06T20:03:54.285Z",
+      "run_id": "2026-12-06T20:03"
     }
   ],
-  "total_items_ever": 4034
+  "total_items_ever": 4036
 }

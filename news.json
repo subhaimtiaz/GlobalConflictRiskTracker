@@ -1,5 +1,5 @@
 {
-  "ts": "2026-12-06T06:37:29.321Z",
+  "ts": "2026-12-06T20:04:59.654Z",
   "lookback_days": 7,
   "generated_by": "AGRA GitHub Action",
   "sources_used": {
@@ -10,9 +10,35 @@
   "live_variables": {
     "oilPrice": 91,
     "oilStress": 38,
-    "updatedAt": "2026-12-06T06:37:29.321Z"
+    "updatedAt": "2026-12-06T20:04:59.654Z"
   },
   "items": [
+    {
+      "headline": "What’s next for Lebanon; could Hezbollah clash with the government?",
+      "summary": "Protests continue to rage as government aims to disarm Iran-backed group - could it lead to a conflict?",
+      "source": "Al Jazeera English",
+      "url": "https://www.aljazeera.com/news/2026/12/5/whats-next-for-lebanon-could-hezbollah-clash-with-the-government",
+      "bloc": "regional",
+      "date": "2026-12-05",
+      "datetime": "2026-12-05T10:42:21Z",
+      "leaders": [
+        "Mojtaba Khamenei",
+        "Donald J. Trump",
+        "Benjamin Netanyahu"
+      ],
+      "watch_terms": [
+        "Iran war ceasefire"
+      ],
+      "dimensions": [
+        "survival",
+        "impulsivity"
+      ],
+      "variable_key": "diplomaticChannels",
+      "event_type": "static_variable",
+      "escalation": 2,
+      "persian_only": false,
+      "_from": "newsapi"
+    },
     {
       "headline": "Israeli opposition leader Eisenkot still working on forming government, and other Mideast news - Newsday",
       "summary": "Israeli opposition leader Gadi Eisenkot says he's still working to form a new government that would sideline Benjamin Netanyahu.",
@@ -118,27 +144,27 @@
       "_from": "newsapi"
     },
     {
-      "headline": "Everyone can break the Middle East, but who can rebuild it?",
-      "summary": "The forces that broke the old regional order are also preventing a new one from emerging.",
-      "source": "Al Jazeera English",
-      "url": "https://www.aljazeera.com/opinions/2026/12/2/everyone-can-break-the-middle-east-but-who-can-rebuild-it",
-      "bloc": "regional",
-      "date": "2026-12-02",
-      "datetime": "2026-12-02T07:07:44Z",
+      "headline": "Trump confirms rescue of pilot after loss of US fighter jet",
+      "summary": "Trump says the F-16 pilot is in “great shape” after being rescued near Oman’s coast. CENTCOM says the cause of the jet’s loss is under investigation.\n\nRead More: https://punchng.com/trump-confirms-rescue-of-pilot-after-loss-of-us-fighter-jet/",
+      "source": "The Punch",
+      "url": "https://punchng.com/trump-confirms-rescue-of-pilot-after-loss-of-us-fighter-jet/",
+      "bloc": "western",
+      "date": "2026-12-05",
+      "datetime": "2026-12-05T06:51:56Z",
       "leaders": [
         "Mojtaba Khamenei",
-        "Donald J. Trump",
-        "Benjamin Netanyahu"
+        "Mohammed bin Salman",
+        "Xi Jinping"
       ],
       "watch_terms": [
-        "Iran war ceasefire"
+        "Strait of Hormuz"
       ],
       "dimensions": [
         "survival",
         "impulsivity"
       ],
-      "variable_key": "diplomaticChannels",
-      "event_type": "static_variable",
+      "variable_key": null,
+      "event_type": "leader_watch_term",
       "escalation": 2,
       "persian_only": false,
       "_from": "newsapi"
@@ -203,32 +229,6 @@
       "bloc": "western",
       "date": "2026-12-03",
       "datetime": "2026-12-03T10:01:57Z",
-      "leaders": [
-        "Mojtaba Khamenei",
-        "Mohammed bin Salman",
-        "Xi Jinping"
-      ],
-      "watch_terms": [
-        "Strait of Hormuz"
-      ],
-      "dimensions": [
-        "survival",
-        "impulsivity"
-      ],
-      "variable_key": null,
-      "event_type": "leader_watch_term",
-      "escalation": 3,
-      "persian_only": false,
-      "_from": "newsapi"
-    },
-    {
-      "headline": "India deploys 20 warships to protect maritime trade",
-      "summary": "India has deployed 20 warships in the western Arabian Sea to protect maritime trade, escorting 33 vessels carrying oil and cargo worth over $1.7 billion",
-      "source": "Rt-english.com",
-      "url": "https://rt-english.com/india/649606-india-warships-hormuz-security/",
-      "bloc": "western",
-      "date": "2026-12-02",
-      "datetime": "2026-12-02T11:54:16Z",
       "leaders": [
         "Mojtaba Khamenei",
         "Mohammed bin Salman",

@@ -1,5 +1,5 @@
 {
-  "ts": "2026-12-07T07:06:49.373Z",
+  "ts": "2026-12-08T01:36:21.737Z",
   "lookback_days": 7,
   "generated_by": "AGRA GitHub Action",
   "sources_used": {
@@ -8,11 +8,37 @@
     "claude": true
   },
   "live_variables": {
-    "oilPrice": 93,
-    "oilStress": 41,
-    "updatedAt": "2026-12-07T07:06:49.373Z"
+    "oilPrice": 89,
+    "oilStress": 36,
+    "updatedAt": "2026-12-08T01:36:21.737Z"
   },
   "items": [
+    {
+      "headline": "From trench warfare to underground warfare: Is the West ready?",
+      "summary": "'The future of war may be fought by robots in the skies, but the side that has learned to fight below the surface as well, will have the advantage'",
+      "source": "Wnd.com",
+      "url": "https://www.wnd.com/2026/12/trench-warfare-underground-warfare-is-west-ready/",
+      "bloc": "western",
+      "date": "2026-12-06",
+      "datetime": "2026-12-06T19:41:13Z",
+      "leaders": [
+        "Mojtaba Khamenei",
+        "Donald J. Trump",
+        "Benjamin Netanyahu"
+      ],
+      "watch_terms": [
+        "Iran war ceasefire"
+      ],
+      "dimensions": [
+        "survival",
+        "impulsivity"
+      ],
+      "variable_key": "diplomaticChannels",
+      "event_type": "static_variable",
+      "escalation": 2,
+      "persian_only": false,
+      "_from": "newsapi"
+    },
     {
       "headline": "What’s next for Lebanon; could Hezbollah clash with the government?",
       "summary": "Protests continue to rage as government aims to disarm Iran-backed group - could it lead to a conflict?",
@@ -118,28 +144,80 @@
       "_from": "newsapi"
     },
     {
-      "headline": "State Dept slams UN’s ‘anti-American rhetoric’ and calls Lebanon war crimes report biased against Israel",
-      "summary": "The U.S. State Department slams a UN report claiming reasonable grounds to believe Israel committed war crimes in Lebanon, calling it biased.",
-      "source": "Fox News",
-      "url": "https://www.foxnews.com/world/state-dept-slams-uns-anti-american-rhetoric-calls-lebanon-war-crimes-report-biased-against-israel",
-      "bloc": "western",
-      "date": "2026-12-02",
-      "datetime": "2026-12-02T16:03:03Z",
+      "headline": "Watch: US military disables tanker near Iran, kills two 'narco-terrorists' in separate Caribbean operation",
+      "summary": "On December 6, the US military disabled the M/T Fogas for defying the naval blockade against Iran. The Pentagon reported that the tanker, after leaving an Iranian port, ignored multiple warnings while evading US forces. Since the blockade began, US forces hav…",
+      "source": "The Times of India",
+      "url": "https://timesofindia.indiatimes.com/world/us/watch-us-military-disables-tanker-near-iran-kills-two-narco-terrorists-in-separate-caribbean-operation/articleshow/136509155.cms",
+      "bloc": "regional",
+      "date": "2026-12-06",
+      "datetime": "2026-12-06T20:57:12Z",
       "leaders": [
         "Mojtaba Khamenei",
-        "Donald J. Trump",
-        "Benjamin Netanyahu"
+        "Mohammed bin Salman",
+        "Xi Jinping"
       ],
       "watch_terms": [
-        "Iran war ceasefire"
+        "Strait of Hormuz"
       ],
       "dimensions": [
         "survival",
         "impulsivity"
       ],
-      "variable_key": "diplomaticChannels",
-      "event_type": "static_variable",
+      "variable_key": null,
+      "event_type": "leader_watch_term",
       "escalation": 2,
+      "persian_only": false,
+      "_from": "newsapi"
+    },
+    {
+      "headline": "When open straits become unreliable",
+      "summary": "'The strategic objective is not fully achieved until ships can use it with sufficient confidence to keep essential supplies moving'",
+      "source": "Wnd.com",
+      "url": "https://www.wnd.com/2026/12/when-open-straits-become-unreliable/",
+      "bloc": "western",
+      "date": "2026-12-06",
+      "datetime": "2026-12-06T19:49:43Z",
+      "leaders": [
+        "Mojtaba Khamenei",
+        "Mohammed bin Salman",
+        "Xi Jinping"
+      ],
+      "watch_terms": [
+        "Strait of Hormuz"
+      ],
+      "dimensions": [
+        "survival",
+        "impulsivity"
+      ],
+      "variable_key": null,
+      "event_type": "leader_watch_term",
+      "escalation": 2,
+      "persian_only": false,
+      "_from": "newsapi"
+    },
+    {
+      "headline": "Is Iran using Oman cove smugglers as cover for attacks on Hormuz ships?",
+      "summary": "Attacks near Oman's Khasab have surged since October, with Iranian craft reportedly hiding among smugglers' speedboats.",
+      "source": "Al Jazeera English",
+      "url": "https://www.aljazeera.com/news/2026/12/6/is-iran-using-oman-cove-smugglers-as-cover-for-attacks-on-hormuz-ships",
+      "bloc": "regional",
+      "date": "2026-12-06",
+      "datetime": "2026-12-06T12:19:57Z",
+      "leaders": [
+        "Mojtaba Khamenei",
+        "Mohammed bin Salman",
+        "Xi Jinping"
+      ],
+      "watch_terms": [
+        "Strait of Hormuz"
+      ],
+      "dimensions": [
+        "survival",
+        "impulsivity"
+      ],
+      "variable_key": null,
+      "event_type": "leader_watch_term",
+      "escalation": 3,
       "persian_only": false,
       "_from": "newsapi"
     },
@@ -166,84 +244,6 @@
       "variable_key": null,
       "event_type": "leader_watch_term",
       "escalation": 2,
-      "persian_only": false,
-      "_from": "newsapi"
-    },
-    {
-      "headline": "Why are attacks intensifying in the Strait of Hormuz and what’s next?",
-      "summary": "The escalation in the Strait of Hormuz reflects Iran’s efforts to break the US blockade.",
-      "source": "Al Jazeera English",
-      "url": "https://www.aljazeera.com/news/2026/12/4/why-are-attacks-intensifying-in-the-strait-of-hormuz-and-whats-next",
-      "bloc": "regional",
-      "date": "2026-12-04",
-      "datetime": "2026-12-04T12:02:10Z",
-      "leaders": [
-        "Mojtaba Khamenei",
-        "Mohammed bin Salman",
-        "Xi Jinping"
-      ],
-      "watch_terms": [
-        "Strait of Hormuz"
-      ],
-      "dimensions": [
-        "survival",
-        "impulsivity"
-      ],
-      "variable_key": null,
-      "event_type": "leader_watch_term",
-      "escalation": 3,
-      "persian_only": false,
-      "_from": "newsapi"
-    },
-    {
-      "headline": "Iran says five ships hit mines in Hormuz",
-      "summary": "Iran has reported fresh tanker blasts in the Strait of Hormuz after US President Donald Trump dismissed the need for a peace deal and vowed to maintain a naval blockade",
-      "source": "Rt-english.com",
-      "url": "https://rt-english.com/news/649653-iran-hormuz-tanker-mines-trump-peace-deal/",
-      "bloc": "western",
-      "date": "2026-12-03",
-      "datetime": "2026-12-03T14:17:11Z",
-      "leaders": [
-        "Mojtaba Khamenei",
-        "Mohammed bin Salman",
-        "Xi Jinping"
-      ],
-      "watch_terms": [
-        "Strait of Hormuz"
-      ],
-      "dimensions": [
-        "survival",
-        "impulsivity"
-      ],
-      "variable_key": null,
-      "event_type": "leader_watch_term",
-      "escalation": 2,
-      "persian_only": false,
-      "_from": "newsapi"
-    },
-    {
-      "headline": "Second tanker carrying Indian seafarers attacked in Hormuz in two days",
-      "summary": "A Liberia-flagged LNG tanker carrying Indian seafarers was attacked in the Strait of Hormuz a day after a similar incident, though all crew members are safe",
-      "source": "Rt-english.com",
-      "url": "https://rt-english.com/india/649644-india-hormuz-tanker-attacks/",
-      "bloc": "western",
-      "date": "2026-12-03",
-      "datetime": "2026-12-03T10:01:57Z",
-      "leaders": [
-        "Mojtaba Khamenei",
-        "Mohammed bin Salman",
-        "Xi Jinping"
-      ],
-      "watch_terms": [
-        "Strait of Hormuz"
-      ],
-      "dimensions": [
-        "survival",
-        "impulsivity"
-      ],
-      "variable_key": null,
-      "event_type": "leader_watch_term",
-      "escalation": 3,
       "persian_only": false,
       "_from": "newsapi"
     },
@@ -298,31 +298,6 @@
       "_from": "newsapi"
     },
     {
-      "headline": "Could Marine Le Pen break the EU?",
-      "summary": "The far-right frontrunner for the French presidency is the biggest populist challenge in the bloc’s history",
-      "source": "The Irish Times",
-      "url": "https://www.irishtimes.com/world/europe/2026/11/30/could-marine-le-pen-break-the-eu/",
-      "bloc": "western",
-      "date": "2026-11-30",
-      "datetime": "2026-11-30T05:00:00Z",
-      "leaders": [
-        "Vladimir Putin"
-      ],
-      "watch_terms": [
-        "Putin Ukraine ceasefire"
-      ],
-      "dimensions": [
-        "survival",
-        "impulsivity",
-        "narcissism"
-      ],
-      "variable_key": null,
-      "event_type": "leader_watch_term",
-      "escalation": 2,
-      "persian_only": false,
-      "_from": "newsapi"
-    },
-    {
       "headline": "North Korea won’t give up its nukes – the view from Beijing on Kim’s China visit (VIDEO)",
       "summary": "North Korea won’t give up its nuclear weapons, Chinese political analyst Qinduo Xu told RT as North Korean leader Kim Jong-un and Chinese President Xi Jinping met in Beijing",
       "source": "Rt-english.com",
@@ -348,6 +323,30 @@
       "_from": "newsapi"
     },
     {
+      "headline": "Avenue Q’s Schadenfreude",
+      "summary": "This will sound awfully nerdy… I know… but I spent much of Thursday watching the live public hearing of the Senate Banking Committee.",
+      "source": "Substack.com",
+      "url": "https://chinaarticles.substack.com/p/avenue-qs-schadenfreude",
+      "bloc": "western",
+      "date": "2026-12-07",
+      "datetime": "2026-12-07T00:00:00Z",
+      "leaders": [
+        "Xi Jinping"
+      ],
+      "watch_terms": [
+        "Xi Jinping China"
+      ],
+      "dimensions": [
+        "survival",
+        "impulsivity"
+      ],
+      "variable_key": null,
+      "event_type": "leader_watch_term",
+      "escalation": 2,
+      "persian_only": false,
+      "_from": "newsapi"
+    },
+    {
       "headline": "Oil Surges as Middle East Risks Intensify",
       "summary": "Brent climbed toward $95 as geopolitical risks overshadowed forecasts of oversupply.",
       "source": "Rigzone",
@@ -355,32 +354,6 @@
       "bloc": "western",
       "date": "2026-12-01",
       "datetime": "2026-12-01T21:07:55Z",
-      "leaders": [
-        "Mohammed bin Salman",
-        "Mojtaba Khamenei",
-        "Donald J. Trump"
-      ],
-      "watch_terms": [
-        "oil Brent crude"
-      ],
-      "dimensions": [
-        "survival",
-        "values"
-      ],
-      "variable_key": "oilPrice",
-      "event_type": "static_variable",
-      "escalation": 2,
-      "persian_only": false,
-      "_from": "newsapi"
-    },
-    {
-      "headline": "Current price of oil as of November 30, 2026",
-      "summary": "When oil prices change, it affects your energy costs—and even the price of everyday items. Here’s why.",
-      "source": "Fortune",
-      "url": "https://fortune.com/article/price-of-oil-11-30-2026/",
-      "bloc": "western",
-      "date": "2026-11-30",
-      "datetime": "2026-11-30T13:15:00Z",
       "leaders": [
         "Mohammed bin Salman",
         "Mojtaba Khamenei",
@@ -452,27 +425,25 @@
       "_from": "newsapi"
     },
     {
-      "headline": "Spacepower without ownership: Dependence in an age of eroding restraint",
-      "summary": "Recent conflicts have shown the growing importance of space capabilities, but also their vulnerabilities. Meir Moalem discusses the issues countries face when they depend on other nations or companies for space capabilities.",
-      "source": "The Space Review",
-      "url": "https://www.thespacereview.com/article/5372/1",
+      "headline": "Oil futures may stay under pressure next week amid geopolitical tensions: Analysts",
+      "summary": "With exports approaching pre-war levels, the global crude market moved into a surplus in October for the first time since the conflict began, putting pressure on prices of crude and refined fuels.",
+      "source": "BusinessLine",
+      "url": "https://www.thehindubusinessline.com/markets/commodities/oil-futures-may-stay-under-pressure-next-week-amid-geopolitical-tensions-analysts/article71783532.ece",
       "bloc": "western",
-      "date": "2026-11-30",
-      "datetime": "2026-11-30T11:59:00Z",
-      "leaders": [
-        "Vladimir Putin",
-        "Donald J. Trump"
-      ],
+      "date": "2026-12-06",
+      "datetime": "2026-12-06T11:13:30Z",
+      "leaders": [],
       "watch_terms": [
-        "arms control New"
+        "oil refinery port"
       ],
       "dimensions": [
-        "accountability",
-        "values"
+        "survival",
+        "impulsivity",
+        "accountability"
       ],
-      "variable_key": "armsControlArchitecture",
-      "event_type": "static_variable",
-      "escalation": 2,
+      "variable_key": null,
+      "event_type": "infrastructure_attack",
+      "escalation": 3,
       "persian_only": false,
       "_from": "newsapi"
     },

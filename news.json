@@ -1,5 +1,5 @@
 {
-  "ts": "2026-12-08T01:36:21.737Z",
+  "ts": "2026-12-08T17:54:42.681Z",
   "lookback_days": 7,
   "generated_by": "AGRA GitHub Action",
   "sources_used": {
@@ -8,11 +8,63 @@
     "claude": true
   },
   "live_variables": {
-    "oilPrice": 89,
+    "oilPrice": 90,
     "oilStress": 36,
-    "updatedAt": "2026-12-08T01:36:21.737Z"
+    "updatedAt": "2026-12-08T17:54:42.681Z"
   },
   "items": [
+    {
+      "headline": "The U.S. Is Stuck in the Middle East Indefinitely",
+      "summary": "Washington’s Iran disaster has left it more hopelessly entangled in the region than ever.",
+      "source": "Foreign Policy",
+      "url": "https://foreignpolicy.com/2026/12/07/trump-gulf-iran-middle-east-strategy-stuck/",
+      "bloc": "western",
+      "date": "2026-12-07",
+      "datetime": "2026-12-07T15:41:02Z",
+      "leaders": [
+        "Mojtaba Khamenei",
+        "Donald J. Trump",
+        "Benjamin Netanyahu"
+      ],
+      "watch_terms": [
+        "Iran war ceasefire"
+      ],
+      "dimensions": [
+        "survival",
+        "impulsivity"
+      ],
+      "variable_key": "diplomaticChannels",
+      "event_type": "static_variable",
+      "escalation": 2,
+      "persian_only": false,
+      "_from": "newsapi"
+    },
+    {
+      "headline": "Report: Iran Strikes Exposed Limits of U.S. Air Defenses, Prompting West Asia Missile Race",
+      "summary": "A report published by The Cradle states that Iranian missile operations during the U.S.-Israeli war on Iran exposed limits in advanced U.S. and allied air defense systems and has driven a regional missile race across West Asia. The assessment, attributed by T…",
+      "source": "Naturalnews.com",
+      "url": "https://www.naturalnews.com/2026-12-07-iran-strikes-showed-limits-us-air-defenses.html",
+      "bloc": "western",
+      "date": "2026-12-07",
+      "datetime": "2026-12-07T06:00:00Z",
+      "leaders": [
+        "Mojtaba Khamenei",
+        "Donald J. Trump",
+        "Benjamin Netanyahu"
+      ],
+      "watch_terms": [
+        "Iran war ceasefire"
+      ],
+      "dimensions": [
+        "survival",
+        "impulsivity"
+      ],
+      "variable_key": "diplomaticChannels",
+      "event_type": "static_variable",
+      "escalation": 3,
+      "persian_only": false,
+      "_from": "newsapi"
+    },
     {
       "headline": "From trench warfare to underground warfare: Is the West ready?",
       "summary": "'The future of war may be fought by robots in the skies, but the side that has learned to fight below the surface as well, will have the advantage'",
@@ -92,117 +144,13 @@
       "_from": "newsapi"
     },
     {
-      "headline": "Beyond Netanyahu: Delusional thinking",
-      "summary": "Those who think replacing Netanyahu will bring peace closer should realize that they may shift Israel’s negotiating posture, coalition politics, and ties with Western governments, but they will not transform the Arab political establishment-its schools, offic…",
-      "source": "Israelnationalnews.com",
-      "url": "https://www.israelnationalnews.com/news/437838",
+      "headline": "Six Tankers Attacked in Four Days as U.S. Disables Blockade Runner and Loses F-16 Near Hormuz",
+      "summary": "Maritime security threat level raised in Gulf of Oman following a series of attacks on anchored tankers off the UAE. A fresh tanker attack in the Strait of Hormuz on...",
+      "source": "gcaptain.com",
+      "url": "https://gcaptain.com/six-tankers-attacked-in-four-days-as-u-s-disables-blockade-runner-and-loses-f-16-near-hormuz/",
       "bloc": "western",
-      "date": "2026-12-04",
-      "datetime": "2026-12-04T05:55:16Z",
-      "leaders": [
-        "Mojtaba Khamenei",
-        "Donald J. Trump",
-        "Benjamin Netanyahu"
-      ],
-      "watch_terms": [
-        "Iran war ceasefire"
-      ],
-      "dimensions": [
-        "survival",
-        "impulsivity"
-      ],
-      "variable_key": "diplomaticChannels",
-      "event_type": "static_variable",
-      "escalation": 2,
-      "persian_only": false,
-      "_from": "newsapi"
-    },
-    {
-      "headline": "Trump Draws the Line on Iran: Nuclear Weapons Must Be Stopped, but Regime Change Isn’t His Goal",
-      "summary": "President Donald Trump said that his war effort with Iran is “funded” through January 2027, as he criticized congressional Democrats threatening to bring a halt to the conflict, which the commander in chief said would turn a “total win” into “a loss” [1]. In …",
-      "source": "Naturalnews.com",
-      "url": "https://www.naturalnews.com/2026-12-03-trump-draws-line-iran-no-nuclear-weapons.html",
-      "bloc": "western",
-      "date": "2026-12-03",
-      "datetime": "2026-12-03T06:00:00Z",
-      "leaders": [
-        "Mojtaba Khamenei",
-        "Donald J. Trump",
-        "Benjamin Netanyahu"
-      ],
-      "watch_terms": [
-        "Iran war ceasefire"
-      ],
-      "dimensions": [
-        "survival",
-        "impulsivity"
-      ],
-      "variable_key": "diplomaticChannels",
-      "event_type": "static_variable",
-      "escalation": 4,
-      "persian_only": false,
-      "_from": "newsapi"
-    },
-    {
-      "headline": "Watch: US military disables tanker near Iran, kills two 'narco-terrorists' in separate Caribbean operation",
-      "summary": "On December 6, the US military disabled the M/T Fogas for defying the naval blockade against Iran. The Pentagon reported that the tanker, after leaving an Iranian port, ignored multiple warnings while evading US forces. Since the blockade began, US forces hav…",
-      "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/world/us/watch-us-military-disables-tanker-near-iran-kills-two-narco-terrorists-in-separate-caribbean-operation/articleshow/136509155.cms",
-      "bloc": "regional",
-      "date": "2026-12-06",
-      "datetime": "2026-12-06T20:57:12Z",
-      "leaders": [
-        "Mojtaba Khamenei",
-        "Mohammed bin Salman",
-        "Xi Jinping"
-      ],
-      "watch_terms": [
-        "Strait of Hormuz"
-      ],
-      "dimensions": [
-        "survival",
-        "impulsivity"
-      ],
-      "variable_key": null,
-      "event_type": "leader_watch_term",
-      "escalation": 2,
-      "persian_only": false,
-      "_from": "newsapi"
-    },
-    {
-      "headline": "When open straits become unreliable",
-      "summary": "'The strategic objective is not fully achieved until ships can use it with sufficient confidence to keep essential supplies moving'",
-      "source": "Wnd.com",
-      "url": "https://www.wnd.com/2026/12/when-open-straits-become-unreliable/",
-      "bloc": "western",
-      "date": "2026-12-06",
-      "datetime": "2026-12-06T19:49:43Z",
-      "leaders": [
-        "Mojtaba Khamenei",
-        "Mohammed bin Salman",
-        "Xi Jinping"
-      ],
-      "watch_terms": [
-        "Strait of Hormuz"
-      ],
-      "dimensions": [
-        "survival",
-        "impulsivity"
-      ],
-      "variable_key": null,
-      "event_type": "leader_watch_term",
-      "escalation": 2,
-      "persian_only": false,
-      "_from": "newsapi"
-    },
-    {
-      "headline": "Is Iran using Oman cove smugglers as cover for attacks on Hormuz ships?",
-      "summary": "Attacks near Oman's Khasab have surged since October, with Iranian craft reportedly hiding among smugglers' speedboats.",
-      "source": "Al Jazeera English",
-      "url": "https://www.aljazeera.com/news/2026/12/6/is-iran-using-oman-cove-smugglers-as-cover-for-attacks-on-hormuz-ships",
-      "bloc": "regional",
-      "date": "2026-12-06",
-      "datetime": "2026-12-06T12:19:57Z",
+      "date": "2026-12-07",
+      "datetime": "2026-12-07T16:24:41Z",
       "leaders": [
         "Mojtaba Khamenei",
         "Mohammed bin Salman",
@@ -222,13 +170,65 @@
       "_from": "newsapi"
     },
     {
-      "headline": "Trump confirms rescue of pilot after loss of US fighter jet",
-      "summary": "Trump says the F-16 pilot is in “great shape” after being rescued near Oman’s coast. CENTCOM says the cause of the jet’s loss is under investigation.\n\nRead More: https://punchng.com/trump-confirms-rescue-of-pilot-after-loss-of-us-fighter-jet/",
-      "source": "The Punch",
-      "url": "https://punchng.com/trump-confirms-rescue-of-pilot-after-loss-of-us-fighter-jet/",
+      "headline": "US strikes tanker in Gulf of Oman (VIDEO)",
+      "summary": "The US military has struck an Angola-flagged tanker in the Gulf of Oman over an alleged attempt to breach its naval blockade of Iran Read Full Article at RT.com",
+      "source": "Rt-english.com",
+      "url": "https://rt-english.com/news/649760-us-strikes-tanker-gulf-oman/",
       "bloc": "western",
-      "date": "2026-12-05",
-      "datetime": "2026-12-05T06:51:56Z",
+      "date": "2026-12-07",
+      "datetime": "2026-12-07T06:56:46Z",
+      "leaders": [
+        "Mojtaba Khamenei",
+        "Mohammed bin Salman",
+        "Xi Jinping"
+      ],
+      "watch_terms": [
+        "Strait of Hormuz"
+      ],
+      "dimensions": [
+        "survival",
+        "impulsivity"
+      ],
+      "variable_key": null,
+      "event_type": "leader_watch_term",
+      "escalation": 3,
+      "persian_only": false,
+      "_from": "newsapi"
+    },
+    {
+      "headline": "U.S. says it disabled tanker trying to run Iran blockade as Hormuz talks stall",
+      "summary": "The U.S. disabled a commercial tanker for trying to breach its blockade of Iranian ports, as Gulf mediators struggled to revive stalled peace talks.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/07/iran-trump-war-hormuz-oil.html",
+      "bloc": "western",
+      "date": "2026-12-07",
+      "datetime": "2026-12-07T02:47:29Z",
+      "leaders": [
+        "Mojtaba Khamenei",
+        "Mohammed bin Salman",
+        "Xi Jinping"
+      ],
+      "watch_terms": [
+        "Strait of Hormuz"
+      ],
+      "dimensions": [
+        "survival",
+        "impulsivity"
+      ],
+      "variable_key": null,
+      "event_type": "leader_watch_term",
+      "escalation": 2,
+      "persian_only": false,
+      "_from": "newsapi"
+    },
+    {
+      "headline": "Watch: US military disables tanker near Iran, kills two 'narco-terrorists' in separate Caribbean operation",
+      "summary": "On December 6, the US military disabled the M/T Fogas for defying the naval blockade against Iran. The Pentagon reported that the tanker, after leaving an Iranian port, ignored multiple warnings while evading US forces. Since the blockade began, US forces hav…",
+      "source": "The Times of India",
+      "url": "https://timesofindia.indiatimes.com/world/us/watch-us-military-disables-tanker-near-iran-kills-two-narco-terrorists-in-separate-caribbean-operation/articleshow/136509155.cms",
+      "bloc": "regional",
+      "date": "2026-12-06",
+      "datetime": "2026-12-06T20:57:12Z",
       "leaders": [
         "Mojtaba Khamenei",
         "Mohammed bin Salman",
@@ -347,6 +347,32 @@
       "_from": "newsapi"
     },
     {
+      "headline": "Current price of oil as of December 7, 2026",
+      "summary": "When oil prices change, it affects your energy costs—and even the price of everyday items. Here’s why.",
+      "source": "Fortune",
+      "url": "https://fortune.com/article/price-of-oil-12-07-2026/",
+      "bloc": "western",
+      "date": "2026-12-07",
+      "datetime": "2026-12-07T13:30:00Z",
+      "leaders": [
+        "Mohammed bin Salman",
+        "Mojtaba Khamenei",
+        "Donald J. Trump"
+      ],
+      "watch_terms": [
+        "oil Brent crude"
+      ],
+      "dimensions": [
+        "survival",
+        "values"
+      ],
+      "variable_key": "oilPrice",
+      "event_type": "static_variable",
+      "escalation": 2,
+      "persian_only": false,
+      "_from": "newsapi"
+    },
+    {
       "headline": "Oil Surges as Middle East Risks Intensify",
       "summary": "Brent climbed toward $95 as geopolitical risks overshadowed forecasts of oversupply.",
       "source": "Rigzone",
@@ -396,6 +422,31 @@
       "variable_key": "nuclearSignalling",
       "event_type": "static_variable",
       "escalation": 4,
+      "persian_only": false,
+      "_from": "newsapi"
+    },
+    {
+      "headline": "Moscow Warns U.S. Space Weapons Tests Bring World Closer to “Point of No Return”",
+      "summary": "Russian Foreign Ministry spokeswoman Maria Zakharova said that U.S. tests of space weapons endanger the entire world, in remarks published Dec. 5, 2026, according to the state-run RT news outlet [1]. The statement followed an announcement by U.S. President Do…",
+      "source": "Naturalnews.com",
+      "url": "https://www.naturalnews.com/2026-12-07-us-space-weapons-tests-point-of-no-return.html",
+      "bloc": "western",
+      "date": "2026-12-07",
+      "datetime": "2026-12-07T06:00:00Z",
+      "leaders": [
+        "Vladimir Putin",
+        "Donald J. Trump"
+      ],
+      "watch_terms": [
+        "arms control New"
+      ],
+      "dimensions": [
+        "accountability",
+        "values"
+      ],
+      "variable_key": "armsControlArchitecture",
+      "event_type": "static_variable",
+      "escalation": 2,
       "persian_only": false,
       "_from": "newsapi"
     },

@@ -1,5 +1,5 @@
 {
-  "ts": "2026-12-09T03:28:09.709Z",
+  "ts": "2026-12-09T20:16:49.972Z",
   "lookback_days": 7,
   "generated_by": "AGRA GitHub Action",
   "sources_used": {
@@ -8,11 +8,63 @@
     "claude": true
   },
   "live_variables": {
-    "oilPrice": 91,
-    "oilStress": 37,
-    "updatedAt": "2026-12-09T03:28:09.709Z"
+    "oilPrice": 90,
+    "oilStress": 36,
+    "updatedAt": "2026-12-09T20:16:49.972Z"
   },
   "items": [
+    {
+      "headline": "The Cost of External Reliance: Peacekeeper Withdrawal Threatens Somali Stability",
+      "summary": "In 2007, the United Nations authorized the African Union (AU) to establish an African-led peacekeeping force, called the AU Mission in Somalia (AMISOM). AMISOM was meant to assist Somalia’s Transitional Federal Government (TFG) achieve political stability, na…",
+      "source": "Fair Observer",
+      "url": "https://www.fairobserver.com/region/africa/the-cost-of-external-reliance-peacekeeper-withdrawal-threatens-somali-stability/",
+      "bloc": "western",
+      "date": "2026-12-08",
+      "datetime": "2026-12-08T13:42:59Z",
+      "leaders": [
+        "Mojtaba Khamenei",
+        "Donald J. Trump",
+        "Benjamin Netanyahu"
+      ],
+      "watch_terms": [
+        "Iran war ceasefire"
+      ],
+      "dimensions": [
+        "survival",
+        "impulsivity"
+      ],
+      "variable_key": "diplomaticChannels",
+      "event_type": "static_variable",
+      "escalation": 3,
+      "persian_only": false,
+      "_from": "newsapi"
+    },
+    {
+      "headline": "Ending the War",
+      "summary": "Robert L. Borosage\n\n\n\nWill Democrats do what voters demand?\r\n\n\r\n\n\nThe post Ending the War appeared first on The Nation.",
+      "source": "Thenation.com",
+      "url": "https://www.thenation.com/article/politics/democrats-iran-war-america-forever-wars/",
+      "bloc": "western",
+      "date": "2026-12-08",
+      "datetime": "2026-12-08T10:00:00Z",
+      "leaders": [
+        "Mojtaba Khamenei",
+        "Donald J. Trump",
+        "Benjamin Netanyahu"
+      ],
+      "watch_terms": [
+        "Iran war ceasefire"
+      ],
+      "dimensions": [
+        "survival",
+        "impulsivity"
+      ],
+      "variable_key": "diplomaticChannels",
+      "event_type": "static_variable",
+      "escalation": 2,
+      "persian_only": false,
+      "_from": "newsapi"
+    },
     {
       "headline": "The U.S. Is Stuck in the Middle East Indefinitely",
       "summary": "Washington’s Iran disaster has left it more hopelessly entangled in the region than ever.",
@@ -92,54 +144,80 @@
       "_from": "newsapi"
     },
     {
-      "headline": "What’s next for Lebanon; could Hezbollah clash with the government?",
-      "summary": "Protests continue to rage as government aims to disarm Iran-backed group - could it lead to a conflict?",
-      "source": "Al Jazeera English",
-      "url": "https://www.aljazeera.com/news/2026/12/5/whats-next-for-lebanon-could-hezbollah-clash-with-the-government",
-      "bloc": "regional",
-      "date": "2026-12-05",
-      "datetime": "2026-12-05T10:42:21Z",
+      "headline": "Bessent Claims Victory Over Iranian Oil Exports as Treasury Expands Sanctions",
+      "summary": "US Treasury Secretary Scott Bessent said on Tuesday that Iran's economic collapse is accelerating due to US pressure, as Washington imposed fresh sanctions targeting a shipping network accused of transporting millions of dollars' worth of oil for Tehran.",
+      "source": "gcaptain.com",
+      "url": "https://gcaptain.com/bessent-claims-victory-over-iranian-oil-exports-as-treasury-expands-sanctions/",
+      "bloc": "western",
+      "date": "2026-12-08",
+      "datetime": "2026-12-08T18:19:53Z",
       "leaders": [
         "Mojtaba Khamenei",
-        "Donald J. Trump",
-        "Benjamin Netanyahu"
+        "Mohammed bin Salman",
+        "Xi Jinping"
       ],
       "watch_terms": [
-        "Iran war ceasefire"
+        "Strait of Hormuz"
       ],
       "dimensions": [
         "survival",
         "impulsivity"
       ],
-      "variable_key": "diplomaticChannels",
-      "event_type": "static_variable",
-      "escalation": 2,
+      "variable_key": null,
+      "event_type": "leader_watch_term",
+      "escalation": 3,
       "persian_only": false,
       "_from": "newsapi"
     },
     {
-      "headline": "Israeli opposition leader Eisenkot still working on forming government, and other Mideast news - Newsday",
-      "summary": "Israeli opposition leader Gadi Eisenkot says he's still working to form a new government that would sideline Benjamin Netanyahu.",
-      "source": "Newsday",
-      "url": "https://www.newsday.com/news/nation/mideast-iran-saudi-yemen-israel-december-4-2026-m66888",
+      "headline": "U.S. Sanctions Oil Smuggling Network With Russian Ties",
+      "summary": "The United States sanctioned an international shipping network Tuesday that it says transported hundreds of millions of dollars' worth of Iranian oil, including shipments involving vessels linked to Iran's Revolutionary Guards. The man allegedly running the o…",
+      "source": "OilPrice.com",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/US-Sanctions-Oil-Smuggling-Network-With-Russian-Ties.html",
       "bloc": "western",
-      "date": "2026-12-04",
-      "datetime": "2026-12-04T17:03:46Z",
+      "date": "2026-12-08",
+      "datetime": "2026-12-08T17:30:00Z",
       "leaders": [
         "Mojtaba Khamenei",
-        "Donald J. Trump",
-        "Benjamin Netanyahu"
+        "Mohammed bin Salman",
+        "Xi Jinping"
       ],
       "watch_terms": [
-        "Iran war ceasefire"
+        "Strait of Hormuz"
       ],
       "dimensions": [
         "survival",
         "impulsivity"
       ],
-      "variable_key": "diplomaticChannels",
-      "event_type": "static_variable",
-      "escalation": 2,
+      "variable_key": null,
+      "event_type": "leader_watch_term",
+      "escalation": 3,
+      "persian_only": false,
+      "_from": "newsapi"
+    },
+    {
+      "headline": "Why is the US lifting sanctions on some of Iran’s ‘shadow’ fleet?",
+      "summary": "Experts warn that lifting sanctions could benefit oil-exporting countries without significantly reducing energy prices.",
+      "source": "Al Jazeera English",
+      "url": "https://www.aljazeera.com/news/2026/12/8/why-is-the-us-lifting-sanctions-on-some-of-irans-shadow-fleet",
+      "bloc": "regional",
+      "date": "2026-12-08",
+      "datetime": "2026-12-08T15:51:59Z",
+      "leaders": [
+        "Mojtaba Khamenei",
+        "Mohammed bin Salman",
+        "Xi Jinping"
+      ],
+      "watch_terms": [
+        "Strait of Hormuz"
+      ],
+      "dimensions": [
+        "survival",
+        "impulsivity"
+      ],
+      "variable_key": null,
+      "event_type": "leader_watch_term",
+      "escalation": 3,
       "persian_only": false,
       "_from": "newsapi"
     },
@@ -151,58 +229,6 @@
       "bloc": "western",
       "date": "2026-12-07",
       "datetime": "2026-12-07T23:21:44Z",
-      "leaders": [
-        "Mojtaba Khamenei",
-        "Mohammed bin Salman",
-        "Xi Jinping"
-      ],
-      "watch_terms": [
-        "Strait of Hormuz"
-      ],
-      "dimensions": [
-        "survival",
-        "impulsivity"
-      ],
-      "variable_key": null,
-      "event_type": "leader_watch_term",
-      "escalation": 3,
-      "persian_only": false,
-      "_from": "newsapi"
-    },
-    {
-      "headline": "Six Tankers Attacked in Four Days as U.S. Disables Blockade Runner and Loses F-16 Near Hormuz",
-      "summary": "Maritime security threat level raised in Gulf of Oman following a series of attacks on anchored tankers off the UAE. A fresh tanker attack in the Strait of Hormuz on...",
-      "source": "gcaptain.com",
-      "url": "https://gcaptain.com/six-tankers-attacked-in-four-days-as-u-s-disables-blockade-runner-and-loses-f-16-near-hormuz/",
-      "bloc": "western",
-      "date": "2026-12-07",
-      "datetime": "2026-12-07T16:24:41Z",
-      "leaders": [
-        "Mojtaba Khamenei",
-        "Mohammed bin Salman",
-        "Xi Jinping"
-      ],
-      "watch_terms": [
-        "Strait of Hormuz"
-      ],
-      "dimensions": [
-        "survival",
-        "impulsivity"
-      ],
-      "variable_key": null,
-      "event_type": "leader_watch_term",
-      "escalation": 3,
-      "persian_only": false,
-      "_from": "newsapi"
-    },
-    {
-      "headline": "US strikes tanker in Gulf of Oman (VIDEO)",
-      "summary": "The US military has struck an Angola-flagged tanker in the Gulf of Oman over an alleged attempt to breach its naval blockade of Iran Read Full Article at RT.com",
-      "source": "Rt-english.com",
-      "url": "https://rt-english.com/news/649760-us-strikes-tanker-gulf-oman/",
-      "bloc": "western",
-      "date": "2026-12-07",
-      "datetime": "2026-12-07T06:56:46Z",
       "leaders": [
         "Mojtaba Khamenei",
         "Mohammed bin Salman",
@@ -264,6 +290,30 @@
         "survival",
         "impulsivity",
         "narcissism"
+      ],
+      "variable_key": null,
+      "event_type": "leader_watch_term",
+      "escalation": 2,
+      "persian_only": false,
+      "_from": "newsapi"
+    },
+    {
+      "headline": "Coffee Break: Haig Hovaness Memorial – Jill Stein 2024 Anti-War Campaign Speech",
+      "summary": "Haig Hovaness' compelling anti-war speech prepared for Jill Stein's 2024 Presidential campaign.",
+      "source": "Nakedcapitalism.com",
+      "url": "https://www.nakedcapitalism.com/2026/12/coffee-break-haig-hovaness-memorial-jill-stein-2024-anti-war-campaign-speech.html",
+      "bloc": "western",
+      "date": "2026-12-08",
+      "datetime": "2026-12-08T19:00:31Z",
+      "leaders": [
+        "Xi Jinping"
+      ],
+      "watch_terms": [
+        "Xi Jinping China"
+      ],
+      "dimensions": [
+        "survival",
+        "impulsivity"
       ],
       "variable_key": null,
       "event_type": "leader_watch_term",

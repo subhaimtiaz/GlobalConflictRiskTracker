@@ -1,5 +1,5 @@
 {
-  "ts": "2026-12-08T17:54:42.681Z",
+  "ts": "2026-12-09T03:28:09.709Z",
   "lookback_days": 7,
   "generated_by": "AGRA GitHub Action",
   "sources_used": {
@@ -8,9 +8,9 @@
     "claude": true
   },
   "live_variables": {
-    "oilPrice": 90,
-    "oilStress": 36,
-    "updatedAt": "2026-12-08T17:54:42.681Z"
+    "oilPrice": 91,
+    "oilStress": 37,
+    "updatedAt": "2026-12-09T03:28:09.709Z"
   },
   "items": [
     {
@@ -144,6 +144,32 @@
       "_from": "newsapi"
     },
     {
+      "headline": "Iran steps up attacks in the Strait of Hormuz — but CIA says Trump is waiting out desperate regime",
+      "summary": "President Trump is practicing \"strategic patience\" to wear out Iran's crippling economy rather than renew the war despite an uptick in attacks on ships in the Strait of Hormuz, the head of the CIA said.",
+      "source": "New York Post",
+      "url": "https://nypost.com/2026/12/07/world-news/iran-steps-up-attacks-in-the-strait-of-hormuz-but-cia-says-trump-is-waiting-out-desperate-regime/",
+      "bloc": "western",
+      "date": "2026-12-07",
+      "datetime": "2026-12-07T23:21:44Z",
+      "leaders": [
+        "Mojtaba Khamenei",
+        "Mohammed bin Salman",
+        "Xi Jinping"
+      ],
+      "watch_terms": [
+        "Strait of Hormuz"
+      ],
+      "dimensions": [
+        "survival",
+        "impulsivity"
+      ],
+      "variable_key": null,
+      "event_type": "leader_watch_term",
+      "escalation": 3,
+      "persian_only": false,
+      "_from": "newsapi"
+    },
+    {
       "headline": "Six Tankers Attacked in Four Days as U.S. Disables Blockade Runner and Loses F-16 Near Hormuz",
       "summary": "Maritime security threat level raised in Gulf of Oman following a series of attacks on anchored tankers off the UAE. A fresh tanker attack in the Strait of Hormuz on...",
       "source": "gcaptain.com",
@@ -192,58 +218,6 @@
       "variable_key": null,
       "event_type": "leader_watch_term",
       "escalation": 3,
-      "persian_only": false,
-      "_from": "newsapi"
-    },
-    {
-      "headline": "U.S. says it disabled tanker trying to run Iran blockade as Hormuz talks stall",
-      "summary": "The U.S. disabled a commercial tanker for trying to breach its blockade of Iranian ports, as Gulf mediators struggled to revive stalled peace talks.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/07/iran-trump-war-hormuz-oil.html",
-      "bloc": "western",
-      "date": "2026-12-07",
-      "datetime": "2026-12-07T02:47:29Z",
-      "leaders": [
-        "Mojtaba Khamenei",
-        "Mohammed bin Salman",
-        "Xi Jinping"
-      ],
-      "watch_terms": [
-        "Strait of Hormuz"
-      ],
-      "dimensions": [
-        "survival",
-        "impulsivity"
-      ],
-      "variable_key": null,
-      "event_type": "leader_watch_term",
-      "escalation": 2,
-      "persian_only": false,
-      "_from": "newsapi"
-    },
-    {
-      "headline": "Watch: US military disables tanker near Iran, kills two 'narco-terrorists' in separate Caribbean operation",
-      "summary": "On December 6, the US military disabled the M/T Fogas for defying the naval blockade against Iran. The Pentagon reported that the tanker, after leaving an Iranian port, ignored multiple warnings while evading US forces. Since the blockade began, US forces hav…",
-      "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/world/us/watch-us-military-disables-tanker-near-iran-kills-two-narco-terrorists-in-separate-caribbean-operation/articleshow/136509155.cms",
-      "bloc": "regional",
-      "date": "2026-12-06",
-      "datetime": "2026-12-06T20:57:12Z",
-      "leaders": [
-        "Mojtaba Khamenei",
-        "Mohammed bin Salman",
-        "Xi Jinping"
-      ],
-      "watch_terms": [
-        "Strait of Hormuz"
-      ],
-      "dimensions": [
-        "survival",
-        "impulsivity"
-      ],
-      "variable_key": null,
-      "event_type": "leader_watch_term",
-      "escalation": 2,
       "persian_only": false,
       "_from": "newsapi"
     },
@@ -298,31 +272,6 @@
       "_from": "newsapi"
     },
     {
-      "headline": "North Korea won’t give up its nukes – the view from Beijing on Kim’s China visit (VIDEO)",
-      "summary": "North Korea won’t give up its nuclear weapons, Chinese political analyst Qinduo Xu told RT as North Korean leader Kim Jong-un and Chinese President Xi Jinping met in Beijing",
-      "source": "Rt-english.com",
-      "url": "https://rt-english.com/news/649547-north-korea-wont-give-up-nukes-political-analyst-kim-china-visit/",
-      "bloc": "western",
-      "date": "2026-12-01",
-      "datetime": "2026-12-01T18:43:41Z",
-      "leaders": [
-        "Kim Jong-un"
-      ],
-      "watch_terms": [
-        "Kim Jong-un North"
-      ],
-      "dimensions": [
-        "impulsivity",
-        "narcissism",
-        "survival"
-      ],
-      "variable_key": null,
-      "event_type": "leader_watch_term",
-      "escalation": 2,
-      "persian_only": false,
-      "_from": "newsapi"
-    },
-    {
       "headline": "Avenue Q’s Schadenfreude",
       "summary": "This will sound awfully nerdy… I know… but I spent much of Thursday watching the live public hearing of the Senate Banking Committee.",
       "source": "Substack.com",
@@ -354,32 +303,6 @@
       "bloc": "western",
       "date": "2026-12-07",
       "datetime": "2026-12-07T13:30:00Z",
-      "leaders": [
-        "Mohammed bin Salman",
-        "Mojtaba Khamenei",
-        "Donald J. Trump"
-      ],
-      "watch_terms": [
-        "oil Brent crude"
-      ],
-      "dimensions": [
-        "survival",
-        "values"
-      ],
-      "variable_key": "oilPrice",
-      "event_type": "static_variable",
-      "escalation": 2,
-      "persian_only": false,
-      "_from": "newsapi"
-    },
-    {
-      "headline": "Oil Surges as Middle East Risks Intensify",
-      "summary": "Brent climbed toward $95 as geopolitical risks overshadowed forecasts of oversupply.",
-      "source": "Rigzone",
-      "url": "https://www.rigzone.com/news/wire/oil_surges_as_middle_east_risks_intensify-01-dec-2026-185213-article/",
-      "bloc": "western",
-      "date": "2026-12-01",
-      "datetime": "2026-12-01T21:07:55Z",
       "leaders": [
         "Mohammed bin Salman",
         "Mojtaba Khamenei",

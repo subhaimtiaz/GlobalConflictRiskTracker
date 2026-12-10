@@ -1,5 +1,5 @@
 {
-  "ts": "2026-12-09T20:16:49.972Z",
+  "ts": "2026-12-10T13:46:29.902Z",
   "lookback_days": 7,
   "generated_by": "AGRA GitHub Action",
   "sources_used": {
@@ -8,11 +8,89 @@
     "claude": true
   },
   "live_variables": {
-    "oilPrice": 90,
-    "oilStress": 36,
-    "updatedAt": "2026-12-09T20:16:49.972Z"
+    "oilPrice": 91,
+    "oilStress": 38,
+    "updatedAt": "2026-12-10T13:46:29.902Z"
   },
   "items": [
+    {
+      "headline": "Hezbollah v the Lebanese state: Key flashpoints since 2008",
+      "summary": "A timeline of events leading up to present day protests across Lebanon.",
+      "source": "Al Jazeera English",
+      "url": "https://www.aljazeera.com/news/2026/12/9/hezbollah-v-the-lebanese-state-key-flashpoints-since-2008",
+      "bloc": "regional",
+      "date": "2026-12-09",
+      "datetime": "2026-12-09T12:29:22Z",
+      "leaders": [
+        "Mojtaba Khamenei",
+        "Donald J. Trump",
+        "Benjamin Netanyahu"
+      ],
+      "watch_terms": [
+        "Iran war ceasefire"
+      ],
+      "dimensions": [
+        "survival",
+        "impulsivity"
+      ],
+      "variable_key": "diplomaticChannels",
+      "event_type": "static_variable",
+      "escalation": 2,
+      "persian_only": false,
+      "_from": "newsapi"
+    },
+    {
+      "headline": "The Mecca Joint Defence Agreement: A Sign of Changing Times",
+      "summary": "The Mecca Joint Defence Agreement, also commonly referred to as the Mecca Pact or Mecca alliance, is a tripartite mutual defense accord signed on August 7, 2026, by the Kingdom of Saudi Arabia, Turkey and Pakistan.",
+      "source": "Hoover.org",
+      "url": "https://www.hoover.org/research/mecca-joint-defence-agreement-sign-changing-times",
+      "bloc": "western",
+      "date": "2026-12-09",
+      "datetime": "2026-12-09T00:00:00Z",
+      "leaders": [
+        "Mojtaba Khamenei",
+        "Donald J. Trump",
+        "Benjamin Netanyahu"
+      ],
+      "watch_terms": [
+        "Iran war ceasefire"
+      ],
+      "dimensions": [
+        "survival",
+        "impulsivity"
+      ],
+      "variable_key": "diplomaticChannels",
+      "event_type": "static_variable",
+      "escalation": 2,
+      "persian_only": false,
+      "_from": "newsapi"
+    },
+    {
+      "headline": "The Mecca Defense Alliance",
+      "summary": "On August 7, 2026, the leaders of Saudi Arabia, Turkey, and Pakistan met in Mecca to announce the creation of a new alliance. Among other provisions, the Mecca Defense Alliance formalized a collective security arrangement with the official announcement statin…",
+      "source": "Hoover.org",
+      "url": "https://www.hoover.org/research/mecca-defense-alliance",
+      "bloc": "western",
+      "date": "2026-12-09",
+      "datetime": "2026-12-09T00:00:00Z",
+      "leaders": [
+        "Mojtaba Khamenei",
+        "Donald J. Trump",
+        "Benjamin Netanyahu"
+      ],
+      "watch_terms": [
+        "Iran war ceasefire"
+      ],
+      "dimensions": [
+        "survival",
+        "impulsivity"
+      ],
+      "variable_key": "diplomaticChannels",
+      "event_type": "static_variable",
+      "escalation": 2,
+      "persian_only": false,
+      "_from": "newsapi"
+    },
     {
       "headline": "The Cost of External Reliance: Peacekeeper Withdrawal Threatens Somali Stability",
       "summary": "In 2007, the United Nations authorized the African Union (AU) to establish an African-led peacekeeping force, called the AU Mission in Somalia (AMISOM). AMISOM was meant to assist Somalia’s Transitional Federal Government (TFG) achieve political stability, na…",
@@ -66,91 +144,13 @@
       "_from": "newsapi"
     },
     {
-      "headline": "The U.S. Is Stuck in the Middle East Indefinitely",
-      "summary": "Washington’s Iran disaster has left it more hopelessly entangled in the region than ever.",
-      "source": "Foreign Policy",
-      "url": "https://foreignpolicy.com/2026/12/07/trump-gulf-iran-middle-east-strategy-stuck/",
+      "headline": "Rising Attacks Outside Strait of Hormuz Pressure Gulf Oil and Gas",
+      "summary": "Iran is mounting almost daily missile and drone attacks on shipping near the Strait of Hormuz, the sternest test yet of the recovery in Persian Gulf oil and gas flows. Strikes on tankers have ramped up since the end of …",
+      "source": "Insurance Journal",
+      "url": "https://www.insurancejournal.com/news/international/2026/12/09/895103.htm",
       "bloc": "western",
-      "date": "2026-12-07",
-      "datetime": "2026-12-07T15:41:02Z",
-      "leaders": [
-        "Mojtaba Khamenei",
-        "Donald J. Trump",
-        "Benjamin Netanyahu"
-      ],
-      "watch_terms": [
-        "Iran war ceasefire"
-      ],
-      "dimensions": [
-        "survival",
-        "impulsivity"
-      ],
-      "variable_key": "diplomaticChannels",
-      "event_type": "static_variable",
-      "escalation": 2,
-      "persian_only": false,
-      "_from": "newsapi"
-    },
-    {
-      "headline": "Report: Iran Strikes Exposed Limits of U.S. Air Defenses, Prompting West Asia Missile Race",
-      "summary": "A report published by The Cradle states that Iranian missile operations during the U.S.-Israeli war on Iran exposed limits in advanced U.S. and allied air defense systems and has driven a regional missile race across West Asia. The assessment, attributed by T…",
-      "source": "Naturalnews.com",
-      "url": "https://www.naturalnews.com/2026-12-07-iran-strikes-showed-limits-us-air-defenses.html",
-      "bloc": "western",
-      "date": "2026-12-07",
-      "datetime": "2026-12-07T06:00:00Z",
-      "leaders": [
-        "Mojtaba Khamenei",
-        "Donald J. Trump",
-        "Benjamin Netanyahu"
-      ],
-      "watch_terms": [
-        "Iran war ceasefire"
-      ],
-      "dimensions": [
-        "survival",
-        "impulsivity"
-      ],
-      "variable_key": "diplomaticChannels",
-      "event_type": "static_variable",
-      "escalation": 3,
-      "persian_only": false,
-      "_from": "newsapi"
-    },
-    {
-      "headline": "From trench warfare to underground warfare: Is the West ready?",
-      "summary": "'The future of war may be fought by robots in the skies, but the side that has learned to fight below the surface as well, will have the advantage'",
-      "source": "Wnd.com",
-      "url": "https://www.wnd.com/2026/12/trench-warfare-underground-warfare-is-west-ready/",
-      "bloc": "western",
-      "date": "2026-12-06",
-      "datetime": "2026-12-06T19:41:13Z",
-      "leaders": [
-        "Mojtaba Khamenei",
-        "Donald J. Trump",
-        "Benjamin Netanyahu"
-      ],
-      "watch_terms": [
-        "Iran war ceasefire"
-      ],
-      "dimensions": [
-        "survival",
-        "impulsivity"
-      ],
-      "variable_key": "diplomaticChannels",
-      "event_type": "static_variable",
-      "escalation": 2,
-      "persian_only": false,
-      "_from": "newsapi"
-    },
-    {
-      "headline": "Bessent Claims Victory Over Iranian Oil Exports as Treasury Expands Sanctions",
-      "summary": "US Treasury Secretary Scott Bessent said on Tuesday that Iran's economic collapse is accelerating due to US pressure, as Washington imposed fresh sanctions targeting a shipping network accused of transporting millions of dollars' worth of oil for Tehran.",
-      "source": "gcaptain.com",
-      "url": "https://gcaptain.com/bessent-claims-victory-over-iranian-oil-exports-as-treasury-expands-sanctions/",
-      "bloc": "western",
-      "date": "2026-12-08",
-      "datetime": "2026-12-08T18:19:53Z",
+      "date": "2026-12-09",
+      "datetime": "2026-12-09T11:10:43Z",
       "leaders": [
         "Mojtaba Khamenei",
         "Mohammed bin Salman",
@@ -170,39 +170,13 @@
       "_from": "newsapi"
     },
     {
-      "headline": "U.S. Sanctions Oil Smuggling Network With Russian Ties",
-      "summary": "The United States sanctioned an international shipping network Tuesday that it says transported hundreds of millions of dollars' worth of Iranian oil, including shipments involving vessels linked to Iran's Revolutionary Guards. The man allegedly running the o…",
-      "source": "OilPrice.com",
-      "url": "https://oilprice.com/Latest-Energy-News/World-News/US-Sanctions-Oil-Smuggling-Network-With-Russian-Ties.html",
-      "bloc": "western",
-      "date": "2026-12-08",
-      "datetime": "2026-12-08T17:30:00Z",
-      "leaders": [
-        "Mojtaba Khamenei",
-        "Mohammed bin Salman",
-        "Xi Jinping"
-      ],
-      "watch_terms": [
-        "Strait of Hormuz"
-      ],
-      "dimensions": [
-        "survival",
-        "impulsivity"
-      ],
-      "variable_key": null,
-      "event_type": "leader_watch_term",
-      "escalation": 3,
-      "persian_only": false,
-      "_from": "newsapi"
-    },
-    {
-      "headline": "Why is the US lifting sanctions on some of Iran’s ‘shadow’ fleet?",
-      "summary": "Experts warn that lifting sanctions could benefit oil-exporting countries without significantly reducing energy prices.",
+      "headline": "New US sanctions on Iran’s oil trade: What are they, whom do they target?",
+      "summary": "Washington has identified a shipping network it says smuggled Iranian oil past its blockade.",
       "source": "Al Jazeera English",
-      "url": "https://www.aljazeera.com/news/2026/12/8/why-is-the-us-lifting-sanctions-on-some-of-irans-shadow-fleet",
+      "url": "https://www.aljazeera.com/news/2026/12/9/new-us-sanctions-on-irans-oil-trade-what-are-they-whom-do-they-target",
       "bloc": "regional",
-      "date": "2026-12-08",
-      "datetime": "2026-12-08T15:51:59Z",
+      "date": "2026-12-09",
+      "datetime": "2026-12-09T10:46:41Z",
       "leaders": [
         "Mojtaba Khamenei",
         "Mohammed bin Salman",
@@ -222,13 +196,65 @@
       "_from": "newsapi"
     },
     {
-      "headline": "Iran steps up attacks in the Strait of Hormuz — but CIA says Trump is waiting out desperate regime",
-      "summary": "President Trump is practicing \"strategic patience\" to wear out Iran's crippling economy rather than renew the war despite an uptick in attacks on ships in the Strait of Hormuz, the head of the CIA said.",
-      "source": "New York Post",
-      "url": "https://nypost.com/2026/12/07/world-news/iran-steps-up-attacks-in-the-strait-of-hormuz-but-cia-says-trump-is-waiting-out-desperate-regime/",
+      "headline": "Iran declares ‘public holiday’ over gas shortages exacerbated by war with US",
+      "summary": "Measures target all government offices and public institutions and will likely affect tens of millions of people",
+      "source": "The Irish Times",
+      "url": "https://www.irishtimes.com/world/middle-east/2026/12/09/iran-declares-public-holiday-over-gas-shortages-exacerbated-by-with-us/",
       "bloc": "western",
-      "date": "2026-12-07",
-      "datetime": "2026-12-07T23:21:44Z",
+      "date": "2026-12-09",
+      "datetime": "2026-12-09T07:35:34Z",
+      "leaders": [
+        "Mojtaba Khamenei",
+        "Mohammed bin Salman",
+        "Xi Jinping"
+      ],
+      "watch_terms": [
+        "Strait of Hormuz"
+      ],
+      "dimensions": [
+        "survival",
+        "impulsivity"
+      ],
+      "variable_key": null,
+      "event_type": "leader_watch_term",
+      "escalation": 2,
+      "persian_only": false,
+      "_from": "newsapi"
+    },
+    {
+      "headline": "Brent Climbs Back Above $90 as Middle East Tensions Rise",
+      "summary": "Crude oil prices reversed a dip from earlier this week after more reports about tankers hitting mines in the Strait of Hormuz and one LNG tanker getting targeted with a projectile. At the time of writing, Brent crude was trading at $90.89 per barrel, and West…",
+      "source": "OilPrice.com",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/Brent-Climbs-Back-Above-90-as-Middle-East-Tensions-Rise.html",
+      "bloc": "western",
+      "date": "2026-12-09",
+      "datetime": "2026-12-09T06:00:00Z",
+      "leaders": [
+        "Mojtaba Khamenei",
+        "Mohammed bin Salman",
+        "Xi Jinping"
+      ],
+      "watch_terms": [
+        "Strait of Hormuz"
+      ],
+      "dimensions": [
+        "survival",
+        "impulsivity"
+      ],
+      "variable_key": null,
+      "event_type": "leader_watch_term",
+      "escalation": 2,
+      "persian_only": false,
+      "_from": "newsapi"
+    },
+    {
+      "headline": "US sanctions global network it says helped transport Iranian oil in latest economic pressure tactic",
+      "summary": "Treasury Secretary Scott Bessent announced a new round of sanctions targeting Viktor Baranskyi for aiding Iranian oil shipments. Baranskyi allegedly leads a network of front companies transporting Iranian oil worth millions. Despite some countries cooperating…",
+      "source": "Economictimes.com",
+      "url": "https://m.economictimes.com/news/international/world-news/us-sanctions-global-network-it-says-helped-transport-iranian-oil-in-latest-economic-pressure-tactic/articleshow/136577178.cms",
+      "bloc": "western",
+      "date": "2026-12-09",
+      "datetime": "2026-12-09T01:26:07Z",
       "leaders": [
         "Mojtaba Khamenei",
         "Mohammed bin Salman",
@@ -244,6 +270,31 @@
       "variable_key": null,
       "event_type": "leader_watch_term",
       "escalation": 3,
+      "persian_only": false,
+      "_from": "newsapi"
+    },
+    {
+      "headline": "New escalation between Russia and Europe: Nuclear threats from Moscow, fears of an attack on NATO and Trump’s ultimatum",
+      "summary": "Estonia questions the Alliance’s readiness – Zelensky calls for US troops to remain in Europe\nThe post New escalation between Russia and Europe: Nuclear threats from Moscow, fears of an attack on NATO and Trump’s ultimatum appeared first on ProtoThema English.",
+      "source": "Protothema.gr",
+      "url": "https://en.protothema.gr/2026/12/09/new-escalation-between-russia-and-europe-nuclear-threats-from-moscow-fears-of-an-attack-on-nato-and-trumps-ultimatum/",
+      "bloc": "western",
+      "date": "2026-12-09",
+      "datetime": "2026-12-09T06:26:00Z",
+      "leaders": [
+        "Vladimir Putin"
+      ],
+      "watch_terms": [
+        "Putin Ukraine ceasefire"
+      ],
+      "dimensions": [
+        "survival",
+        "impulsivity",
+        "narcissism"
+      ],
+      "variable_key": null,
+      "event_type": "leader_watch_term",
+      "escalation": 4,
       "persian_only": false,
       "_from": "newsapi"
     },
@@ -290,6 +341,30 @@
         "survival",
         "impulsivity",
         "narcissism"
+      ],
+      "variable_key": null,
+      "event_type": "leader_watch_term",
+      "escalation": 2,
+      "persian_only": false,
+      "_from": "newsapi"
+    },
+    {
+      "headline": "An American-Chinese Security Dilemma",
+      "summary": "It’s gratifying to have Republican senators as upset about Jensen Huang’s profit-centeredness as Democrats are, but there’s an underlying idea of competition with China that is dangerous. This article from a couple of weeks ago lays out a remarkable situation…",
+      "source": "Lawyersgunsmoneyblog.com",
+      "url": "https://www.lawyersgunsmoneyblog.com/2026/12/an-american-chinese-security-dilemma",
+      "bloc": "western",
+      "date": "2026-12-08",
+      "datetime": "2026-12-08T23:44:22Z",
+      "leaders": [
+        "Xi Jinping"
+      ],
+      "watch_terms": [
+        "Xi Jinping China"
+      ],
+      "dimensions": [
+        "survival",
+        "impulsivity"
       ],
       "variable_key": null,
       "event_type": "leader_watch_term",
@@ -372,33 +447,6 @@
       "_from": "newsapi"
     },
     {
-      "headline": "US no longer seeking agreement with Iran, wants end to war: Trump",
-      "summary": "The US president said Washington was pursuing a long-term resolution to the conflict, while adding that he would not object to a change in Iran's leadership",
-      "source": "Business Standard",
-      "url": "https://www.business-standard.com/world-news/us-no-longer-seeking-agreement-with-iran-wants-end-to-war-trump-126120200044_1.html",
-      "bloc": "western",
-      "date": "2026-12-02",
-      "datetime": "2026-12-02T04:18:58Z",
-      "leaders": [
-        "Kim Jong-un",
-        "Vladimir Putin",
-        "General Asim Munir"
-      ],
-      "watch_terms": [
-        "nuclear signalling threat"
-      ],
-      "dimensions": [
-        "impulsivity",
-        "survival",
-        "narcissism"
-      ],
-      "variable_key": "nuclearSignalling",
-      "event_type": "static_variable",
-      "escalation": 4,
-      "persian_only": false,
-      "_from": "newsapi"
-    },
-    {
       "headline": "Moscow Warns U.S. Space Weapons Tests Bring World Closer to “Point of No Return”",
       "summary": "Russian Foreign Ministry spokeswoman Maria Zakharova said that U.S. tests of space weapons endanger the entire world, in remarks published Dec. 5, 2026, according to the state-run RT news outlet [1]. The statement followed an announcement by U.S. President Do…",
       "source": "Naturalnews.com",
@@ -406,31 +454,6 @@
       "bloc": "western",
       "date": "2026-12-07",
       "datetime": "2026-12-07T06:00:00Z",
-      "leaders": [
-        "Vladimir Putin",
-        "Donald J. Trump"
-      ],
-      "watch_terms": [
-        "arms control New"
-      ],
-      "dimensions": [
-        "accountability",
-        "values"
-      ],
-      "variable_key": "armsControlArchitecture",
-      "event_type": "static_variable",
-      "escalation": 2,
-      "persian_only": false,
-      "_from": "newsapi"
-    },
-    {
-      "headline": "Why AI Is Artificial Idiocy",
-      "summary": "Nadezhda Azhgikhina\n\n\n\nAn interview with Grigory Yavlinsky.\r\n\n\r\n\n\nThe post Why AI Is Artificial Idiocy appeared first on The Nation.",
-      "source": "Thenation.com",
-      "url": "https://www.thenation.com/article/world/russian-opposition-yabloko-ukraine-ceasefire/",
-      "bloc": "western",
-      "date": "2026-12-02",
-      "datetime": "2026-12-02T10:00:00Z",
       "leaders": [
         "Vladimir Putin",
         "Donald J. Trump"

@@ -1,5 +1,5 @@
 {
-  "ts": "2026-12-10T13:46:29.902Z",
+  "ts": "2026-12-11T09:01:08.568Z",
   "lookback_days": 7,
   "generated_by": "AGRA GitHub Action",
   "sources_used": {
@@ -8,11 +8,37 @@
     "claude": true
   },
   "live_variables": {
-    "oilPrice": 91,
-    "oilStress": 38,
-    "updatedAt": "2026-12-10T13:46:29.902Z"
+    "oilPrice": 86,
+    "oilStress": 30,
+    "updatedAt": "2026-12-11T09:01:08.568Z"
   },
   "items": [
+    {
+      "headline": "Rubioâs cold state doctrine: Washington pledges allegiance to Zionist goals in the Middle East, not peace",
+      "summary": "In a lengthy end-of-year press conference that stretched more than two-and-a-half hours, U.S. Secretary of State Marco Rubio delivered a clinical re-affirmation of American foreign policy that should unsettle anyone who believed the Trump administration’s “Am…",
+      "source": "Naturalnews.com",
+      "url": "https://www.naturalnews.com/2026-12-10-rubios-state-doctrine-washington-pledges-allegiance-zionist.html",
+      "bloc": "western",
+      "date": "2026-12-10",
+      "datetime": "2026-12-10T06:00:00Z",
+      "leaders": [
+        "Mojtaba Khamenei",
+        "Donald J. Trump",
+        "Benjamin Netanyahu"
+      ],
+      "watch_terms": [
+        "Iran war ceasefire"
+      ],
+      "dimensions": [
+        "survival",
+        "impulsivity"
+      ],
+      "variable_key": "diplomaticChannels",
+      "event_type": "static_variable",
+      "escalation": 2,
+      "persian_only": false,
+      "_from": "newsapi"
+    },
     {
       "headline": "Hezbollah v the Lebanese state: Key flashpoints since 2008",
       "summary": "A timeline of events leading up to present day protests across Lebanon.",
@@ -118,28 +144,80 @@
       "_from": "newsapi"
     },
     {
-      "headline": "Ending the War",
-      "summary": "Robert L. Borosage\n\n\n\nWill Democrats do what voters demand?\r\n\n\r\n\n\nThe post Ending the War appeared first on The Nation.",
-      "source": "Thenation.com",
-      "url": "https://www.thenation.com/article/politics/democrats-iran-war-america-forever-wars/",
+      "headline": "Iran’s sanctions-busting oil trader is off death row and back in business in London",
+      "summary": "Mehdi Shams was once a convicted embezzler on death row.",
+      "source": "New York Post",
+      "url": "https://nypost.com/2026/12/09/world-news/irans-sanctions-busting-oil-trader-is-off-death-row-and-back-in-business-in-london/",
       "bloc": "western",
-      "date": "2026-12-08",
-      "datetime": "2026-12-08T10:00:00Z",
+      "date": "2026-12-09",
+      "datetime": "2026-12-09T16:14:19Z",
       "leaders": [
         "Mojtaba Khamenei",
-        "Donald J. Trump",
-        "Benjamin Netanyahu"
+        "Mohammed bin Salman",
+        "Xi Jinping"
       ],
       "watch_terms": [
-        "Iran war ceasefire"
+        "Strait of Hormuz"
       ],
       "dimensions": [
         "survival",
         "impulsivity"
       ],
-      "variable_key": "diplomaticChannels",
-      "event_type": "static_variable",
-      "escalation": 2,
+      "variable_key": null,
+      "event_type": "leader_watch_term",
+      "escalation": 3,
+      "persian_only": false,
+      "_from": "newsapi"
+    },
+    {
+      "headline": "Oil Slips as US Stockpiles Swell, but Brent Holds Near $90 as Hormuz Tanker Attacks Keep Supply Fears Alive",
+      "summary": "Oil prices edged lower after US inventory data pointed to rising supply, but attacks near the Strait of Hormuz and limited shipping traffic continued to support the market.",
+      "source": "Ibtimes.com.au",
+      "url": "https://www.ibtimes.com.au/oil-prices-us-inventories-strait-hormuz-risks-1880141",
+      "bloc": "western",
+      "date": "2026-12-09",
+      "datetime": "2026-12-09T14:23:29Z",
+      "leaders": [
+        "Mojtaba Khamenei",
+        "Mohammed bin Salman",
+        "Xi Jinping"
+      ],
+      "watch_terms": [
+        "Strait of Hormuz"
+      ],
+      "dimensions": [
+        "survival",
+        "impulsivity"
+      ],
+      "variable_key": null,
+      "event_type": "leader_watch_term",
+      "escalation": 3,
+      "persian_only": false,
+      "_from": "newsapi"
+    },
+    {
+      "headline": "Strait of Hormuz Crisis Deepens as Iran Steps Up Near-Daily Tanker Attacks and Chevron CEO Warns It Can't Last",
+      "summary": "Iran has intensified attacks on shipping near the Strait of Hormuz, threatening Gulf energy exports as insurers, analysts and officials warn of growing risks to tanker traffic.",
+      "source": "Ibtimes.com.au",
+      "url": "https://www.ibtimes.com.au/iran-attacks-threaten-strait-hormuz-energy-shipments-1880143",
+      "bloc": "western",
+      "date": "2026-12-09",
+      "datetime": "2026-12-09T14:23:07Z",
+      "leaders": [
+        "Mojtaba Khamenei",
+        "Mohammed bin Salman",
+        "Xi Jinping"
+      ],
+      "watch_terms": [
+        "Strait of Hormuz"
+      ],
+      "dimensions": [
+        "survival",
+        "impulsivity"
+      ],
+      "variable_key": null,
+      "event_type": "leader_watch_term",
+      "escalation": 3,
       "persian_only": false,
       "_from": "newsapi"
     },
@@ -177,84 +255,6 @@
       "bloc": "regional",
       "date": "2026-12-09",
       "datetime": "2026-12-09T10:46:41Z",
-      "leaders": [
-        "Mojtaba Khamenei",
-        "Mohammed bin Salman",
-        "Xi Jinping"
-      ],
-      "watch_terms": [
-        "Strait of Hormuz"
-      ],
-      "dimensions": [
-        "survival",
-        "impulsivity"
-      ],
-      "variable_key": null,
-      "event_type": "leader_watch_term",
-      "escalation": 3,
-      "persian_only": false,
-      "_from": "newsapi"
-    },
-    {
-      "headline": "Iran declares ‘public holiday’ over gas shortages exacerbated by war with US",
-      "summary": "Measures target all government offices and public institutions and will likely affect tens of millions of people",
-      "source": "The Irish Times",
-      "url": "https://www.irishtimes.com/world/middle-east/2026/12/09/iran-declares-public-holiday-over-gas-shortages-exacerbated-by-with-us/",
-      "bloc": "western",
-      "date": "2026-12-09",
-      "datetime": "2026-12-09T07:35:34Z",
-      "leaders": [
-        "Mojtaba Khamenei",
-        "Mohammed bin Salman",
-        "Xi Jinping"
-      ],
-      "watch_terms": [
-        "Strait of Hormuz"
-      ],
-      "dimensions": [
-        "survival",
-        "impulsivity"
-      ],
-      "variable_key": null,
-      "event_type": "leader_watch_term",
-      "escalation": 2,
-      "persian_only": false,
-      "_from": "newsapi"
-    },
-    {
-      "headline": "Brent Climbs Back Above $90 as Middle East Tensions Rise",
-      "summary": "Crude oil prices reversed a dip from earlier this week after more reports about tankers hitting mines in the Strait of Hormuz and one LNG tanker getting targeted with a projectile. At the time of writing, Brent crude was trading at $90.89 per barrel, and West…",
-      "source": "OilPrice.com",
-      "url": "https://oilprice.com/Latest-Energy-News/World-News/Brent-Climbs-Back-Above-90-as-Middle-East-Tensions-Rise.html",
-      "bloc": "western",
-      "date": "2026-12-09",
-      "datetime": "2026-12-09T06:00:00Z",
-      "leaders": [
-        "Mojtaba Khamenei",
-        "Mohammed bin Salman",
-        "Xi Jinping"
-      ],
-      "watch_terms": [
-        "Strait of Hormuz"
-      ],
-      "dimensions": [
-        "survival",
-        "impulsivity"
-      ],
-      "variable_key": null,
-      "event_type": "leader_watch_term",
-      "escalation": 2,
-      "persian_only": false,
-      "_from": "newsapi"
-    },
-    {
-      "headline": "US sanctions global network it says helped transport Iranian oil in latest economic pressure tactic",
-      "summary": "Treasury Secretary Scott Bessent announced a new round of sanctions targeting Viktor Baranskyi for aiding Iranian oil shipments. Baranskyi allegedly leads a network of front companies transporting Iranian oil worth millions. Despite some countries cooperating…",
-      "source": "Economictimes.com",
-      "url": "https://m.economictimes.com/news/international/world-news/us-sanctions-global-network-it-says-helped-transport-iranian-oil-in-latest-economic-pressure-tactic/articleshow/136577178.cms",
-      "bloc": "western",
-      "date": "2026-12-09",
-      "datetime": "2026-12-09T01:26:07Z",
       "leaders": [
         "Mojtaba Khamenei",
         "Mohammed bin Salman",

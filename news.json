@@ -1,5 +1,5 @@
 {
-  "ts": "2026-12-12T21:49:32.849Z",
+  "ts": "2026-12-13T12:28:09.991Z",
   "lookback_days": 7,
   "generated_by": "AGRA GitHub Action",
   "sources_used": {
@@ -10,9 +10,35 @@
   "live_variables": {
     "oilPrice": 85,
     "oilStress": 28,
-    "updatedAt": "2026-12-12T21:49:32.849Z"
+    "updatedAt": "2026-12-13T12:28:09.991Z"
   },
   "items": [
+    {
+      "headline": "Why Saudi Arabia is struggling to stop Houthi drones from hitting Riyadh's skyline",
+      "summary": "Shattered windows on Riyadh's iconic Kingdom Tower have become the latest symbol of a conflict Saudi Arabia can no longer contain. As Iran-backed Houthi strikes batter the Saudi economy and threaten Crown Prince Mohammed bin Salman's Vision 2030 ambitions, Ri…",
+      "source": "CBC News",
+      "url": "https://www.cbc.ca/news/world/houthi-attacks-saudi-arabia-riyadh-skyscrapers-9.7457627",
+      "bloc": "western",
+      "date": "2026-12-12",
+      "datetime": "2026-12-12T09:00:00Z",
+      "leaders": [
+        "Mojtaba Khamenei",
+        "Donald J. Trump",
+        "Benjamin Netanyahu"
+      ],
+      "watch_terms": [
+        "Iran war ceasefire"
+      ],
+      "dimensions": [
+        "survival",
+        "impulsivity"
+      ],
+      "variable_key": "diplomaticChannels",
+      "event_type": "static_variable",
+      "escalation": 3,
+      "persian_only": false,
+      "_from": "newsapi"
+    },
     {
       "headline": "Trump Admin Ends TPS for Lebanon After UN Warns of Israeli War Crimes There",
       "summary": "The decision comes at a time of great volatility, ongoing Israeli occupation, and a humanitarian crisis in Lebanon.",
@@ -99,32 +125,6 @@
       "bloc": "regional",
       "date": "2026-12-11",
       "datetime": "2026-12-11T11:05:38Z",
-      "leaders": [
-        "Mojtaba Khamenei",
-        "Donald J. Trump",
-        "Benjamin Netanyahu"
-      ],
-      "watch_terms": [
-        "Iran war ceasefire"
-      ],
-      "dimensions": [
-        "survival",
-        "impulsivity"
-      ],
-      "variable_key": "diplomaticChannels",
-      "event_type": "static_variable",
-      "escalation": 2,
-      "persian_only": false,
-      "_from": "newsapi"
-    },
-    {
-      "headline": "Beyond Netanyahu: Changing the Government, Preserving the Regime",
-      "summary": "Israel's October 27 election has produced a potentially historic political realignment, but not an electoral mandate for fundamental change",
-      "source": "Juancole.com",
-      "url": "https://www.juancole.com/2026/12/netanyahu-government-preserving.html",
-      "bloc": "western",
-      "date": "2026-12-11",
-      "datetime": "2026-12-11T05:15:10Z",
       "leaders": [
         "Mojtaba Khamenei",
         "Donald J. Trump",
@@ -373,31 +373,6 @@
       "_from": "newsapi"
     },
     {
-      "headline": "Defence Secretary Wes Streeting signals support for Nato to shoot down Russian missiles and drones - as five are killed in blast at nuclear weapons research base",
-      "summary": "Streeting said Poland is right about the importance of protecting Nato airspace around the Ukrainian border, after Poland urged the alliance to consider shooting down missiles and drones over Ukraine.",
-      "source": "Dailymail.com",
-      "url": "https://www.dailymail.com/news/article-16346761/Defence-Secretary-Wes-Streeting-Nato-shoot-Russian-missiles-drones-five-killed-blast-nuclear-weapons-research-base.html",
-      "bloc": "western",
-      "date": "2026-12-05",
-      "datetime": "2026-12-05T01:50:41Z",
-      "leaders": [
-        "Vladimir Putin"
-      ],
-      "watch_terms": [
-        "Putin Ukraine ceasefire"
-      ],
-      "dimensions": [
-        "survival",
-        "impulsivity",
-        "narcissism"
-      ],
-      "variable_key": null,
-      "event_type": "leader_watch_term",
-      "escalation": 4,
-      "persian_only": false,
-      "_from": "newsapi"
-    },
-    {
       "headline": "Pyongyang warns US, South Korea ‘will pay dearly’ for calls to drop nuclear programme",
       "summary": "North Korea's foreign ministry slammed calls for it to denuclearise as \"the most serious provocation and utterly unpardonable hostile act of forcing us to abdicate our sovereignty, state and constitution\", the Korean Central News Agency reported.",
       "source": "CNA",
@@ -490,6 +465,32 @@
       ],
       "variable_key": null,
       "event_type": "leader_watch_term",
+      "escalation": 2,
+      "persian_only": false,
+      "_from": "newsapi"
+    },
+    {
+      "headline": "Oil falls to lowest level since August amid US economy slowdown concerns",
+      "summary": "Brent crude futures settled at $84.77 a barrel, down $5.41, or 6%. US West Texas Intermediate crude futures finished ​at $77.20 a barrel, down $4.71, or 5.75%",
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/world-news/oil-falls-to-lowest-level-since-august-amid-us-economy-slowdown-concerns-126121200050_1.html",
+      "bloc": "western",
+      "date": "2026-12-12",
+      "datetime": "2026-12-12T01:52:40Z",
+      "leaders": [
+        "Mohammed bin Salman",
+        "Mojtaba Khamenei",
+        "Donald J. Trump"
+      ],
+      "watch_terms": [
+        "oil Brent crude"
+      ],
+      "dimensions": [
+        "survival",
+        "values"
+      ],
+      "variable_key": "oilPrice",
+      "event_type": "static_variable",
       "escalation": 2,
       "persian_only": false,
       "_from": "newsapi"

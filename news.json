@@ -1,5 +1,5 @@
 {
-  "ts": "2026-12-13T12:28:09.991Z",
+  "ts": "2026-12-14T07:30:59.272Z",
   "lookback_days": 7,
   "generated_by": "AGRA GitHub Action",
   "sources_used": {
@@ -9,8 +9,8 @@
   },
   "live_variables": {
     "oilPrice": 85,
-    "oilStress": 28,
-    "updatedAt": "2026-12-13T12:28:09.991Z"
+    "oilStress": 29,
+    "updatedAt": "2026-12-14T07:30:59.272Z"
   },
   "items": [
     {
@@ -398,6 +398,30 @@
       "_from": "newsapi"
     },
     {
+      "headline": "UK downplays China’s suggestions of new military ties: What that means",
+      "summary": "Several pain points remain between the two despite former Prime Minister Keir Starmer's efforts to mend ties.",
+      "source": "Al Jazeera English",
+      "url": "https://www.aljazeera.com/news/2026/12/12/uk-downplays-chinas-claims-of-new-military-ties-what-that-means",
+      "bloc": "regional",
+      "date": "2026-12-12",
+      "datetime": "2026-12-12T13:51:50Z",
+      "leaders": [
+        "Xi Jinping"
+      ],
+      "watch_terms": [
+        "Xi Jinping China"
+      ],
+      "dimensions": [
+        "survival",
+        "impulsivity"
+      ],
+      "variable_key": null,
+      "event_type": "leader_watch_term",
+      "escalation": 2,
+      "persian_only": false,
+      "_from": "newsapi"
+    },
+    {
       "headline": "An American-Chinese Security Dilemma",
       "summary": "It’s gratifying to have Republican senators as upset about Jensen Huang’s profit-centeredness as Democrats are, but there’s an underlying idea of competition with China that is dangerous. This article from a couple of weeks ago lays out a remarkable situation…",
       "source": "Lawyersgunsmoneyblog.com",
@@ -470,6 +494,84 @@
       "_from": "newsapi"
     },
     {
+      "headline": "Oil prices slump 6% to lowest since August on easing Iran war concerns",
+      "summary": "Brent crude settled at $84.77 a barrel and US WTI at $77.20, with rising inventories, concerns over US economic growth and political developments weighing on prices",
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/markets/commodities/oil-prices-slump-6-to-lowest-since-august-on-easing-iran-war-concerns-126121300144_1.html",
+      "bloc": "western",
+      "date": "2026-12-13",
+      "datetime": "2026-12-13T03:49:06Z",
+      "leaders": [
+        "Mohammed bin Salman",
+        "Mojtaba Khamenei",
+        "Donald J. Trump"
+      ],
+      "watch_terms": [
+        "oil Brent crude"
+      ],
+      "dimensions": [
+        "survival",
+        "values"
+      ],
+      "variable_key": "oilPrice",
+      "event_type": "static_variable",
+      "escalation": 2,
+      "persian_only": false,
+      "_from": "newsapi"
+    },
+    {
+      "headline": "Airlines Face 18% Higher Fuel Spending as Cheap Hedges Expire",
+      "summary": "Airlines are set to spend 18% more on fuel next year even though jet fuel prices are forecast to rise less than 4%, largely as the cheap hedges that cushioned this year's spike run out. Those hedges were mostly tied to crude oil, while the refining margin on …",
+      "source": "OilPrice.com",
+      "url": "https://oilprice.com/Energy/Energy-General/Airlines-Face-18-Higher-Fuel-Spending-as-Cheap-Hedges-Expire.html",
+      "bloc": "western",
+      "date": "2026-12-13",
+      "datetime": "2026-12-13T00:00:00Z",
+      "leaders": [
+        "Mohammed bin Salman",
+        "Mojtaba Khamenei",
+        "Donald J. Trump"
+      ],
+      "watch_terms": [
+        "oil Brent crude"
+      ],
+      "dimensions": [
+        "survival",
+        "values"
+      ],
+      "variable_key": "oilPrice",
+      "event_type": "static_variable",
+      "escalation": 2,
+      "persian_only": false,
+      "_from": "newsapi"
+    },
+    {
+      "headline": "Oil Prices Plunge To Lowest Since August As Netanyahu Ouster And House Iran War Vote Drain Risk Premium",
+      "summary": "Oil prices fell about 6% to their lowest level since August as political developments involving Israel, Iran and the United States reduced fears of prolonged Middle East supply disruptions.",
+      "source": "Ibtimes.com.au",
+      "url": "https://www.ibtimes.com.au/oil-prices-fall-middle-east-tensions-ease-1880369",
+      "bloc": "western",
+      "date": "2026-12-12",
+      "datetime": "2026-12-12T15:05:23Z",
+      "leaders": [
+        "Mohammed bin Salman",
+        "Mojtaba Khamenei",
+        "Donald J. Trump"
+      ],
+      "watch_terms": [
+        "oil Brent crude"
+      ],
+      "dimensions": [
+        "survival",
+        "values"
+      ],
+      "variable_key": "oilPrice",
+      "event_type": "static_variable",
+      "escalation": 2,
+      "persian_only": false,
+      "_from": "newsapi"
+    },
+    {
       "headline": "Oil falls to lowest level since August amid US economy slowdown concerns",
       "summary": "Brent crude futures settled at $84.77 a barrel, down $5.41, or 6%. US West Texas Intermediate crude futures finished ​at $77.20 a barrel, down $4.71, or 5.75%",
       "source": "Business Standard",
@@ -522,54 +624,27 @@
       "_from": "newsapi"
     },
     {
-      "headline": "Brent, WTI crude oil prices fall to lowest levels since August: What it means for India",
-      "summary": "Global crude oil prices have fallen to their lowest levels in nearly four months as political developments ease concerns over Middle Eastern oil supplies. The decline could bring economic relief to India through lower import costs and inflation. Will petrol a…",
-      "source": "News9live.com",
-      "url": "https://www.news9live.com/business/biz-news/brent-wti-crude-oil-prices-fall-four-month-low-impact-india-petrol-diesel-3032299",
+      "headline": "New Congress Faces Pressure to Address Nuclear Disarmament Agenda",
+      "summary": "The newly convened Congress is expected to take up nuclear disarmament legislation, an issue that advocates say has been largely absent from Capitol Hill’s agenda for decades. According to an op-ed published by Ivana Nikolic Hughes, president of the Nuclear A…",
+      "source": "Naturalnews.com",
+      "url": "https://www.naturalnews.com/2026-12-13-new-congress-faces-pressure-address-nuclear-disarmament.html",
       "bloc": "western",
-      "date": "2026-12-11",
-      "datetime": "2026-12-11T11:32:29Z",
+      "date": "2026-12-13",
+      "datetime": "2026-12-13T06:00:00Z",
       "leaders": [
-        "Mohammed bin Salman",
-        "Mojtaba Khamenei",
+        "Vladimir Putin",
         "Donald J. Trump"
       ],
       "watch_terms": [
-        "oil Brent crude"
+        "arms control New"
       ],
       "dimensions": [
-        "survival",
+        "accountability",
         "values"
       ],
-      "variable_key": "oilPrice",
+      "variable_key": "armsControlArchitecture",
       "event_type": "static_variable",
-      "escalation": 2,
-      "persian_only": false,
-      "_from": "newsapi"
-    },
-    {
-      "headline": "Current price of oil as of December 7, 2026",
-      "summary": "When oil prices change, it affects your energy costs—and even the price of everyday items. Here’s why.",
-      "source": "Fortune",
-      "url": "https://fortune.com/article/price-of-oil-12-07-2026/",
-      "bloc": "western",
-      "date": "2026-12-07",
-      "datetime": "2026-12-07T13:30:00Z",
-      "leaders": [
-        "Mohammed bin Salman",
-        "Mojtaba Khamenei",
-        "Donald J. Trump"
-      ],
-      "watch_terms": [
-        "oil Brent crude"
-      ],
-      "dimensions": [
-        "survival",
-        "values"
-      ],
-      "variable_key": "oilPrice",
-      "event_type": "static_variable",
-      "escalation": 2,
+      "escalation": 4,
       "persian_only": false,
       "_from": "newsapi"
     },
@@ -595,29 +670,6 @@
       "variable_key": "armsControlArchitecture",
       "event_type": "static_variable",
       "escalation": 2,
-      "persian_only": false,
-      "_from": "newsapi"
-    },
-    {
-      "headline": "Oil futures may stay under pressure next week amid geopolitical tensions: Analysts",
-      "summary": "With exports approaching pre-war levels, the global crude market moved into a surplus in October for the first time since the conflict began, putting pressure on prices of crude and refined fuels.",
-      "source": "BusinessLine",
-      "url": "https://www.thehindubusinessline.com/markets/commodities/oil-futures-may-stay-under-pressure-next-week-amid-geopolitical-tensions-analysts/article71783532.ece",
-      "bloc": "western",
-      "date": "2026-12-06",
-      "datetime": "2026-12-06T11:13:30Z",
-      "leaders": [],
-      "watch_terms": [
-        "oil refinery port"
-      ],
-      "dimensions": [
-        "survival",
-        "impulsivity",
-        "accountability"
-      ],
-      "variable_key": null,
-      "event_type": "infrastructure_attack",
-      "escalation": 3,
       "persian_only": false,
       "_from": "newsapi"
     }

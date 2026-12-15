@@ -1,5 +1,5 @@
 {
-  "ts": "2026-12-14T07:30:59.272Z",
+  "ts": "2026-12-15T09:47:13.512Z",
   "lookback_days": 7,
   "generated_by": "AGRA GitHub Action",
   "sources_used": {
@@ -8,11 +8,115 @@
     "claude": true
   },
   "live_variables": {
-    "oilPrice": 85,
-    "oilStress": 29,
-    "updatedAt": "2026-12-14T07:30:59.272Z"
+    "oilPrice": 84,
+    "oilStress": 27,
+    "updatedAt": "2026-12-15T09:47:13.512Z"
   },
   "items": [
+    {
+      "headline": "Trump to host Israeli Prime Minister Gadi Eisenkot at Mar-a-Lago next week",
+      "summary": "The two leaders are expected to discuss Gaza and the war in Iran, as the US-Israeli alliance comes under scrutiny.",
+      "source": "Al Jazeera English",
+      "url": "https://www.aljazeera.com/news/2026/12/14/trump-to-host-israeli-prime-minister-gadi-eisenkot-at-mar-a-lago-next-week",
+      "bloc": "regional",
+      "date": "2026-12-14",
+      "datetime": "2026-12-14T00:05:57Z",
+      "leaders": [
+        "Mojtaba Khamenei",
+        "Donald J. Trump",
+        "Benjamin Netanyahu"
+      ],
+      "watch_terms": [
+        "Iran war ceasefire"
+      ],
+      "dimensions": [
+        "survival",
+        "impulsivity"
+      ],
+      "variable_key": "diplomaticChannels",
+      "event_type": "static_variable",
+      "escalation": 2,
+      "persian_only": false,
+      "_from": "newsapi"
+    },
+    {
+      "headline": "Amidst US-Israeli Push for Proxy War, Lebanese Protesters Reject Foreign Interference",
+      "summary": "Reprinted from Dragnet Substack with permission. Protests erupted in Lebanon this past week over the decision by the Lebanese government on December 1, 2026, to refer a case against Hezbollah members to the Judicial Council, the latest provocative move in the…",
+      "source": "Antiwar.com",
+      "url": "https://original.antiwar.com/harrison_berger/2026/12/13/amidst-us-israeli-push-for-proxy-war-lebanese-protesters-reject-foreign-interference/",
+      "bloc": "western",
+      "date": "2026-12-14",
+      "datetime": "2026-12-14T00:00:50Z",
+      "leaders": [
+        "Mojtaba Khamenei",
+        "Donald J. Trump",
+        "Benjamin Netanyahu"
+      ],
+      "watch_terms": [
+        "Iran war ceasefire"
+      ],
+      "dimensions": [
+        "survival",
+        "impulsivity"
+      ],
+      "variable_key": "diplomaticChannels",
+      "event_type": "static_variable",
+      "escalation": 2,
+      "persian_only": false,
+      "_from": "newsapi"
+    },
+    {
+      "headline": "Beyond Netanyahu: Changing the Government, Preserving the Regime",
+      "summary": "Gadi Eisenkot’s prospective coalition brings together forces that would otherwise struggle to govern together, united principally by opposition to Netanyahu and the desire to restore institutional stability. Yet its parliamentary dependence on Arab representa…",
+      "source": "Antiwar.com",
+      "url": "https://original.antiwar.com/dan_steinbock/2026/12/13/beyond-netanyahu-changing-the-government-preserving-the-regime/",
+      "bloc": "western",
+      "date": "2026-12-14",
+      "datetime": "2026-12-14T00:00:44Z",
+      "leaders": [
+        "Mojtaba Khamenei",
+        "Donald J. Trump",
+        "Benjamin Netanyahu"
+      ],
+      "watch_terms": [
+        "Iran war ceasefire"
+      ],
+      "dimensions": [
+        "survival",
+        "impulsivity"
+      ],
+      "variable_key": "diplomaticChannels",
+      "event_type": "static_variable",
+      "escalation": 2,
+      "persian_only": false,
+      "_from": "newsapi"
+    },
+    {
+      "headline": "The Global Cry for Justice: From Reaction to Resistance to a Socialist Future",
+      "summary": "There’s a visceral satisfaction in watching the Republican Party suffer such dramatic losses in the recent US midterm elections. For President Donald Trump and his MAGA collaborators, the midterms represented a sweeping public rejection of their far-right pol…",
+      "source": "Common Dreams",
+      "url": "https://www.commondreams.org/opinion/global-cry-for-justice",
+      "bloc": "western",
+      "date": "2026-12-13",
+      "datetime": "2026-12-13T12:31:01Z",
+      "leaders": [
+        "Mojtaba Khamenei",
+        "Donald J. Trump",
+        "Benjamin Netanyahu"
+      ],
+      "watch_terms": [
+        "Iran war ceasefire"
+      ],
+      "dimensions": [
+        "survival",
+        "impulsivity"
+      ],
+      "variable_key": "diplomaticChannels",
+      "event_type": "static_variable",
+      "escalation": 2,
+      "persian_only": false,
+      "_from": "newsapi"
+    },
     {
       "headline": "Why Saudi Arabia is struggling to stop Houthi drones from hitting Riyadh's skyline",
       "summary": "Shattered windows on Riyadh's iconic Kingdom Tower have become the latest symbol of a conflict Saudi Arabia can no longer contain. As Iran-backed Houthi strikes batter the Saudi economy and threaten Crown Prince Mohammed bin Salman's Vision 2030 ambitions, Ri…",
@@ -40,105 +144,53 @@
       "_from": "newsapi"
     },
     {
-      "headline": "Trump Admin Ends TPS for Lebanon After UN Warns of Israeli War Crimes There",
-      "summary": "The decision comes at a time of great volatility, ongoing Israeli occupation, and a humanitarian crisis in Lebanon.",
-      "source": "Truthout",
-      "url": "https://truthout.org/articles/trump-admin-ends-tps-for-lebanon-after-un-warns-of-israeli-war-crimes-there/",
+      "headline": "Strait Of Hormuz Latest: Tanker Ablaze After Mystery Strike As Iran Claims Mine Hits And Attacks Kuwait Base",
+      "summary": "A tanker caught fire after an unidentified projectile strike near Oman as Iran reported further mine incidents and a drone attack, intensifying security concerns around the Strait of Hormuz.",
+      "source": "Ibtimes.com.au",
+      "url": "https://www.ibtimes.com.au/tanker-fire-projectile-strike-strait-hormuz-tensions-1880452",
       "bloc": "western",
-      "date": "2026-12-11",
-      "datetime": "2026-12-11T18:11:53Z",
+      "date": "2026-12-14",
+      "datetime": "2026-12-14T09:07:34Z",
       "leaders": [
         "Mojtaba Khamenei",
-        "Donald J. Trump",
-        "Benjamin Netanyahu"
+        "Mohammed bin Salman",
+        "Xi Jinping"
       ],
       "watch_terms": [
-        "Iran war ceasefire"
+        "Strait of Hormuz"
       ],
       "dimensions": [
         "survival",
         "impulsivity"
       ],
-      "variable_key": "diplomaticChannels",
-      "event_type": "static_variable",
-      "escalation": 2,
+      "variable_key": null,
+      "event_type": "leader_watch_term",
+      "escalation": 3,
       "persian_only": false,
       "_from": "newsapi"
     },
     {
-      "headline": "How strong is Hamas in Gaza after years of war?",
-      "summary": "More than three years after the October 7 attacks, Hamas has lost much of its military leadership and suffered heavy losses. Yet the group remains armed and controls parts of Gaza.",
-      "source": "DW (English)",
-      "url": "https://www.dw.com/en/how-strong-is-hamas-in-gaza-after-years-of-war/a-80191879",
+      "headline": "Iran claims three oil tankers hit mines and caught fire in the Strait of Hormuz",
+      "summary": "Iran's Islamic Revolutionary Guard Corps Navy said the incidents happened despite U.S. military escorts of tankers through the economically crucial strait.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/13/iran-strait-of-hormuz-tankers-mine-strikes.html",
       "bloc": "western",
-      "date": "2026-12-11",
-      "datetime": "2026-12-11T13:57:00Z",
+      "date": "2026-12-13",
+      "datetime": "2026-12-13T13:40:54Z",
       "leaders": [
         "Mojtaba Khamenei",
-        "Donald J. Trump",
-        "Benjamin Netanyahu"
+        "Mohammed bin Salman",
+        "Xi Jinping"
       ],
       "watch_terms": [
-        "Iran war ceasefire"
+        "Strait of Hormuz"
       ],
       "dimensions": [
         "survival",
         "impulsivity"
       ],
-      "variable_key": "diplomaticChannels",
-      "event_type": "static_variable",
-      "escalation": 2,
-      "persian_only": false,
-      "_from": "newsapi"
-    },
-    {
-      "headline": "New Israeli leader likely to visit D.C. quickly, U.S. envoy says",
-      "summary": "New Prime Minister Gadi Eisenkot will likely visit the White House in \"a matter of weeks,\" U.S. Ambassador to Israel Mike Huckabee tells CBS News.",
-      "source": "CBS News",
-      "url": "https://www.cbsnews.com/news/israel-gadi-eisenkot-visit-us-trump-soon-huckabee-cbs-interview/",
-      "bloc": "western",
-      "date": "2026-12-11",
-      "datetime": "2026-12-11T13:31:58Z",
-      "leaders": [
-        "Mojtaba Khamenei",
-        "Donald J. Trump",
-        "Benjamin Netanyahu"
-      ],
-      "watch_terms": [
-        "Iran war ceasefire"
-      ],
-      "dimensions": [
-        "survival",
-        "impulsivity"
-      ],
-      "variable_key": "diplomaticChannels",
-      "event_type": "static_variable",
-      "escalation": 2,
-      "persian_only": false,
-      "_from": "newsapi"
-    },
-    {
-      "headline": "Iran’s 24-month Hormuz ban on ships visiting Israeli ports: What we know",
-      "summary": "Iran already bans Israel-linked ships from the Strait of Hormuz, so how does this new ban change things?",
-      "source": "Al Jazeera English",
-      "url": "https://www.aljazeera.com/news/2026/12/11/irans-24-month-hormuz-ban-on-ships-visiting-israeli-ports-what-we-know",
-      "bloc": "regional",
-      "date": "2026-12-11",
-      "datetime": "2026-12-11T11:05:38Z",
-      "leaders": [
-        "Mojtaba Khamenei",
-        "Donald J. Trump",
-        "Benjamin Netanyahu"
-      ],
-      "watch_terms": [
-        "Iran war ceasefire"
-      ],
-      "dimensions": [
-        "survival",
-        "impulsivity"
-      ],
-      "variable_key": "diplomaticChannels",
-      "event_type": "static_variable",
+      "variable_key": null,
+      "event_type": "leader_watch_term",
       "escalation": 2,
       "persian_only": false,
       "_from": "newsapi"
@@ -151,6 +203,32 @@
       "bloc": "western",
       "date": "2026-12-11",
       "datetime": "2026-12-11T19:00:45Z",
+      "leaders": [
+        "Mojtaba Khamenei",
+        "Mohammed bin Salman",
+        "Xi Jinping"
+      ],
+      "watch_terms": [
+        "Strait of Hormuz"
+      ],
+      "dimensions": [
+        "survival",
+        "impulsivity"
+      ],
+      "variable_key": null,
+      "event_type": "leader_watch_term",
+      "escalation": 2,
+      "persian_only": false,
+      "_from": "newsapi"
+    },
+    {
+      "headline": "Iran’s 24-month Hormuz ban on ships visiting Israeli ports: What we know",
+      "summary": "Iran already bans Israel-linked ships from the Strait of Hormuz, so how does this new ban change things?",
+      "source": "Al Jazeera English",
+      "url": "https://www.aljazeera.com/news/2026/12/11/irans-24-month-hormuz-ban-on-ships-visiting-israeli-ports-what-we-know",
+      "bloc": "regional",
+      "date": "2026-12-11",
+      "datetime": "2026-12-11T11:05:38Z",
       "leaders": [
         "Mojtaba Khamenei",
         "Mohammed bin Salman",
@@ -192,58 +270,6 @@
       "variable_key": null,
       "event_type": "leader_watch_term",
       "escalation": 2,
-      "persian_only": false,
-      "_from": "newsapi"
-    },
-    {
-      "headline": "U.S. Turns to Oil Traders to Keep Middle East Crude Flowing",
-      "summary": "If the world is awash in oil and the US controls the Strait of Hormuz, why did the Pentagon meet with traders about increasing supply?",
-      "source": "Nakedcapitalism.com",
-      "url": "https://www.nakedcapitalism.com/2026/12/u-s-turns-to-oil-traders-to-keep-middle-east-crude-flowing.html",
-      "bloc": "western",
-      "date": "2026-12-10",
-      "datetime": "2026-12-10T14:55:02Z",
-      "leaders": [
-        "Mojtaba Khamenei",
-        "Mohammed bin Salman",
-        "Xi Jinping"
-      ],
-      "watch_terms": [
-        "Strait of Hormuz"
-      ],
-      "dimensions": [
-        "survival",
-        "impulsivity"
-      ],
-      "variable_key": null,
-      "event_type": "leader_watch_term",
-      "escalation": 2,
-      "persian_only": false,
-      "_from": "newsapi"
-    },
-    {
-      "headline": "Iran’s sanctions-busting oil trader is off death row and back in business in London",
-      "summary": "Mehdi Shams was once a convicted embezzler on death row.",
-      "source": "New York Post",
-      "url": "https://nypost.com/2026/12/09/world-news/irans-sanctions-busting-oil-trader-is-off-death-row-and-back-in-business-in-london/",
-      "bloc": "western",
-      "date": "2026-12-09",
-      "datetime": "2026-12-09T16:14:19Z",
-      "leaders": [
-        "Mojtaba Khamenei",
-        "Mohammed bin Salman",
-        "Xi Jinping"
-      ],
-      "watch_terms": [
-        "Strait of Hormuz"
-      ],
-      "dimensions": [
-        "survival",
-        "impulsivity"
-      ],
-      "variable_key": null,
-      "event_type": "leader_watch_term",
-      "escalation": 3,
       "persian_only": false,
       "_from": "newsapi"
     },
@@ -398,6 +424,30 @@
       "_from": "newsapi"
     },
     {
+      "headline": "China, Japan and South Korea bring competing interests to G20",
+      "summary": "What will be on the agenda as the East Asian nations with a combined GDP of more than $28 trillion attend the summit.",
+      "source": "Al Jazeera English",
+      "url": "https://www.aljazeera.com/economy/2026/12/14/china-japan-and-south-korea-bring-competing-interests-to-g20",
+      "bloc": "regional",
+      "date": "2026-12-14",
+      "datetime": "2026-12-14T09:41:33Z",
+      "leaders": [
+        "Xi Jinping"
+      ],
+      "watch_terms": [
+        "Xi Jinping China"
+      ],
+      "dimensions": [
+        "survival",
+        "impulsivity"
+      ],
+      "variable_key": null,
+      "event_type": "leader_watch_term",
+      "escalation": 2,
+      "persian_only": false,
+      "_from": "newsapi"
+    },
+    {
       "headline": "UK downplays China’s suggestions of new military ties: What that means",
       "summary": "Several pain points remain between the two despite former Prime Minister Keir Starmer's efforts to mend ties.",
       "source": "Al Jazeera English",
@@ -453,30 +503,6 @@
       "bloc": "western",
       "date": "2026-12-08",
       "datetime": "2026-12-08T19:00:31Z",
-      "leaders": [
-        "Xi Jinping"
-      ],
-      "watch_terms": [
-        "Xi Jinping China"
-      ],
-      "dimensions": [
-        "survival",
-        "impulsivity"
-      ],
-      "variable_key": null,
-      "event_type": "leader_watch_term",
-      "escalation": 2,
-      "persian_only": false,
-      "_from": "newsapi"
-    },
-    {
-      "headline": "Avenue Q’s Schadenfreude",
-      "summary": "This will sound awfully nerdy… I know… but I spent much of Thursday watching the live public hearing of the Senate Banking Committee.",
-      "source": "Substack.com",
-      "url": "https://chinaarticles.substack.com/p/avenue-qs-schadenfreude",
-      "bloc": "western",
-      "date": "2026-12-07",
-      "datetime": "2026-12-07T00:00:00Z",
       "leaders": [
         "Xi Jinping"
       ],
@@ -645,31 +671,6 @@
       "variable_key": "armsControlArchitecture",
       "event_type": "static_variable",
       "escalation": 4,
-      "persian_only": false,
-      "_from": "newsapi"
-    },
-    {
-      "headline": "Moscow Warns U.S. Space Weapons Tests Bring World Closer to “Point of No Return”",
-      "summary": "Russian Foreign Ministry spokeswoman Maria Zakharova said that U.S. tests of space weapons endanger the entire world, in remarks published Dec. 5, 2026, according to the state-run RT news outlet [1]. The statement followed an announcement by U.S. President Do…",
-      "source": "Naturalnews.com",
-      "url": "https://www.naturalnews.com/2026-12-07-us-space-weapons-tests-point-of-no-return.html",
-      "bloc": "western",
-      "date": "2026-12-07",
-      "datetime": "2026-12-07T06:00:00Z",
-      "leaders": [
-        "Vladimir Putin",
-        "Donald J. Trump"
-      ],
-      "watch_terms": [
-        "arms control New"
-      ],
-      "dimensions": [
-        "accountability",
-        "values"
-      ],
-      "variable_key": "armsControlArchitecture",
-      "event_type": "static_variable",
-      "escalation": 2,
       "persian_only": false,
       "_from": "newsapi"
     }

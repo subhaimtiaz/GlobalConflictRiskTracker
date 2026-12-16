@@ -1,5 +1,5 @@
 {
-  "ts": "2026-12-16T05:44:11.000Z",
+  "ts": "2026-12-16T16:53:40.658Z",
   "lookback_days": 7,
   "generated_by": "AGRA GitHub Action",
   "sources_used": {
@@ -8,9 +8,9 @@
     "claude": true
   },
   "live_variables": {
-    "oilPrice": 84,
-    "oilStress": 27,
-    "updatedAt": "2026-12-16T05:44:11.000Z"
+    "oilPrice": 86,
+    "oilStress": 29,
+    "updatedAt": "2026-12-16T16:53:40.658Z"
   },
   "items": [
     {
@@ -118,27 +118,79 @@
       "_from": "newsapi"
     },
     {
-      "headline": "Beyond Netanyahu: Changing the Government, Preserving the Regime",
-      "summary": "Gadi Eisenkot’s prospective coalition brings together forces that would otherwise struggle to govern together, united principally by opposition to Netanyahu and the desire to restore institutional stability. Yet its parliamentary dependence on Arab representa…",
-      "source": "Antiwar.com",
-      "url": "https://original.antiwar.com/dan_steinbock/2026/12/13/beyond-netanyahu-changing-the-government-preserving-the-regime/",
+      "headline": "Strait Of Hormuz News Today: Qatari LNG Tanker Catches Fire As Wave Of Attacks Hits Ships In Vital Oil Route",
+      "summary": "A Qatari LNG tanker caught fire after being struck in the Strait of Hormuz, as maritime authorities reported several other attacks and shipping through the key waterway slowed sharply.",
+      "source": "Ibtimes.com.au",
+      "url": "https://www.ibtimes.com.au/qatari-lng-tanker-fire-strait-hormuz-attacks-1880555",
       "bloc": "western",
-      "date": "2026-12-14",
-      "datetime": "2026-12-14T00:00:44Z",
+      "date": "2026-12-15",
+      "datetime": "2026-12-15T15:33:58Z",
       "leaders": [
         "Mojtaba Khamenei",
-        "Donald J. Trump",
-        "Benjamin Netanyahu"
+        "Mohammed bin Salman",
+        "Xi Jinping"
       ],
       "watch_terms": [
-        "Iran war ceasefire"
+        "Strait of Hormuz"
       ],
       "dimensions": [
         "survival",
         "impulsivity"
       ],
-      "variable_key": "diplomaticChannels",
-      "event_type": "static_variable",
+      "variable_key": null,
+      "event_type": "leader_watch_term",
+      "escalation": 3,
+      "persian_only": false,
+      "_from": "newsapi"
+    },
+    {
+      "headline": "Links 12/15/2026",
+      "summary": "Our finicky daily links: Santa Claus exists! Nvidia halts China sales, Gen Z anger, Israel investigates Oct 7, Europe bankruptcy over Ukraine, Saudi royals. v. MBS, Mossad killed JFK, China worried re AI crash, US police thuggery, hedge fund worries,",
+      "source": "Nakedcapitalism.com",
+      "url": "https://www.nakedcapitalism.com/2026/12/links-12-15-2026.html",
+      "bloc": "western",
+      "date": "2026-12-15",
+      "datetime": "2026-12-15T11:55:11Z",
+      "leaders": [
+        "Mojtaba Khamenei",
+        "Mohammed bin Salman",
+        "Xi Jinping"
+      ],
+      "watch_terms": [
+        "Strait of Hormuz"
+      ],
+      "dimensions": [
+        "survival",
+        "impulsivity"
+      ],
+      "variable_key": null,
+      "event_type": "leader_watch_term",
+      "escalation": 2,
+      "persian_only": false,
+      "_from": "newsapi"
+    },
+    {
+      "headline": "Supertanker rates topped $1 million a day in 2026. Shipping’s war-driven chaos isn’t over yet",
+      "summary": "Windward's 2027 risk forecast expects more conflict at sea. Evercore's Jonathan Chappell says only a return to pre-war Hormuz traffic will bring rates down.",
+      "source": "Fortune",
+      "url": "https://fortune.com/2026/12/15/global-shipping-new-normal-strait-of-hormuz-shadow-fleet/",
+      "bloc": "western",
+      "date": "2026-12-15",
+      "datetime": "2026-12-15T08:01:00Z",
+      "leaders": [
+        "Mojtaba Khamenei",
+        "Mohammed bin Salman",
+        "Xi Jinping"
+      ],
+      "watch_terms": [
+        "Strait of Hormuz"
+      ],
+      "dimensions": [
+        "survival",
+        "impulsivity"
+      ],
+      "variable_key": null,
+      "event_type": "leader_watch_term",
       "escalation": 2,
       "persian_only": false,
       "_from": "newsapi"
@@ -192,84 +244,6 @@
       "variable_key": null,
       "event_type": "leader_watch_term",
       "escalation": 3,
-      "persian_only": false,
-      "_from": "newsapi"
-    },
-    {
-      "headline": "Iran claims three oil tankers hit mines and caught fire in the Strait of Hormuz",
-      "summary": "Iran's Islamic Revolutionary Guard Corps Navy said the incidents happened despite U.S. military escorts of tankers through the economically crucial strait.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/13/iran-strait-of-hormuz-tankers-mine-strikes.html",
-      "bloc": "western",
-      "date": "2026-12-13",
-      "datetime": "2026-12-13T13:40:54Z",
-      "leaders": [
-        "Mojtaba Khamenei",
-        "Mohammed bin Salman",
-        "Xi Jinping"
-      ],
-      "watch_terms": [
-        "Strait of Hormuz"
-      ],
-      "dimensions": [
-        "survival",
-        "impulsivity"
-      ],
-      "variable_key": null,
-      "event_type": "leader_watch_term",
-      "escalation": 2,
-      "persian_only": false,
-      "_from": "newsapi"
-    },
-    {
-      "headline": "IRGC Navy Chief Says Hormuz “Effectively Closed” as Tankers Are Hit Off the UAE and Inside the Strait",
-      "summary": "Five tankers were attacked at anchor off the United Arab Emirates from Dec.\nThe post IRGC Navy Chief Says Hormuz “Effectively Closed” as Tankers Are Hit Off the UAE and Inside the Strait appeared first on The Gateway Pundit.",
-      "source": "Thegatewaypundit.com",
-      "url": "https://www.thegatewaypundit.com/2026/12/irgc-navy-chief-says-hormuz-effectively-closed-as/",
-      "bloc": "western",
-      "date": "2026-12-11",
-      "datetime": "2026-12-11T19:00:45Z",
-      "leaders": [
-        "Mojtaba Khamenei",
-        "Mohammed bin Salman",
-        "Xi Jinping"
-      ],
-      "watch_terms": [
-        "Strait of Hormuz"
-      ],
-      "dimensions": [
-        "survival",
-        "impulsivity"
-      ],
-      "variable_key": null,
-      "event_type": "leader_watch_term",
-      "escalation": 2,
-      "persian_only": false,
-      "_from": "newsapi"
-    },
-    {
-      "headline": "Iran’s 24-month Hormuz ban on ships visiting Israeli ports: What we know",
-      "summary": "Iran already bans Israel-linked ships from the Strait of Hormuz, so how does this new ban change things?",
-      "source": "Al Jazeera English",
-      "url": "https://www.aljazeera.com/news/2026/12/11/irans-24-month-hormuz-ban-on-ships-visiting-israeli-ports-what-we-know",
-      "bloc": "regional",
-      "date": "2026-12-11",
-      "datetime": "2026-12-11T11:05:38Z",
-      "leaders": [
-        "Mojtaba Khamenei",
-        "Mohammed bin Salman",
-        "Xi Jinping"
-      ],
-      "watch_terms": [
-        "Strait of Hormuz"
-      ],
-      "dimensions": [
-        "survival",
-        "impulsivity"
-      ],
-      "variable_key": null,
-      "event_type": "leader_watch_term",
-      "escalation": 2,
       "persian_only": false,
       "_from": "newsapi"
     },

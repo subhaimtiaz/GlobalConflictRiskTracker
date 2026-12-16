@@ -1,195 +1,8 @@
 {
   "created": "2026-04-03T17:43:12.385Z",
-  "updated": "2026-12-15T09:46:08.317Z",
+  "updated": "2026-12-16T05:43:05.819Z",
   "retention_days": 30,
   "items": [
-    {
-      "headline": "Al Jazeera English marks 20 years: Stories that shaped the journey",
-      "summary": "Here are some of the crucial events Al Jazeera English has covered over the past two decades.",
-      "source": "Al Jazeera English",
-      "url": "https://www.aljazeera.com/news/2026/11/15/al-jazeera-english-marks-20-years-stories-that-shaped-the-journey",
-      "bloc": "regional",
-      "date": "2026-11-15",
-      "datetime": "2026-11-15T13:30:51Z",
-      "leaders": [
-        "Mojtaba Khamenei",
-        "Donald J. Trump",
-        "Benjamin Netanyahu"
-      ],
-      "watch_terms": [
-        "Iran war ceasefire"
-      ],
-      "dimensions": [
-        "survival",
-        "impulsivity"
-      ],
-      "variable_key": "diplomaticChannels",
-      "event_type": "static_variable",
-      "escalation": 2,
-      "persian_only": false,
-      "_from": "newsapi",
-      "first_seen": "2026-11-16T15:14:29.476Z",
-      "run_id": "2026-11-16T15:14"
-    },
-    {
-      "headline": "Iran says supertanker carrying oil sinks in Hormuz Strait",
-      "summary": "Iran's Revolutionary Guards have said that a supertanker carrying over two million barrels of oil had sunk after it struck a mine and caught fire in the Strait of Hormuz.",
-      "source": "RTE",
-      "url": "https://www.rte.ie/news/middle-east/2026/1115/1599293-iran-tanker-hormuz/",
-      "bloc": "western",
-      "date": "2026-11-15",
-      "datetime": "2026-11-15T15:07:29Z",
-      "leaders": [
-        "Mojtaba Khamenei",
-        "Mohammed bin Salman",
-        "Xi Jinping"
-      ],
-      "watch_terms": [
-        "Strait of Hormuz"
-      ],
-      "dimensions": [
-        "survival",
-        "impulsivity"
-      ],
-      "variable_key": null,
-      "event_type": "leader_watch_term",
-      "escalation": 2,
-      "persian_only": false,
-      "_from": "newsapi",
-      "first_seen": "2026-11-16T15:14:29.476Z",
-      "run_id": "2026-11-16T15:14"
-    },
-    {
-      "headline": "Trump’s War Poses a “Generational Threat” to Wildlife in the Persian Gulf",
-      "summary": "This story was originally published by Guardian and is reproduced here as part of the Climate Desk collaboration. The vast, dark slicks in the Strait of Hormuz are visible from space. Throughout October, oil tankers were struck by missiles or sea mines in the…",
-      "source": "Mother Jones",
-      "url": "https://www.motherjones.com/environment/2026/11/trump-iran-war-environment-effects-oil-spills-persian-gulf-wildlife-birds-fish-wildlife-threat/",
-      "bloc": "western",
-      "date": "2026-11-15",
-      "datetime": "2026-11-15T13:00:00Z",
-      "leaders": [
-        "Mojtaba Khamenei",
-        "Mohammed bin Salman",
-        "Xi Jinping"
-      ],
-      "watch_terms": [
-        "Strait of Hormuz"
-      ],
-      "dimensions": [
-        "survival",
-        "impulsivity"
-      ],
-      "variable_key": null,
-      "event_type": "leader_watch_term",
-      "escalation": 3,
-      "persian_only": false,
-      "_from": "newsapi",
-      "first_seen": "2026-11-16T15:14:29.476Z",
-      "run_id": "2026-11-16T15:14"
-    },
-    {
-      "headline": "Zelensky condemns 'brutal' Russian strikes as he calls on Elon Musk's SpaceX to lift interceptor drone restrictions",
-      "summary": "Vladimir Putin rained down 'more than 2,300 attack drones, 1,590 aerial bombs, and 15 missiles of various types' in recent days.",
-      "source": "Dailymail.com",
-      "url": "https://www.dailymail.com/news/article-16294033/Russian-strikes-SpaceX-drone.html",
-      "bloc": "western",
-      "date": "2026-11-15",
-      "datetime": "2026-11-15T11:43:15Z",
-      "leaders": [],
-      "watch_terms": [
-        "oil refinery port"
-      ],
-      "dimensions": [
-        "survival",
-        "impulsivity",
-        "accountability"
-      ],
-      "variable_key": null,
-      "event_type": "infrastructure_attack",
-      "escalation": 3,
-      "persian_only": false,
-      "_from": "newsapi",
-      "first_seen": "2026-11-16T15:14:29.476Z",
-      "run_id": "2026-11-16T15:14"
-    },
-    {
-      "headline": "Trump’s Hormuz squeeze has Iran strangled — now slam its back door, too",
-      "summary": "US blockades at sea and in the air demonstrate what effective enforcement can do. But the roads are allowing the regime in Tehran to rearm and to buy time. Time to close them.",
-      "source": "New York Post",
-      "url": "https://nypost.com/2026/11/15/opinion/trumps-hormuz-squeeze-has-iran-strangled-slam-its-back-door-too/",
-      "bloc": "western",
-      "date": "2026-11-15",
-      "datetime": "2026-11-15T21:05:40Z",
-      "leaders": [
-        "Mojtaba Khamenei",
-        "Mohammed bin Salman",
-        "Xi Jinping"
-      ],
-      "watch_terms": [
-        "Strait of Hormuz"
-      ],
-      "dimensions": [
-        "survival",
-        "impulsivity"
-      ],
-      "variable_key": null,
-      "event_type": "leader_watch_term",
-      "escalation": 2,
-      "persian_only": false,
-      "_from": "newsapi",
-      "first_seen": "2026-11-17T01:44:25.187Z",
-      "run_id": "2026-11-17T01:44"
-    },
-    {
-      "headline": "Zelenskyy urges US and Musk to lift Starlink restrictions and be on 'right side of history'",
-      "summary": "The ‘protection of lives and Ukrainian energy infrastructure before winter depends’ on the restrictions being lifted, Volodymyr Zelenskyy said.",
-      "source": "TheJournal.ie",
-      "url": "https://www.thejournal.ie/starshield-ukraine-russian-drones-7227249-Nov2026/",
-      "bloc": "western",
-      "date": "2026-11-15",
-      "datetime": "2026-11-15T19:44:10Z",
-      "leaders": [],
-      "watch_terms": [
-        "oil refinery port"
-      ],
-      "dimensions": [
-        "survival",
-        "impulsivity",
-        "accountability"
-      ],
-      "variable_key": null,
-      "event_type": "infrastructure_attack",
-      "escalation": 3,
-      "persian_only": false,
-      "_from": "newsapi",
-      "first_seen": "2026-11-17T01:44:25.187Z",
-      "run_id": "2026-11-17T01:44"
-    },
-    {
-      "headline": "Satellite limitations imposed by Musk's SpaceX pose danger for Ukraine, Zelenskyy says",
-      "summary": "Ukraine President Volodymyr Zelenskyy warned that limitations on the Starshield satellite system, operated by Elon Musk's SpaceX, could weaken defences around Ukraine's energy infrastructure ahead of the winter months, when Moscow has repeatedly targeted the …",
-      "source": "CBC News",
-      "url": "https://www.cbc.ca/news/world/ukraine-russia-energy-winter-zelenskyy-musk-spacex-starshield-9.7422871",
-      "bloc": "western",
-      "date": "2026-11-15",
-      "datetime": "2026-11-15T18:49:18Z",
-      "leaders": [],
-      "watch_terms": [
-        "oil refinery port"
-      ],
-      "dimensions": [
-        "survival",
-        "impulsivity",
-        "accountability"
-      ],
-      "variable_key": null,
-      "event_type": "infrastructure_attack",
-      "escalation": 3,
-      "persian_only": false,
-      "_from": "newsapi",
-      "first_seen": "2026-11-17T01:44:25.187Z",
-      "run_id": "2026-11-17T01:44"
-    },
     {
       "headline": "Iran live updates: Tanker attacked in Strait of Hormuz, UKMTO says",
       "summary": "President Donald Trump announced \"major combat operations\" against Iran on Feb. 28.",
@@ -6084,7 +5897,172 @@
       "_from": "newsapi",
       "first_seen": "2026-12-15T09:46:08.317Z",
       "run_id": "2026-12-15T09:46"
+    },
+    {
+      "headline": "Mediaite’s Most Influential in News Media 2026",
+      "summary": "Mediaite's annual list of the 75 Most Influential in Media is finally here! Find out if your favorite cable news hosts, podcasters and pundits made the cut!\nThe post Mediaite’s Most Influential in News Media 2026 first appeared on Mediaite.",
+      "source": "Mediaite",
+      "url": "https://www.mediaite.com/media/news/mediaites-most-influential-in-news-media-2026/",
+      "bloc": "western",
+      "date": "2026-12-14",
+      "datetime": "2026-12-14T16:56:18Z",
+      "leaders": [
+        "Mojtaba Khamenei",
+        "Donald J. Trump",
+        "Benjamin Netanyahu"
+      ],
+      "watch_terms": [
+        "Iran war ceasefire"
+      ],
+      "dimensions": [
+        "survival",
+        "impulsivity"
+      ],
+      "variable_key": "diplomaticChannels",
+      "event_type": "static_variable",
+      "escalation": 2,
+      "persian_only": false,
+      "_from": "newsapi",
+      "first_seen": "2026-12-16T05:43:05.819Z",
+      "run_id": "2026-12-16T05:43"
+    },
+    {
+      "headline": "The Urgency of Crafting a Progressive Post-“Blob” Foreign Policy",
+      "summary": "Anatol Lieven\n\n\n\nWe need a big and bold debate.\r\n\n\r\n\n\nThe post The Urgency of Crafting a Progressive Post-“Blob” Foreign Policy appeared first on The Nation.",
+      "source": "Thenation.com",
+      "url": "https://www.thenation.com/article/world/emocratic-party-military-spending-foreign-policy/",
+      "bloc": "western",
+      "date": "2026-12-14",
+      "datetime": "2026-12-14T10:00:00Z",
+      "leaders": [
+        "Mojtaba Khamenei",
+        "Donald J. Trump",
+        "Benjamin Netanyahu"
+      ],
+      "watch_terms": [
+        "Iran war ceasefire"
+      ],
+      "dimensions": [
+        "survival",
+        "impulsivity"
+      ],
+      "variable_key": "diplomaticChannels",
+      "event_type": "static_variable",
+      "escalation": 2,
+      "persian_only": false,
+      "_from": "newsapi",
+      "first_seen": "2026-12-16T05:43:05.819Z",
+      "run_id": "2026-12-16T05:43"
+    },
+    {
+      "headline": "Why has Iran struck Kuwait’s airbase again?",
+      "summary": "Tehran is targeting US military infrastructure to disrupt efforts to bypass its restrictions on Hormuz, experts say.",
+      "source": "Al Jazeera English",
+      "url": "https://www.aljazeera.com/news/2026/12/14/why-has-iran-struck-kuwaits-airbase-again",
+      "bloc": "regional",
+      "date": "2026-12-14",
+      "datetime": "2026-12-14T10:38:50Z",
+      "leaders": [
+        "Mojtaba Khamenei",
+        "Mohammed bin Salman",
+        "Xi Jinping"
+      ],
+      "watch_terms": [
+        "Strait of Hormuz"
+      ],
+      "dimensions": [
+        "survival",
+        "impulsivity"
+      ],
+      "variable_key": null,
+      "event_type": "leader_watch_term",
+      "escalation": 2,
+      "persian_only": false,
+      "_from": "newsapi",
+      "first_seen": "2026-12-16T05:43:05.819Z",
+      "run_id": "2026-12-16T05:43"
+    },
+    {
+      "headline": "Trump’s Weakness Is a Problem for China",
+      "summary": "Eyes are on how Xi Jinping treats his host at the G20 summit this week.",
+      "source": "The Atlantic",
+      "url": "https://www.theatlantic.com/international/2026/12/xi-trump-relationship-breakdown/689761/?utm_source=feed",
+      "bloc": "western",
+      "date": "2026-12-14",
+      "datetime": "2026-12-14T15:53:00Z",
+      "leaders": [
+        "Xi Jinping"
+      ],
+      "watch_terms": [
+        "Xi Jinping China"
+      ],
+      "dimensions": [
+        "survival",
+        "impulsivity"
+      ],
+      "variable_key": null,
+      "event_type": "leader_watch_term",
+      "escalation": 2,
+      "persian_only": false,
+      "_from": "newsapi",
+      "first_seen": "2026-12-16T05:43:05.819Z",
+      "run_id": "2026-12-16T05:43"
+    },
+    {
+      "headline": "Current price of oil as of December 14, 2026",
+      "summary": "When oil prices change, it affects your energy costs—and even the price of everyday items. Here’s why.",
+      "source": "Fortune",
+      "url": "https://fortune.com/article/price-of-oil-12-14-2026/",
+      "bloc": "western",
+      "date": "2026-12-14",
+      "datetime": "2026-12-14T12:00:00Z",
+      "leaders": [
+        "Mohammed bin Salman",
+        "Mojtaba Khamenei",
+        "Donald J. Trump"
+      ],
+      "watch_terms": [
+        "oil Brent crude"
+      ],
+      "dimensions": [
+        "survival",
+        "values"
+      ],
+      "variable_key": "oilPrice",
+      "event_type": "static_variable",
+      "escalation": 2,
+      "persian_only": false,
+      "_from": "newsapi",
+      "first_seen": "2026-12-16T05:43:05.819Z",
+      "run_id": "2026-12-16T05:43"
+    },
+    {
+      "headline": "Why Russia still believes in big nuclear missiles",
+      "summary": "Built to replace a legendary Soviet weapon, the Sarmat is set to become a cornerstone of Russia’s nuclear arsenal for decades to come Read Full Article at RT.com",
+      "source": "Rt-english.com",
+      "url": "https://rt-english.com/russia/650137-russia-sarmat-putin-kornev/",
+      "bloc": "western",
+      "date": "2026-12-14",
+      "datetime": "2026-12-14T17:01:37Z",
+      "leaders": [
+        "Vladimir Putin",
+        "Donald J. Trump"
+      ],
+      "watch_terms": [
+        "arms control New"
+      ],
+      "dimensions": [
+        "accountability",
+        "values"
+      ],
+      "variable_key": "armsControlArchitecture",
+      "event_type": "static_variable",
+      "escalation": 4,
+      "persian_only": false,
+      "_from": "newsapi",
+      "first_seen": "2026-12-16T05:43:05.819Z",
+      "run_id": "2026-12-16T05:43"
     }
   ],
-  "total_items_ever": 4099
+  "total_items_ever": 4105
 }

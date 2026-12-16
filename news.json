@@ -1,5 +1,5 @@
 {
-  "ts": "2026-12-15T09:47:13.512Z",
+  "ts": "2026-12-16T05:44:11.000Z",
   "lookback_days": 7,
   "generated_by": "AGRA GitHub Action",
   "sources_used": {
@@ -10,9 +10,61 @@
   "live_variables": {
     "oilPrice": 84,
     "oilStress": 27,
-    "updatedAt": "2026-12-15T09:47:13.512Z"
+    "updatedAt": "2026-12-16T05:44:11.000Z"
   },
   "items": [
+    {
+      "headline": "Mediaite’s Most Influential in News Media 2026",
+      "summary": "Mediaite's annual list of the 75 Most Influential in Media is finally here! Find out if your favorite cable news hosts, podcasters and pundits made the cut!\nThe post Mediaite’s Most Influential in News Media 2026 first appeared on Mediaite.",
+      "source": "Mediaite",
+      "url": "https://www.mediaite.com/media/news/mediaites-most-influential-in-news-media-2026/",
+      "bloc": "western",
+      "date": "2026-12-14",
+      "datetime": "2026-12-14T16:56:18Z",
+      "leaders": [
+        "Mojtaba Khamenei",
+        "Donald J. Trump",
+        "Benjamin Netanyahu"
+      ],
+      "watch_terms": [
+        "Iran war ceasefire"
+      ],
+      "dimensions": [
+        "survival",
+        "impulsivity"
+      ],
+      "variable_key": "diplomaticChannels",
+      "event_type": "static_variable",
+      "escalation": 2,
+      "persian_only": false,
+      "_from": "newsapi"
+    },
+    {
+      "headline": "The Urgency of Crafting a Progressive Post-“Blob” Foreign Policy",
+      "summary": "Anatol Lieven\n\n\n\nWe need a big and bold debate.\r\n\n\r\n\n\nThe post The Urgency of Crafting a Progressive Post-“Blob” Foreign Policy appeared first on The Nation.",
+      "source": "Thenation.com",
+      "url": "https://www.thenation.com/article/world/emocratic-party-military-spending-foreign-policy/",
+      "bloc": "western",
+      "date": "2026-12-14",
+      "datetime": "2026-12-14T10:00:00Z",
+      "leaders": [
+        "Mojtaba Khamenei",
+        "Donald J. Trump",
+        "Benjamin Netanyahu"
+      ],
+      "watch_terms": [
+        "Iran war ceasefire"
+      ],
+      "dimensions": [
+        "survival",
+        "impulsivity"
+      ],
+      "variable_key": "diplomaticChannels",
+      "event_type": "static_variable",
+      "escalation": 2,
+      "persian_only": false,
+      "_from": "newsapi"
+    },
     {
       "headline": "Trump to host Israeli Prime Minister Gadi Eisenkot at Mar-a-Lago next week",
       "summary": "The two leaders are expected to discuss Gaza and the war in Iran, as the US-Israeli alliance comes under scrutiny.",
@@ -92,54 +144,28 @@
       "_from": "newsapi"
     },
     {
-      "headline": "The Global Cry for Justice: From Reaction to Resistance to a Socialist Future",
-      "summary": "There’s a visceral satisfaction in watching the Republican Party suffer such dramatic losses in the recent US midterm elections. For President Donald Trump and his MAGA collaborators, the midterms represented a sweeping public rejection of their far-right pol…",
-      "source": "Common Dreams",
-      "url": "https://www.commondreams.org/opinion/global-cry-for-justice",
-      "bloc": "western",
-      "date": "2026-12-13",
-      "datetime": "2026-12-13T12:31:01Z",
+      "headline": "Why has Iran struck Kuwait’s airbase again?",
+      "summary": "Tehran is targeting US military infrastructure to disrupt efforts to bypass its restrictions on Hormuz, experts say.",
+      "source": "Al Jazeera English",
+      "url": "https://www.aljazeera.com/news/2026/12/14/why-has-iran-struck-kuwaits-airbase-again",
+      "bloc": "regional",
+      "date": "2026-12-14",
+      "datetime": "2026-12-14T10:38:50Z",
       "leaders": [
         "Mojtaba Khamenei",
-        "Donald J. Trump",
-        "Benjamin Netanyahu"
+        "Mohammed bin Salman",
+        "Xi Jinping"
       ],
       "watch_terms": [
-        "Iran war ceasefire"
+        "Strait of Hormuz"
       ],
       "dimensions": [
         "survival",
         "impulsivity"
       ],
-      "variable_key": "diplomaticChannels",
-      "event_type": "static_variable",
+      "variable_key": null,
+      "event_type": "leader_watch_term",
       "escalation": 2,
-      "persian_only": false,
-      "_from": "newsapi"
-    },
-    {
-      "headline": "Why Saudi Arabia is struggling to stop Houthi drones from hitting Riyadh's skyline",
-      "summary": "Shattered windows on Riyadh's iconic Kingdom Tower have become the latest symbol of a conflict Saudi Arabia can no longer contain. As Iran-backed Houthi strikes batter the Saudi economy and threaten Crown Prince Mohammed bin Salman's Vision 2030 ambitions, Ri…",
-      "source": "CBC News",
-      "url": "https://www.cbc.ca/news/world/houthi-attacks-saudi-arabia-riyadh-skyscrapers-9.7457627",
-      "bloc": "western",
-      "date": "2026-12-12",
-      "datetime": "2026-12-12T09:00:00Z",
-      "leaders": [
-        "Mojtaba Khamenei",
-        "Donald J. Trump",
-        "Benjamin Netanyahu"
-      ],
-      "watch_terms": [
-        "Iran war ceasefire"
-      ],
-      "dimensions": [
-        "survival",
-        "impulsivity"
-      ],
-      "variable_key": "diplomaticChannels",
-      "event_type": "static_variable",
-      "escalation": 3,
       "persian_only": false,
       "_from": "newsapi"
     },
@@ -229,32 +255,6 @@
       "bloc": "regional",
       "date": "2026-12-11",
       "datetime": "2026-12-11T11:05:38Z",
-      "leaders": [
-        "Mojtaba Khamenei",
-        "Mohammed bin Salman",
-        "Xi Jinping"
-      ],
-      "watch_terms": [
-        "Strait of Hormuz"
-      ],
-      "dimensions": [
-        "survival",
-        "impulsivity"
-      ],
-      "variable_key": null,
-      "event_type": "leader_watch_term",
-      "escalation": 2,
-      "persian_only": false,
-      "_from": "newsapi"
-    },
-    {
-      "headline": "U.S. Presses for More Hormuz Transits But Offers No Additional Military Support, Sources Say",
-      "summary": "US officials pressed shipping companies and oil traders to increase traffic through the Strait of Hormuz at a meeting this week, but offered no additional military support despite the security risks, said four people familiar with the talks.",
-      "source": "gcaptain.com",
-      "url": "https://gcaptain.com/u-s-presses-for-more-hormuz-transits-but-offers-no-additional-military-support-sources-say/",
-      "bloc": "western",
-      "date": "2026-12-10",
-      "datetime": "2026-12-10T17:11:50Z",
       "leaders": [
         "Mojtaba Khamenei",
         "Mohammed bin Salman",
@@ -424,6 +424,30 @@
       "_from": "newsapi"
     },
     {
+      "headline": "Trump’s Weakness Is a Problem for China",
+      "summary": "Eyes are on how Xi Jinping treats his host at the G20 summit this week.",
+      "source": "The Atlantic",
+      "url": "https://www.theatlantic.com/international/2026/12/xi-trump-relationship-breakdown/689761/?utm_source=feed",
+      "bloc": "western",
+      "date": "2026-12-14",
+      "datetime": "2026-12-14T15:53:00Z",
+      "leaders": [
+        "Xi Jinping"
+      ],
+      "watch_terms": [
+        "Xi Jinping China"
+      ],
+      "dimensions": [
+        "survival",
+        "impulsivity"
+      ],
+      "variable_key": null,
+      "event_type": "leader_watch_term",
+      "escalation": 2,
+      "persian_only": false,
+      "_from": "newsapi"
+    },
+    {
       "headline": "China, Japan and South Korea bring competing interests to G20",
       "summary": "What will be on the agenda as the East Asian nations with a combined GDP of more than $28 trillion attend the summit.",
       "source": "Al Jazeera English",
@@ -472,49 +496,27 @@
       "_from": "newsapi"
     },
     {
-      "headline": "An American-Chinese Security Dilemma",
-      "summary": "It’s gratifying to have Republican senators as upset about Jensen Huang’s profit-centeredness as Democrats are, but there’s an underlying idea of competition with China that is dangerous. This article from a couple of weeks ago lays out a remarkable situation…",
-      "source": "Lawyersgunsmoneyblog.com",
-      "url": "https://www.lawyersgunsmoneyblog.com/2026/12/an-american-chinese-security-dilemma",
+      "headline": "Current price of oil as of December 14, 2026",
+      "summary": "When oil prices change, it affects your energy costs—and even the price of everyday items. Here’s why.",
+      "source": "Fortune",
+      "url": "https://fortune.com/article/price-of-oil-12-14-2026/",
       "bloc": "western",
-      "date": "2026-12-08",
-      "datetime": "2026-12-08T23:44:22Z",
+      "date": "2026-12-14",
+      "datetime": "2026-12-14T12:00:00Z",
       "leaders": [
-        "Xi Jinping"
+        "Mohammed bin Salman",
+        "Mojtaba Khamenei",
+        "Donald J. Trump"
       ],
       "watch_terms": [
-        "Xi Jinping China"
+        "oil Brent crude"
       ],
       "dimensions": [
         "survival",
-        "impulsivity"
+        "values"
       ],
-      "variable_key": null,
-      "event_type": "leader_watch_term",
-      "escalation": 2,
-      "persian_only": false,
-      "_from": "newsapi"
-    },
-    {
-      "headline": "Coffee Break: Haig Hovaness Memorial – Jill Stein 2024 Anti-War Campaign Speech",
-      "summary": "Haig Hovaness' compelling anti-war speech prepared for Jill Stein's 2024 Presidential campaign.",
-      "source": "Nakedcapitalism.com",
-      "url": "https://www.nakedcapitalism.com/2026/12/coffee-break-haig-hovaness-memorial-jill-stein-2024-anti-war-campaign-speech.html",
-      "bloc": "western",
-      "date": "2026-12-08",
-      "datetime": "2026-12-08T19:00:31Z",
-      "leaders": [
-        "Xi Jinping"
-      ],
-      "watch_terms": [
-        "Xi Jinping China"
-      ],
-      "dimensions": [
-        "survival",
-        "impulsivity"
-      ],
-      "variable_key": null,
-      "event_type": "leader_watch_term",
+      "variable_key": "oilPrice",
+      "event_type": "static_variable",
       "escalation": 2,
       "persian_only": false,
       "_from": "newsapi"
@@ -624,28 +626,27 @@
       "_from": "newsapi"
     },
     {
-      "headline": "World Oil Market to See Smaller Surplus in 2027",
-      "summary": "The world oil market is likely to see a smaller surplus in 2027 than previously thought, the International Energy Agency said on Friday, cutting its forecast by more than a third as the Iran war and Ukraine conflict hamper the supply outlook while demand expa…",
-      "source": "gcaptain.com",
-      "url": "https://gcaptain.com/world-oil-market-to-see-smaller-surplus-in-2027/",
+      "headline": "Why Russia still believes in big nuclear missiles",
+      "summary": "Built to replace a legendary Soviet weapon, the Sarmat is set to become a cornerstone of Russia’s nuclear arsenal for decades to come Read Full Article at RT.com",
+      "source": "Rt-english.com",
+      "url": "https://rt-english.com/russia/650137-russia-sarmat-putin-kornev/",
       "bloc": "western",
-      "date": "2026-12-11",
-      "datetime": "2026-12-11T17:05:21Z",
+      "date": "2026-12-14",
+      "datetime": "2026-12-14T17:01:37Z",
       "leaders": [
-        "Mohammed bin Salman",
-        "Mojtaba Khamenei",
+        "Vladimir Putin",
         "Donald J. Trump"
       ],
       "watch_terms": [
-        "oil Brent crude"
+        "arms control New"
       ],
       "dimensions": [
-        "survival",
+        "accountability",
         "values"
       ],
-      "variable_key": "oilPrice",
+      "variable_key": "armsControlArchitecture",
       "event_type": "static_variable",
-      "escalation": 2,
+      "escalation": 4,
       "persian_only": false,
       "_from": "newsapi"
     },

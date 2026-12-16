@@ -1,5 +1,5 @@
 {
-  "ts": "2026-12-16T16:53:40.658Z",
+  "ts": "2026-12-16T23:52:55.191Z",
   "lookback_days": 7,
   "generated_by": "AGRA GitHub Action",
   "sources_used": {
@@ -8,11 +8,63 @@
     "claude": true
   },
   "live_variables": {
-    "oilPrice": 86,
-    "oilStress": 29,
-    "updatedAt": "2026-12-16T16:53:40.658Z"
+    "oilPrice": 87,
+    "oilStress": 31,
+    "updatedAt": "2026-12-16T23:52:55.191Z"
   },
   "items": [
+    {
+      "headline": "Putin in, Zelenskyy out: Is Russia’s isolation ending at the G20?",
+      "summary": "Putin’s G20 address highlights Washington’s renewed engagement with Moscow, despite continued European opposition.",
+      "source": "Al Jazeera English",
+      "url": "https://www.aljazeera.com/news/2026/12/15/putin-in-zelenskyy-out-is-russias-isolation-ending-at-the-g20",
+      "bloc": "regional",
+      "date": "2026-12-15",
+      "datetime": "2026-12-15T20:04:26Z",
+      "leaders": [
+        "Mojtaba Khamenei",
+        "Donald J. Trump",
+        "Benjamin Netanyahu"
+      ],
+      "watch_terms": [
+        "Iran war ceasefire"
+      ],
+      "dimensions": [
+        "survival",
+        "impulsivity"
+      ],
+      "variable_key": "diplomaticChannels",
+      "event_type": "static_variable",
+      "escalation": 2,
+      "persian_only": false,
+      "_from": "newsapi"
+    },
+    {
+      "headline": "Israel's new PM Eisenkot stirs hopes, reservations across the region",
+      "summary": "What does Israel's newly elected government mean for the Middle East? Lebanon and Syria are weighing the prospects, while Morocco appointed its first ambassador. Saudi Arabia faces growing US pressure to normalize ties. Shortly after his appointment, Israel's…",
+      "source": "DW (English)",
+      "url": "https://www.dw.com/en/israels-new-pm-eisenkot-stirs-hopes-reservations-across-the-region/a-80231995",
+      "bloc": "western",
+      "date": "2026-12-15",
+      "datetime": "2026-12-15T19:52:00Z",
+      "leaders": [
+        "Mojtaba Khamenei",
+        "Donald J. Trump",
+        "Benjamin Netanyahu"
+      ],
+      "watch_terms": [
+        "Iran war ceasefire"
+      ],
+      "dimensions": [
+        "survival",
+        "impulsivity"
+      ],
+      "variable_key": "diplomaticChannels",
+      "event_type": "static_variable",
+      "escalation": 2,
+      "persian_only": false,
+      "_from": "newsapi"
+    },
     {
       "headline": "Mediaite’s Most Influential in News Media 2026",
       "summary": "Mediaite's annual list of the 75 Most Influential in Media is finally here! Find out if your favorite cable news hosts, podcasters and pundits made the cut!\nThe post Mediaite’s Most Influential in News Media 2026 first appeared on Mediaite.",
@@ -21,84 +73,6 @@
       "bloc": "western",
       "date": "2026-12-14",
       "datetime": "2026-12-14T16:56:18Z",
-      "leaders": [
-        "Mojtaba Khamenei",
-        "Donald J. Trump",
-        "Benjamin Netanyahu"
-      ],
-      "watch_terms": [
-        "Iran war ceasefire"
-      ],
-      "dimensions": [
-        "survival",
-        "impulsivity"
-      ],
-      "variable_key": "diplomaticChannels",
-      "event_type": "static_variable",
-      "escalation": 2,
-      "persian_only": false,
-      "_from": "newsapi"
-    },
-    {
-      "headline": "The Urgency of Crafting a Progressive Post-“Blob” Foreign Policy",
-      "summary": "Anatol Lieven\n\n\n\nWe need a big and bold debate.\r\n\n\r\n\n\nThe post The Urgency of Crafting a Progressive Post-“Blob” Foreign Policy appeared first on The Nation.",
-      "source": "Thenation.com",
-      "url": "https://www.thenation.com/article/world/emocratic-party-military-spending-foreign-policy/",
-      "bloc": "western",
-      "date": "2026-12-14",
-      "datetime": "2026-12-14T10:00:00Z",
-      "leaders": [
-        "Mojtaba Khamenei",
-        "Donald J. Trump",
-        "Benjamin Netanyahu"
-      ],
-      "watch_terms": [
-        "Iran war ceasefire"
-      ],
-      "dimensions": [
-        "survival",
-        "impulsivity"
-      ],
-      "variable_key": "diplomaticChannels",
-      "event_type": "static_variable",
-      "escalation": 2,
-      "persian_only": false,
-      "_from": "newsapi"
-    },
-    {
-      "headline": "Trump to host Israeli Prime Minister Gadi Eisenkot at Mar-a-Lago next week",
-      "summary": "The two leaders are expected to discuss Gaza and the war in Iran, as the US-Israeli alliance comes under scrutiny.",
-      "source": "Al Jazeera English",
-      "url": "https://www.aljazeera.com/news/2026/12/14/trump-to-host-israeli-prime-minister-gadi-eisenkot-at-mar-a-lago-next-week",
-      "bloc": "regional",
-      "date": "2026-12-14",
-      "datetime": "2026-12-14T00:05:57Z",
-      "leaders": [
-        "Mojtaba Khamenei",
-        "Donald J. Trump",
-        "Benjamin Netanyahu"
-      ],
-      "watch_terms": [
-        "Iran war ceasefire"
-      ],
-      "dimensions": [
-        "survival",
-        "impulsivity"
-      ],
-      "variable_key": "diplomaticChannels",
-      "event_type": "static_variable",
-      "escalation": 2,
-      "persian_only": false,
-      "_from": "newsapi"
-    },
-    {
-      "headline": "Amidst US-Israeli Push for Proxy War, Lebanese Protesters Reject Foreign Interference",
-      "summary": "Reprinted from Dragnet Substack with permission. Protests erupted in Lebanon this past week over the decision by the Lebanese government on December 1, 2026, to refer a case against Hezbollah members to the Judicial Council, the latest provocative move in the…",
-      "source": "Antiwar.com",
-      "url": "https://original.antiwar.com/harrison_berger/2026/12/13/amidst-us-israeli-push-for-proxy-war-lebanese-protesters-reject-foreign-interference/",
-      "bloc": "western",
-      "date": "2026-12-14",
-      "datetime": "2026-12-14T00:00:50Z",
       "leaders": [
         "Mojtaba Khamenei",
         "Donald J. Trump",
@@ -244,6 +218,31 @@
       "variable_key": null,
       "event_type": "leader_watch_term",
       "escalation": 3,
+      "persian_only": false,
+      "_from": "newsapi"
+    },
+    {
+      "headline": "Trump to host Israeli Prime Minister Gadi Eisenkot at Mar-a-Lago next week",
+      "summary": "The two leaders are expected to discuss Gaza and the war in Iran, as the US-Israeli alliance comes under scrutiny.",
+      "source": "Al Jazeera English",
+      "url": "https://www.aljazeera.com/news/2026/12/14/trump-to-host-israeli-prime-minister-gadi-eisenkot-at-mar-a-lago-next-week",
+      "bloc": "regional",
+      "date": "2026-12-14",
+      "datetime": "2026-12-14T00:05:57Z",
+      "leaders": [
+        "Benjamin Netanyahu"
+      ],
+      "watch_terms": [
+        "Netanyahu trial ICC"
+      ],
+      "dimensions": [
+        "survival",
+        "accountability",
+        "narcissism"
+      ],
+      "variable_key": null,
+      "event_type": "leader_watch_term",
+      "escalation": 2,
       "persian_only": false,
       "_from": "newsapi"
     },
@@ -646,6 +645,29 @@
       "variable_key": "armsControlArchitecture",
       "event_type": "static_variable",
       "escalation": 4,
+      "persian_only": false,
+      "_from": "newsapi"
+    },
+    {
+      "headline": "Inside Saudi Arabia’s Plan to Make the Strait of Hormuz Obsolete",
+      "summary": "Work on finalising the landmark energy and infrastructure cooperation memoranda of understanding (MoUs) signed on 11 October by Saudi Arabia with Qatar, Kuwait and Egypt has dramatically accelerated following the recent spate of attacks by the Iran-backed Hou…",
+      "source": "OilPrice.com",
+      "url": "https://oilprice.com/Energy/Crude-Oil/Inside-Saudi-Arabias-Plan-to-Make-the-Strait-of-Hormuz-Obsolete.html",
+      "bloc": "western",
+      "date": "2026-12-15",
+      "datetime": "2026-12-15T20:00:00Z",
+      "leaders": [],
+      "watch_terms": [
+        "oil refinery port"
+      ],
+      "dimensions": [
+        "survival",
+        "impulsivity",
+        "accountability"
+      ],
+      "variable_key": null,
+      "event_type": "infrastructure_attack",
+      "escalation": 3,
       "persian_only": false,
       "_from": "newsapi"
     }

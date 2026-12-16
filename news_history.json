@@ -1,6 +1,6 @@
 {
   "created": "2026-04-03T17:43:12.385Z",
-  "updated": "2026-12-16T16:52:35.401Z",
+  "updated": "2026-12-16T23:51:49.998Z",
   "retention_days": 30,
   "items": [
     {
@@ -6146,7 +6146,88 @@
       "_from": "newsapi",
       "first_seen": "2026-12-16T16:52:35.401Z",
       "run_id": "2026-12-16T16:52"
+    },
+    {
+      "headline": "Putin in, Zelenskyy out: Is Russia’s isolation ending at the G20?",
+      "summary": "Putin’s G20 address highlights Washington’s renewed engagement with Moscow, despite continued European opposition.",
+      "source": "Al Jazeera English",
+      "url": "https://www.aljazeera.com/news/2026/12/15/putin-in-zelenskyy-out-is-russias-isolation-ending-at-the-g20",
+      "bloc": "regional",
+      "date": "2026-12-15",
+      "datetime": "2026-12-15T20:04:26Z",
+      "leaders": [
+        "Mojtaba Khamenei",
+        "Donald J. Trump",
+        "Benjamin Netanyahu"
+      ],
+      "watch_terms": [
+        "Iran war ceasefire"
+      ],
+      "dimensions": [
+        "survival",
+        "impulsivity"
+      ],
+      "variable_key": "diplomaticChannels",
+      "event_type": "static_variable",
+      "escalation": 2,
+      "persian_only": false,
+      "_from": "newsapi",
+      "first_seen": "2026-12-16T23:51:49.998Z",
+      "run_id": "2026-12-16T23:51"
+    },
+    {
+      "headline": "Israel's new PM Eisenkot stirs hopes, reservations across the region",
+      "summary": "What does Israel's newly elected government mean for the Middle East? Lebanon and Syria are weighing the prospects, while Morocco appointed its first ambassador. Saudi Arabia faces growing US pressure to normalize ties. Shortly after his appointment, Israel's…",
+      "source": "DW (English)",
+      "url": "https://www.dw.com/en/israels-new-pm-eisenkot-stirs-hopes-reservations-across-the-region/a-80231995",
+      "bloc": "western",
+      "date": "2026-12-15",
+      "datetime": "2026-12-15T19:52:00Z",
+      "leaders": [
+        "Mojtaba Khamenei",
+        "Donald J. Trump",
+        "Benjamin Netanyahu"
+      ],
+      "watch_terms": [
+        "Iran war ceasefire"
+      ],
+      "dimensions": [
+        "survival",
+        "impulsivity"
+      ],
+      "variable_key": "diplomaticChannels",
+      "event_type": "static_variable",
+      "escalation": 2,
+      "persian_only": false,
+      "_from": "newsapi",
+      "first_seen": "2026-12-16T23:51:49.998Z",
+      "run_id": "2026-12-16T23:51"
+    },
+    {
+      "headline": "Inside Saudi Arabia’s Plan to Make the Strait of Hormuz Obsolete",
+      "summary": "Work on finalising the landmark energy and infrastructure cooperation memoranda of understanding (MoUs) signed on 11 October by Saudi Arabia with Qatar, Kuwait and Egypt has dramatically accelerated following the recent spate of attacks by the Iran-backed Hou…",
+      "source": "OilPrice.com",
+      "url": "https://oilprice.com/Energy/Crude-Oil/Inside-Saudi-Arabias-Plan-to-Make-the-Strait-of-Hormuz-Obsolete.html",
+      "bloc": "western",
+      "date": "2026-12-15",
+      "datetime": "2026-12-15T20:00:00Z",
+      "leaders": [],
+      "watch_terms": [
+        "oil refinery port"
+      ],
+      "dimensions": [
+        "survival",
+        "impulsivity",
+        "accountability"
+      ],
+      "variable_key": null,
+      "event_type": "infrastructure_attack",
+      "escalation": 3,
+      "persian_only": false,
+      "_from": "newsapi",
+      "first_seen": "2026-12-16T23:51:49.998Z",
+      "run_id": "2026-12-16T23:51"
     }
   ],
-  "total_items_ever": 4108
+  "total_items_ever": 4111
 }

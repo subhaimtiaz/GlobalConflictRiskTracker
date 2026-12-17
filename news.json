@@ -1,5 +1,5 @@
 {
-  "ts": "2026-12-17T12:40:14.343Z",
+  "ts": "2026-12-17T21:54:57.085Z",
   "lookback_days": 7,
   "generated_by": "AGRA GitHub Action",
   "sources_used": {
@@ -8,9 +8,9 @@
     "claude": true
   },
   "live_variables": {
-    "oilPrice": 88,
-    "oilStress": 34,
-    "updatedAt": "2026-12-17T12:40:14.343Z"
+    "oilPrice": 89,
+    "oilStress": 36,
+    "updatedAt": "2026-12-17T21:54:57.085Z"
   },
   "items": [
     {
@@ -288,6 +288,31 @@
       "dimensions": [
         "survival",
         "accountability",
+        "narcissism"
+      ],
+      "variable_key": null,
+      "event_type": "leader_watch_term",
+      "escalation": 2,
+      "persian_only": false,
+      "_from": "newsapi"
+    },
+    {
+      "headline": "Europe’s Leaders Lecture Putin and Defy Trump at G20, but Only Trump and Putin Can End the Ukraine War",
+      "summary": "The war in Ukraine was a major topic of discussion at the G20 summit.\nThe post Europe’s Leaders Lecture Putin and Defy Trump at G20, but Only Trump and Putin Can End the Ukraine War appeared first on The Gateway Pundit.",
+      "source": "Thegatewaypundit.com",
+      "url": "https://www.thegatewaypundit.com/2026/12/europes-leaders-lecture-putin-defy-trump-g20-only/",
+      "bloc": "western",
+      "date": "2026-12-16",
+      "datetime": "2026-12-16T14:15:03Z",
+      "leaders": [
+        "Vladimir Putin"
+      ],
+      "watch_terms": [
+        "Putin Ukraine ceasefire"
+      ],
+      "dimensions": [
+        "survival",
+        "impulsivity",
         "narcissism"
       ],
       "variable_key": null,

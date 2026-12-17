@@ -1,5 +1,5 @@
 {
-  "ts": "2026-12-17T05:11:15.453Z",
+  "ts": "2026-12-17T12:40:14.343Z",
   "lookback_days": 7,
   "generated_by": "AGRA GitHub Action",
   "sources_used": {
@@ -9,8 +9,8 @@
   },
   "live_variables": {
     "oilPrice": 88,
-    "oilStress": 33,
-    "updatedAt": "2026-12-17T05:11:15.453Z"
+    "oilStress": 34,
+    "updatedAt": "2026-12-17T12:40:14.343Z"
   },
   "items": [
     {
@@ -88,6 +88,58 @@
       "variable_key": "diplomaticChannels",
       "event_type": "static_variable",
       "escalation": 2,
+      "persian_only": false,
+      "_from": "newsapi"
+    },
+    {
+      "headline": "Strait Of Hormuz Latest: Four Ships Hit In One Day As Iran And US Clash Over Mine Claims In Vital Oil Route",
+      "summary": "At least four ship attacks were reported in the Strait of Hormuz on Monday, with Iran, the United States and UK maritime officials offering conflicting accounts.",
+      "source": "Ibtimes.com.au",
+      "url": "https://www.ibtimes.com.au/tanker-attacks-intensify-strait-hormuz-1880614",
+      "bloc": "western",
+      "date": "2026-12-16",
+      "datetime": "2026-12-16T07:43:43Z",
+      "leaders": [
+        "Mojtaba Khamenei",
+        "Mohammed bin Salman",
+        "Xi Jinping"
+      ],
+      "watch_terms": [
+        "Strait of Hormuz"
+      ],
+      "dimensions": [
+        "survival",
+        "impulsivity"
+      ],
+      "variable_key": null,
+      "event_type": "leader_watch_term",
+      "escalation": 2,
+      "persian_only": false,
+      "_from": "newsapi"
+    },
+    {
+      "headline": "Trump Threatens Veto of $1.15 Trillion Defense Bill Over Restrictions on Iran Military Action",
+      "summary": "President Donald Trump threatened to veto the 2027 National Defense Authorization Act (NDAA) if it includes language that places restrictions on military action against Iran, according to Kyle Anzalone of the Libertarian Institute. The $1.15 trillion defense …",
+      "source": "Naturalnews.com",
+      "url": "https://www.naturalnews.com/2026-12-16-trump-threatens-veto-defense-bill-iran-military.html",
+      "bloc": "western",
+      "date": "2026-12-16",
+      "datetime": "2026-12-16T06:00:00Z",
+      "leaders": [
+        "Mojtaba Khamenei",
+        "Mohammed bin Salman",
+        "Xi Jinping"
+      ],
+      "watch_terms": [
+        "Strait of Hormuz"
+      ],
+      "dimensions": [
+        "survival",
+        "impulsivity"
+      ],
+      "variable_key": null,
+      "event_type": "leader_watch_term",
+      "escalation": 3,
       "persian_only": false,
       "_from": "newsapi"
     },
@@ -170,58 +222,6 @@
       "_from": "newsapi"
     },
     {
-      "headline": "Why has Iran struck Kuwait’s airbase again?",
-      "summary": "Tehran is targeting US military infrastructure to disrupt efforts to bypass its restrictions on Hormuz, experts say.",
-      "source": "Al Jazeera English",
-      "url": "https://www.aljazeera.com/news/2026/12/14/why-has-iran-struck-kuwaits-airbase-again",
-      "bloc": "regional",
-      "date": "2026-12-14",
-      "datetime": "2026-12-14T10:38:50Z",
-      "leaders": [
-        "Mojtaba Khamenei",
-        "Mohammed bin Salman",
-        "Xi Jinping"
-      ],
-      "watch_terms": [
-        "Strait of Hormuz"
-      ],
-      "dimensions": [
-        "survival",
-        "impulsivity"
-      ],
-      "variable_key": null,
-      "event_type": "leader_watch_term",
-      "escalation": 2,
-      "persian_only": false,
-      "_from": "newsapi"
-    },
-    {
-      "headline": "Strait Of Hormuz Latest: Tanker Ablaze After Mystery Strike As Iran Claims Mine Hits And Attacks Kuwait Base",
-      "summary": "A tanker caught fire after an unidentified projectile strike near Oman as Iran reported further mine incidents and a drone attack, intensifying security concerns around the Strait of Hormuz.",
-      "source": "Ibtimes.com.au",
-      "url": "https://www.ibtimes.com.au/tanker-fire-projectile-strike-strait-hormuz-tensions-1880452",
-      "bloc": "western",
-      "date": "2026-12-14",
-      "datetime": "2026-12-14T09:07:34Z",
-      "leaders": [
-        "Mojtaba Khamenei",
-        "Mohammed bin Salman",
-        "Xi Jinping"
-      ],
-      "watch_terms": [
-        "Strait of Hormuz"
-      ],
-      "dimensions": [
-        "survival",
-        "impulsivity"
-      ],
-      "variable_key": null,
-      "event_type": "leader_watch_term",
-      "escalation": 3,
-      "persian_only": false,
-      "_from": "newsapi"
-    },
-    {
       "headline": "Trump to host Israeli Prime Minister Gadi Eisenkot at Mar-a-Lago next week",
       "summary": "The two leaders are expected to discuss Gaza and the war in Iran, as the US-Israeli alliance comes under scrutiny.",
       "source": "Al Jazeera English",
@@ -288,6 +288,31 @@
       "dimensions": [
         "survival",
         "accountability",
+        "narcissism"
+      ],
+      "variable_key": null,
+      "event_type": "leader_watch_term",
+      "escalation": 2,
+      "persian_only": false,
+      "_from": "newsapi"
+    },
+    {
+      "headline": "G20: Ireland narrowly escapes wrath of Trump as president delivers scatter gun closing speech",
+      "summary": "The US president’s final press conference of the global summit descended into a classic of the genre.",
+      "source": "TheJournal.ie",
+      "url": "https://www.thejournal.ie/donald-trump-sinead-o-connor-closing-g20-press-conference-7260210-Dec2026/",
+      "bloc": "western",
+      "date": "2026-12-16",
+      "datetime": "2026-12-16T08:00:52Z",
+      "leaders": [
+        "Vladimir Putin"
+      ],
+      "watch_terms": [
+        "Putin Ukraine ceasefire"
+      ],
+      "dimensions": [
+        "survival",
+        "impulsivity",
         "narcissism"
       ],
       "variable_key": null,

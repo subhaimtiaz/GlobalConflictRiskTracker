@@ -1,5 +1,5 @@
 {
-  "ts": "2026-12-16T23:52:55.191Z",
+  "ts": "2026-12-17T05:11:15.453Z",
   "lookback_days": 7,
   "generated_by": "AGRA GitHub Action",
   "sources_used": {
@@ -8,9 +8,9 @@
     "claude": true
   },
   "live_variables": {
-    "oilPrice": 87,
-    "oilStress": 31,
-    "updatedAt": "2026-12-16T23:52:55.191Z"
+    "oilPrice": 88,
+    "oilStress": 33,
+    "updatedAt": "2026-12-17T05:11:15.453Z"
   },
   "items": [
     {
@@ -343,31 +343,6 @@
       "variable_key": null,
       "event_type": "leader_watch_term",
       "escalation": 2,
-      "persian_only": false,
-      "_from": "newsapi"
-    },
-    {
-      "headline": "New escalation between Russia and Europe: Nuclear threats from Moscow, fears of an attack on NATO and Trump’s ultimatum",
-      "summary": "Estonia questions the Alliance’s readiness – Zelensky calls for US troops to remain in Europe\nThe post New escalation between Russia and Europe: Nuclear threats from Moscow, fears of an attack on NATO and Trump’s ultimatum appeared first on ProtoThema English.",
-      "source": "Protothema.gr",
-      "url": "https://en.protothema.gr/2026/12/09/new-escalation-between-russia-and-europe-nuclear-threats-from-moscow-fears-of-an-attack-on-nato-and-trumps-ultimatum/",
-      "bloc": "western",
-      "date": "2026-12-09",
-      "datetime": "2026-12-09T06:26:00Z",
-      "leaders": [
-        "Vladimir Putin"
-      ],
-      "watch_terms": [
-        "Putin Ukraine ceasefire"
-      ],
-      "dimensions": [
-        "survival",
-        "impulsivity",
-        "narcissism"
-      ],
-      "variable_key": null,
-      "event_type": "leader_watch_term",
-      "escalation": 4,
       "persian_only": false,
       "_from": "newsapi"
     },

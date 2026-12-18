@@ -1,5 +1,5 @@
 {
-  "ts": "2026-12-18T12:15:51.663Z",
+  "ts": "2026-12-18T21:44:06.975Z",
   "lookback_days": 7,
   "generated_by": "AGRA GitHub Action",
   "sources_used": {
@@ -8,9 +8,9 @@
     "claude": true
   },
   "live_variables": {
-    "oilPrice": 89,
-    "oilStress": 35,
-    "updatedAt": "2026-12-18T12:15:51.663Z"
+    "oilPrice": 90,
+    "oilStress": 37,
+    "updatedAt": "2026-12-18T21:44:06.975Z"
   },
   "items": [
     {
@@ -92,13 +92,91 @@
       "_from": "newsapi"
     },
     {
-      "headline": "Saudi-linked tanker sunk in suspected Houthi attack",
-      "summary": "A Saudi-linked oil tanker sank off Djibouti in a suspected Houthi attack amid escalating hostilities between the Yemeni group and Riyadh Read Full Article at RT.com",
-      "source": "Rt-english.com",
-      "url": "https://rt-english.com/news/650269-ship-sinks-aden-houthis/",
+      "headline": "Iran hits record eight oil tankers in the Strait of Hormuz as part of ‘new phase of management’",
+      "summary": "Iran hit at least eight oil tankers across the Middle East over the last 24 hours, the most violent day in the waters since the war began as the regime touts its new management plan for the Strait of Hormuz, maritime security officials said Thursday.",
+      "source": "New York Post",
+      "url": "https://nypost.com/2026/12/17/world-news/iran-hits-record-eight-oil-tankers-in-the-strait-of-hormuz-as-part-of-new-phase-of-management/",
       "bloc": "western",
       "date": "2026-12-17",
-      "datetime": "2026-12-17T09:05:44Z",
+      "datetime": "2026-12-17T20:14:04Z",
+      "leaders": [
+        "Mojtaba Khamenei",
+        "Mohammed bin Salman",
+        "Xi Jinping"
+      ],
+      "watch_terms": [
+        "Strait of Hormuz"
+      ],
+      "dimensions": [
+        "survival",
+        "impulsivity"
+      ],
+      "variable_key": null,
+      "event_type": "leader_watch_term",
+      "escalation": 2,
+      "persian_only": false,
+      "_from": "newsapi"
+    },
+    {
+      "headline": "The Lost Art of Diplomacy",
+      "summary": "Jim Rickards on how three wars show America’s lack of diplomacy…",
+      "source": "Dailyreckoning.com",
+      "url": "https://dailyreckoning.com/post/the-lost-art-of-diplomacy",
+      "bloc": "western",
+      "date": "2026-12-17",
+      "datetime": "2026-12-17T18:00:00Z",
+      "leaders": [
+        "Mojtaba Khamenei",
+        "Mohammed bin Salman",
+        "Xi Jinping"
+      ],
+      "watch_terms": [
+        "Strait of Hormuz"
+      ],
+      "dimensions": [
+        "survival",
+        "impulsivity"
+      ],
+      "variable_key": null,
+      "event_type": "leader_watch_term",
+      "escalation": 2,
+      "persian_only": false,
+      "_from": "newsapi"
+    },
+    {
+      "headline": "Iran Hits at Least Eight Oil Tankers in a Day",
+      "summary": "Iran hit at least eight oil tankers in incidents across the Middle East in the last 24 hours, marking the biggest number of strikes in a single day since the US-Israeli war with Iran began in February, maritime security sources said on Thursday.",
+      "source": "gcaptain.com",
+      "url": "https://gcaptain.com/iran-hits-at-least-eight-oil-tankers-in-a-day/",
+      "bloc": "western",
+      "date": "2026-12-17",
+      "datetime": "2026-12-17T16:37:34Z",
+      "leaders": [
+        "Mojtaba Khamenei",
+        "Mohammed bin Salman",
+        "Xi Jinping"
+      ],
+      "watch_terms": [
+        "Strait of Hormuz"
+      ],
+      "dimensions": [
+        "survival",
+        "impulsivity"
+      ],
+      "variable_key": null,
+      "event_type": "leader_watch_term",
+      "escalation": 2,
+      "persian_only": false,
+      "_from": "newsapi"
+    },
+    {
+      "headline": "Sanctioned Tanker Exits Hormuz With Transponders Switched On",
+      "summary": "A U.S.-sanctioned oil tanker sailed through the Strait of Hormuz with its transponders switched on this week.",
+      "source": "Rigzone",
+      "url": "https://www.rigzone.com/news/wire/sanctioned_tanker_exits_hormuz_with_transponders_switched_on-17-dec-2026-185344-article/",
+      "bloc": "western",
+      "date": "2026-12-17",
+      "datetime": "2026-12-17T16:28:01Z",
       "leaders": [
         "Mojtaba Khamenei",
         "Mohammed bin Salman",
@@ -114,84 +192,6 @@
       "variable_key": null,
       "event_type": "leader_watch_term",
       "escalation": 3,
-      "persian_only": false,
-      "_from": "newsapi"
-    },
-    {
-      "headline": "Has the oil industry cracked the Hormuz chokepoint?",
-      "summary": "The Strait of Hormuz, once seen as a critical chokepoint for global oil supplies, may be losing its power to disrupt markets. Despite Iranian attacks on tankers, Gulf producers have restored crude exports to near pre-war levels using naval escorts and alterna…",
-      "source": "Economictimes.com",
-      "url": "https://m.economictimes.com/industry/energy/oil-gas/iran-us-war-has-the-oil-industry-cracked-the-hormuz-chokepoint-iran-oil-attacks-global-crude-supply/articleshow/136813906.cms",
-      "bloc": "western",
-      "date": "2026-12-17",
-      "datetime": "2026-12-17T08:08:01Z",
-      "leaders": [
-        "Mojtaba Khamenei",
-        "Mohammed bin Salman",
-        "Xi Jinping"
-      ],
-      "watch_terms": [
-        "Strait of Hormuz"
-      ],
-      "dimensions": [
-        "survival",
-        "impulsivity"
-      ],
-      "variable_key": null,
-      "event_type": "leader_watch_term",
-      "escalation": 2,
-      "persian_only": false,
-      "_from": "newsapi"
-    },
-    {
-      "headline": "Four tankers burn near Hormuz as Iran declares a “new chapter” for the strait",
-      "summary": "Iran says four oil tankers exploded near the Strait of Hormuz as it announced tighter control of maritime traffic. Maritime security sources say Iran struck at least eight oil tankers in 24 hours, the highest single-day count since the war began. The U.S. ins…",
-      "source": "Naturalnews.com",
-      "url": "https://www.naturalnews.com/2026-12-17-tankers-hormuz-iran-chapter-strait.html",
-      "bloc": "western",
-      "date": "2026-12-17",
-      "datetime": "2026-12-17T06:00:00Z",
-      "leaders": [
-        "Mojtaba Khamenei",
-        "Mohammed bin Salman",
-        "Xi Jinping"
-      ],
-      "watch_terms": [
-        "Strait of Hormuz"
-      ],
-      "dimensions": [
-        "survival",
-        "impulsivity"
-      ],
-      "variable_key": null,
-      "event_type": "leader_watch_term",
-      "escalation": 2,
-      "persian_only": false,
-      "_from": "newsapi"
-    },
-    {
-      "headline": "Strait Of Hormuz Latest: Four Ships Hit In One Day As Iran And US Clash Over Mine Claims In Vital Oil Route",
-      "summary": "At least four ship attacks were reported in the Strait of Hormuz on Monday, with Iran, the United States and UK maritime officials offering conflicting accounts.",
-      "source": "Ibtimes.com.au",
-      "url": "https://www.ibtimes.com.au/tanker-attacks-intensify-strait-hormuz-1880614",
-      "bloc": "western",
-      "date": "2026-12-16",
-      "datetime": "2026-12-16T07:43:43Z",
-      "leaders": [
-        "Mojtaba Khamenei",
-        "Mohammed bin Salman",
-        "Xi Jinping"
-      ],
-      "watch_terms": [
-        "Strait of Hormuz"
-      ],
-      "dimensions": [
-        "survival",
-        "impulsivity"
-      ],
-      "variable_key": null,
-      "event_type": "leader_watch_term",
-      "escalation": 2,
       "persian_only": false,
       "_from": "newsapi"
     },

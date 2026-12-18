@@ -1,5 +1,5 @@
 {
-  "ts": "2026-12-18T04:38:52.114Z",
+  "ts": "2026-12-18T12:15:51.663Z",
   "lookback_days": 7,
   "generated_by": "AGRA GitHub Action",
   "sources_used": {
@@ -8,11 +8,37 @@
     "claude": true
   },
   "live_variables": {
-    "oilPrice": 90,
-    "oilStress": 36,
-    "updatedAt": "2026-12-18T04:38:52.114Z"
+    "oilPrice": 89,
+    "oilStress": 35,
+    "updatedAt": "2026-12-18T12:15:51.663Z"
   },
   "items": [
+    {
+      "headline": "Iran Vows Regional Energy Infrastructure Destruction as Strait of Hormuz Crisis Deepens",
+      "summary": "The Chief of Staff of the Iranian army, Major General Ali Abdollahi, warned on Dec. 2 that Tehran will destroy all energy infrastructure across the region if Iranian civilian sites such as gas and power plants are targeted by the U.S. or Israel [3]. Abdollahi…",
+      "source": "Naturalnews.com",
+      "url": "https://www.naturalnews.com/2026-12-17-iran-regional-energy-infrastructure-destruction-hormuz-crisis.html",
+      "bloc": "western",
+      "date": "2026-12-17",
+      "datetime": "2026-12-17T06:00:00Z",
+      "leaders": [
+        "Mojtaba Khamenei",
+        "Donald J. Trump",
+        "Benjamin Netanyahu"
+      ],
+      "watch_terms": [
+        "Iran war ceasefire"
+      ],
+      "dimensions": [
+        "survival",
+        "impulsivity"
+      ],
+      "variable_key": "diplomaticChannels",
+      "event_type": "static_variable",
+      "escalation": 2,
+      "persian_only": false,
+      "_from": "newsapi"
+    },
     {
       "headline": "Putin in, Zelenskyy out: Is Russia’s isolation ending at the G20?",
       "summary": "Putin’s G20 address highlights Washington’s renewed engagement with Moscow, despite continued European opposition.",
@@ -66,27 +92,79 @@
       "_from": "newsapi"
     },
     {
-      "headline": "Mediaite’s Most Influential in News Media 2026",
-      "summary": "Mediaite's annual list of the 75 Most Influential in Media is finally here! Find out if your favorite cable news hosts, podcasters and pundits made the cut!\nThe post Mediaite’s Most Influential in News Media 2026 first appeared on Mediaite.",
-      "source": "Mediaite",
-      "url": "https://www.mediaite.com/media/news/mediaites-most-influential-in-news-media-2026/",
+      "headline": "Saudi-linked tanker sunk in suspected Houthi attack",
+      "summary": "A Saudi-linked oil tanker sank off Djibouti in a suspected Houthi attack amid escalating hostilities between the Yemeni group and Riyadh Read Full Article at RT.com",
+      "source": "Rt-english.com",
+      "url": "https://rt-english.com/news/650269-ship-sinks-aden-houthis/",
       "bloc": "western",
-      "date": "2026-12-14",
-      "datetime": "2026-12-14T16:56:18Z",
+      "date": "2026-12-17",
+      "datetime": "2026-12-17T09:05:44Z",
       "leaders": [
         "Mojtaba Khamenei",
-        "Donald J. Trump",
-        "Benjamin Netanyahu"
+        "Mohammed bin Salman",
+        "Xi Jinping"
       ],
       "watch_terms": [
-        "Iran war ceasefire"
+        "Strait of Hormuz"
       ],
       "dimensions": [
         "survival",
         "impulsivity"
       ],
-      "variable_key": "diplomaticChannels",
-      "event_type": "static_variable",
+      "variable_key": null,
+      "event_type": "leader_watch_term",
+      "escalation": 3,
+      "persian_only": false,
+      "_from": "newsapi"
+    },
+    {
+      "headline": "Has the oil industry cracked the Hormuz chokepoint?",
+      "summary": "The Strait of Hormuz, once seen as a critical chokepoint for global oil supplies, may be losing its power to disrupt markets. Despite Iranian attacks on tankers, Gulf producers have restored crude exports to near pre-war levels using naval escorts and alterna…",
+      "source": "Economictimes.com",
+      "url": "https://m.economictimes.com/industry/energy/oil-gas/iran-us-war-has-the-oil-industry-cracked-the-hormuz-chokepoint-iran-oil-attacks-global-crude-supply/articleshow/136813906.cms",
+      "bloc": "western",
+      "date": "2026-12-17",
+      "datetime": "2026-12-17T08:08:01Z",
+      "leaders": [
+        "Mojtaba Khamenei",
+        "Mohammed bin Salman",
+        "Xi Jinping"
+      ],
+      "watch_terms": [
+        "Strait of Hormuz"
+      ],
+      "dimensions": [
+        "survival",
+        "impulsivity"
+      ],
+      "variable_key": null,
+      "event_type": "leader_watch_term",
+      "escalation": 2,
+      "persian_only": false,
+      "_from": "newsapi"
+    },
+    {
+      "headline": "Four tankers burn near Hormuz as Iran declares a “new chapter” for the strait",
+      "summary": "Iran says four oil tankers exploded near the Strait of Hormuz as it announced tighter control of maritime traffic. Maritime security sources say Iran struck at least eight oil tankers in 24 hours, the highest single-day count since the war began. The U.S. ins…",
+      "source": "Naturalnews.com",
+      "url": "https://www.naturalnews.com/2026-12-17-tankers-hormuz-iran-chapter-strait.html",
+      "bloc": "western",
+      "date": "2026-12-17",
+      "datetime": "2026-12-17T06:00:00Z",
+      "leaders": [
+        "Mojtaba Khamenei",
+        "Mohammed bin Salman",
+        "Xi Jinping"
+      ],
+      "watch_terms": [
+        "Strait of Hormuz"
+      ],
+      "dimensions": [
+        "survival",
+        "impulsivity"
+      ],
+      "variable_key": null,
+      "event_type": "leader_watch_term",
       "escalation": 2,
       "persian_only": false,
       "_from": "newsapi"
@@ -99,110 +177,6 @@
       "bloc": "western",
       "date": "2026-12-16",
       "datetime": "2026-12-16T07:43:43Z",
-      "leaders": [
-        "Mojtaba Khamenei",
-        "Mohammed bin Salman",
-        "Xi Jinping"
-      ],
-      "watch_terms": [
-        "Strait of Hormuz"
-      ],
-      "dimensions": [
-        "survival",
-        "impulsivity"
-      ],
-      "variable_key": null,
-      "event_type": "leader_watch_term",
-      "escalation": 2,
-      "persian_only": false,
-      "_from": "newsapi"
-    },
-    {
-      "headline": "Trump Threatens Veto of $1.15 Trillion Defense Bill Over Restrictions on Iran Military Action",
-      "summary": "President Donald Trump threatened to veto the 2027 National Defense Authorization Act (NDAA) if it includes language that places restrictions on military action against Iran, according to Kyle Anzalone of the Libertarian Institute. The $1.15 trillion defense …",
-      "source": "Naturalnews.com",
-      "url": "https://www.naturalnews.com/2026-12-16-trump-threatens-veto-defense-bill-iran-military.html",
-      "bloc": "western",
-      "date": "2026-12-16",
-      "datetime": "2026-12-16T06:00:00Z",
-      "leaders": [
-        "Mojtaba Khamenei",
-        "Mohammed bin Salman",
-        "Xi Jinping"
-      ],
-      "watch_terms": [
-        "Strait of Hormuz"
-      ],
-      "dimensions": [
-        "survival",
-        "impulsivity"
-      ],
-      "variable_key": null,
-      "event_type": "leader_watch_term",
-      "escalation": 3,
-      "persian_only": false,
-      "_from": "newsapi"
-    },
-    {
-      "headline": "Strait Of Hormuz News Today: Qatari LNG Tanker Catches Fire As Wave Of Attacks Hits Ships In Vital Oil Route",
-      "summary": "A Qatari LNG tanker caught fire after being struck in the Strait of Hormuz, as maritime authorities reported several other attacks and shipping through the key waterway slowed sharply.",
-      "source": "Ibtimes.com.au",
-      "url": "https://www.ibtimes.com.au/qatari-lng-tanker-fire-strait-hormuz-attacks-1880555",
-      "bloc": "western",
-      "date": "2026-12-15",
-      "datetime": "2026-12-15T15:33:58Z",
-      "leaders": [
-        "Mojtaba Khamenei",
-        "Mohammed bin Salman",
-        "Xi Jinping"
-      ],
-      "watch_terms": [
-        "Strait of Hormuz"
-      ],
-      "dimensions": [
-        "survival",
-        "impulsivity"
-      ],
-      "variable_key": null,
-      "event_type": "leader_watch_term",
-      "escalation": 3,
-      "persian_only": false,
-      "_from": "newsapi"
-    },
-    {
-      "headline": "Links 12/15/2026",
-      "summary": "Our finicky daily links: Santa Claus exists! Nvidia halts China sales, Gen Z anger, Israel investigates Oct 7, Europe bankruptcy over Ukraine, Saudi royals. v. MBS, Mossad killed JFK, China worried re AI crash, US police thuggery, hedge fund worries,",
-      "source": "Nakedcapitalism.com",
-      "url": "https://www.nakedcapitalism.com/2026/12/links-12-15-2026.html",
-      "bloc": "western",
-      "date": "2026-12-15",
-      "datetime": "2026-12-15T11:55:11Z",
-      "leaders": [
-        "Mojtaba Khamenei",
-        "Mohammed bin Salman",
-        "Xi Jinping"
-      ],
-      "watch_terms": [
-        "Strait of Hormuz"
-      ],
-      "dimensions": [
-        "survival",
-        "impulsivity"
-      ],
-      "variable_key": null,
-      "event_type": "leader_watch_term",
-      "escalation": 2,
-      "persian_only": false,
-      "_from": "newsapi"
-    },
-    {
-      "headline": "Supertanker rates topped $1 million a day in 2026. Shipping’s war-driven chaos isn’t over yet",
-      "summary": "Windward's 2027 risk forecast expects more conflict at sea. Evercore's Jonathan Chappell says only a return to pre-war Hormuz traffic will bring rates down.",
-      "source": "Fortune",
-      "url": "https://fortune.com/2026/12/15/global-shipping-new-normal-strait-of-hormuz-shadow-fleet/",
-      "bloc": "western",
-      "date": "2026-12-15",
-      "datetime": "2026-12-15T08:01:00Z",
       "leaders": [
         "Mojtaba Khamenei",
         "Mohammed bin Salman",

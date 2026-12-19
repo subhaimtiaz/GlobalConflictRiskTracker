@@ -1,5 +1,5 @@
 {
-  "ts": "2026-12-18T21:44:06.975Z",
+  "ts": "2026-12-19T04:31:00.173Z",
   "lookback_days": 7,
   "generated_by": "AGRA GitHub Action",
   "sources_used": {
@@ -8,9 +8,9 @@
     "claude": true
   },
   "live_variables": {
-    "oilPrice": 90,
+    "oilPrice": 91,
     "oilStress": 37,
-    "updatedAt": "2026-12-18T21:44:06.975Z"
+    "updatedAt": "2026-12-19T04:31:00.173Z"
   },
   "items": [
     {
@@ -92,6 +92,58 @@
       "_from": "newsapi"
     },
     {
+      "headline": "Shipping costs to stay elevated until Mideast conflict ends, Goldman Sachs says",
+      "summary": "Dec 18 : Goldman Sachs said on Friday that elevated shipping costs would likely persist until the Middle East conflict is resolved, citing ship-to-ship transfers, a blockade of Iran's tanker fleet and continued risks to vessels crossing the Strait of Hormuz.•…",
+      "source": "CNA",
+      "url": "https://www.channelnewsasia.com/business/shipping-costs-stay-elevated-until-mideast-conflict-ends-goldman-sachs-says-6724776",
+      "bloc": "western",
+      "date": "2026-12-18",
+      "datetime": "2026-12-18T03:37:49Z",
+      "leaders": [
+        "Mojtaba Khamenei",
+        "Mohammed bin Salman",
+        "Xi Jinping"
+      ],
+      "watch_terms": [
+        "Strait of Hormuz"
+      ],
+      "dimensions": [
+        "survival",
+        "impulsivity"
+      ],
+      "variable_key": null,
+      "event_type": "leader_watch_term",
+      "escalation": 2,
+      "persian_only": false,
+      "_from": "newsapi"
+    },
+    {
+      "headline": "Iran hits 8 oil tankers across Middle East in 24 hours, highest daily toll since war began",
+      "summary": "Iran struck at least eight oil tankers across the Middle East in a 24-hour period, marking the highest number of attacks on vessels in a single day since",
+      "source": "The Times of India",
+      "url": "https://timesofindia.indiatimes.com/world/middle-east/iran-hits-8-oil-tankers-across-middle-east-in-24-hours-highest-daily-toll-since-war-began/articleshow/136836727.cms",
+      "bloc": "regional",
+      "date": "2026-12-18",
+      "datetime": "2026-12-18T01:06:47Z",
+      "leaders": [
+        "Mojtaba Khamenei",
+        "Mohammed bin Salman",
+        "Xi Jinping"
+      ],
+      "watch_terms": [
+        "Strait of Hormuz"
+      ],
+      "dimensions": [
+        "survival",
+        "impulsivity"
+      ],
+      "variable_key": null,
+      "event_type": "leader_watch_term",
+      "escalation": 2,
+      "persian_only": false,
+      "_from": "newsapi"
+    },
+    {
       "headline": "Iran hits record eight oil tankers in the Strait of Hormuz as part of ‘new phase of management’",
       "summary": "Iran hit at least eight oil tankers across the Middle East over the last 24 hours, the most violent day in the waters since the war began as the regime touts its new management plan for the Strait of Hormuz, maritime security officials said Thursday.",
       "source": "New York Post",
@@ -144,58 +196,6 @@
       "_from": "newsapi"
     },
     {
-      "headline": "Iran Hits at Least Eight Oil Tankers in a Day",
-      "summary": "Iran hit at least eight oil tankers in incidents across the Middle East in the last 24 hours, marking the biggest number of strikes in a single day since the US-Israeli war with Iran began in February, maritime security sources said on Thursday.",
-      "source": "gcaptain.com",
-      "url": "https://gcaptain.com/iran-hits-at-least-eight-oil-tankers-in-a-day/",
-      "bloc": "western",
-      "date": "2026-12-17",
-      "datetime": "2026-12-17T16:37:34Z",
-      "leaders": [
-        "Mojtaba Khamenei",
-        "Mohammed bin Salman",
-        "Xi Jinping"
-      ],
-      "watch_terms": [
-        "Strait of Hormuz"
-      ],
-      "dimensions": [
-        "survival",
-        "impulsivity"
-      ],
-      "variable_key": null,
-      "event_type": "leader_watch_term",
-      "escalation": 2,
-      "persian_only": false,
-      "_from": "newsapi"
-    },
-    {
-      "headline": "Sanctioned Tanker Exits Hormuz With Transponders Switched On",
-      "summary": "A U.S.-sanctioned oil tanker sailed through the Strait of Hormuz with its transponders switched on this week.",
-      "source": "Rigzone",
-      "url": "https://www.rigzone.com/news/wire/sanctioned_tanker_exits_hormuz_with_transponders_switched_on-17-dec-2026-185344-article/",
-      "bloc": "western",
-      "date": "2026-12-17",
-      "datetime": "2026-12-17T16:28:01Z",
-      "leaders": [
-        "Mojtaba Khamenei",
-        "Mohammed bin Salman",
-        "Xi Jinping"
-      ],
-      "watch_terms": [
-        "Strait of Hormuz"
-      ],
-      "dimensions": [
-        "survival",
-        "impulsivity"
-      ],
-      "variable_key": null,
-      "event_type": "leader_watch_term",
-      "escalation": 3,
-      "persian_only": false,
-      "_from": "newsapi"
-    },
-    {
       "headline": "Trump to host Israeli Prime Minister Gadi Eisenkot at Mar-a-Lago next week",
       "summary": "The two leaders are expected to discuss Gaza and the war in Iran, as the US-Israeli alliance comes under scrutiny.",
       "source": "Al Jazeera English",
@@ -203,56 +203,6 @@
       "bloc": "regional",
       "date": "2026-12-14",
       "datetime": "2026-12-14T00:05:57Z",
-      "leaders": [
-        "Benjamin Netanyahu"
-      ],
-      "watch_terms": [
-        "Netanyahu trial ICC"
-      ],
-      "dimensions": [
-        "survival",
-        "accountability",
-        "narcissism"
-      ],
-      "variable_key": null,
-      "event_type": "leader_watch_term",
-      "escalation": 2,
-      "persian_only": false,
-      "_from": "newsapi"
-    },
-    {
-      "headline": "‘I love you, am not going anywhere’: Netanyahu's message for 'dear people of Iran' after losing Israel PM post",
-      "summary": "Benjamin Netanyahu's political journey from his early years in Israel and military service to becoming the country's longest-serving prime minister, his repeated political comebacks, controversial policies, corruption trial and latest ouster, as he faces the …",
-      "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/world/middle-east/i-love-you-am-not-going-anywhere-netanyahus-message-for-dear-people-of-iran-after-losing-israel-pm-post/articleshow/136652813.cms",
-      "bloc": "regional",
-      "date": "2026-12-11",
-      "datetime": "2026-12-11T11:34:51Z",
-      "leaders": [
-        "Benjamin Netanyahu"
-      ],
-      "watch_terms": [
-        "Netanyahu trial ICC"
-      ],
-      "dimensions": [
-        "survival",
-        "accountability",
-        "narcissism"
-      ],
-      "variable_key": null,
-      "event_type": "leader_watch_term",
-      "escalation": 2,
-      "persian_only": false,
-      "_from": "newsapi"
-    },
-    {
-      "headline": "Netanyahu's been here before: The Israeli leader who keeps making a comeback",
-      "summary": "Benjamin Netanyahu's political journey from his early years in Israel and military service to becoming the country's longest-serving prime minister, his repeated political comebacks, controversial policies, corruption trial and latest ouster, as he faces the …",
-      "source": "Economictimes.com",
-      "url": "https://m.economictimes.com/news/international/world-news/netanyahus-been-here-before-the-israeli-leader-who-keeps-making-a-comeback/articleshow/136650156.cms",
-      "bloc": "western",
-      "date": "2026-12-11",
-      "datetime": "2026-12-11T09:38:19Z",
       "leaders": [
         "Benjamin Netanyahu"
       ],

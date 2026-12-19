@@ -1,6 +1,6 @@
 {
   "created": "2026-04-03T17:43:12.385Z",
-  "updated": "2026-12-19T04:29:54.903Z",
+  "updated": "2026-12-19T11:41:02.545Z",
   "retention_days": 30,
   "items": [
     {
@@ -5352,7 +5352,91 @@
       "_from": "newsapi",
       "first_seen": "2026-12-19T04:29:54.903Z",
       "run_id": "2026-12-19T04:29"
+    },
+    {
+      "headline": "How long can US hold out in Hormuz as Iran pushes back against blockade?",
+      "summary": "A surge in tanker strikes and a US aircraft carrier kept at sea raise questions over how long the US can last.",
+      "source": "Al Jazeera English",
+      "url": "https://www.aljazeera.com/news/2026/12/18/how-long-can-us-hold-out-in-hormuz-as-iran-pushes-back-against-blockade",
+      "bloc": "regional",
+      "date": "2026-12-18",
+      "datetime": "2026-12-18T10:35:35Z",
+      "leaders": [
+        "Mojtaba Khamenei",
+        "Mohammed bin Salman",
+        "Xi Jinping"
+      ],
+      "watch_terms": [
+        "Strait of Hormuz"
+      ],
+      "dimensions": [
+        "survival",
+        "impulsivity"
+      ],
+      "variable_key": null,
+      "event_type": "leader_watch_term",
+      "escalation": 2,
+      "persian_only": false,
+      "_from": "newsapi",
+      "first_seen": "2026-12-19T11:41:02.545Z",
+      "run_id": "2026-12-19T11:41"
+    },
+    {
+      "headline": "Oil Prices Set for 5% Weekly Gain as Iran Escalates Tanker Attacks",
+      "summary": "Intensifying attacks on tankers in the Strait of Hormuz this week prompted a reversal of a decline in crude oil prices from earlier this month, as glut predictions took a back seat to security of supply. At the time of writing, Brent crude was trading at $89.…",
+      "source": "OilPrice.com",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Set-for-5-Weekly-Gain-as-Iran-Escalates-Tanker-Attacks.html",
+      "bloc": "western",
+      "date": "2026-12-18",
+      "datetime": "2026-12-18T05:50:00Z",
+      "leaders": [
+        "Mojtaba Khamenei",
+        "Mohammed bin Salman",
+        "Xi Jinping"
+      ],
+      "watch_terms": [
+        "Strait of Hormuz"
+      ],
+      "dimensions": [
+        "survival",
+        "impulsivity"
+      ],
+      "variable_key": null,
+      "event_type": "leader_watch_term",
+      "escalation": 3,
+      "persian_only": false,
+      "_from": "newsapi",
+      "first_seen": "2026-12-19T11:41:02.545Z",
+      "run_id": "2026-12-19T11:41"
+    },
+    {
+      "headline": "Iran Strikes Back: Record 8 Oil Tankers Struck in Gulf Region in One Night",
+      "summary": "Iran is pressuring their Arab neighbors to persuade the Trump administration to halt its blockade of Iran.",
+      "source": "Juancole.com",
+      "url": "https://www.juancole.com/2026/12/strikes-record-tankers.html",
+      "bloc": "western",
+      "date": "2026-12-18",
+      "datetime": "2026-12-18T05:15:09Z",
+      "leaders": [
+        "Mojtaba Khamenei",
+        "Mohammed bin Salman",
+        "Xi Jinping"
+      ],
+      "watch_terms": [
+        "Strait of Hormuz"
+      ],
+      "dimensions": [
+        "survival",
+        "impulsivity"
+      ],
+      "variable_key": null,
+      "event_type": "leader_watch_term",
+      "escalation": 3,
+      "persian_only": false,
+      "_from": "newsapi",
+      "first_seen": "2026-12-19T11:41:02.545Z",
+      "run_id": "2026-12-19T11:41"
     }
   ],
-  "total_items_ever": 4125
+  "total_items_ever": 4128
 }

@@ -1,5 +1,5 @@
 {
-  "ts": "2026-12-19T04:31:00.173Z",
+  "ts": "2026-12-19T11:42:07.784Z",
   "lookback_days": 7,
   "generated_by": "AGRA GitHub Action",
   "sources_used": {
@@ -10,7 +10,7 @@
   "live_variables": {
     "oilPrice": 91,
     "oilStress": 37,
-    "updatedAt": "2026-12-19T04:31:00.173Z"
+    "updatedAt": "2026-12-19T11:42:07.784Z"
   },
   "items": [
     {
@@ -92,6 +92,84 @@
       "_from": "newsapi"
     },
     {
+      "headline": "How long can US hold out in Hormuz as Iran pushes back against blockade?",
+      "summary": "A surge in tanker strikes and a US aircraft carrier kept at sea raise questions over how long the US can last.",
+      "source": "Al Jazeera English",
+      "url": "https://www.aljazeera.com/news/2026/12/18/how-long-can-us-hold-out-in-hormuz-as-iran-pushes-back-against-blockade",
+      "bloc": "regional",
+      "date": "2026-12-18",
+      "datetime": "2026-12-18T10:35:35Z",
+      "leaders": [
+        "Mojtaba Khamenei",
+        "Mohammed bin Salman",
+        "Xi Jinping"
+      ],
+      "watch_terms": [
+        "Strait of Hormuz"
+      ],
+      "dimensions": [
+        "survival",
+        "impulsivity"
+      ],
+      "variable_key": null,
+      "event_type": "leader_watch_term",
+      "escalation": 2,
+      "persian_only": false,
+      "_from": "newsapi"
+    },
+    {
+      "headline": "Oil Prices Set for 5% Weekly Gain as Iran Escalates Tanker Attacks",
+      "summary": "Intensifying attacks on tankers in the Strait of Hormuz this week prompted a reversal of a decline in crude oil prices from earlier this month, as glut predictions took a back seat to security of supply. At the time of writing, Brent crude was trading at $89.…",
+      "source": "OilPrice.com",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Set-for-5-Weekly-Gain-as-Iran-Escalates-Tanker-Attacks.html",
+      "bloc": "western",
+      "date": "2026-12-18",
+      "datetime": "2026-12-18T05:50:00Z",
+      "leaders": [
+        "Mojtaba Khamenei",
+        "Mohammed bin Salman",
+        "Xi Jinping"
+      ],
+      "watch_terms": [
+        "Strait of Hormuz"
+      ],
+      "dimensions": [
+        "survival",
+        "impulsivity"
+      ],
+      "variable_key": null,
+      "event_type": "leader_watch_term",
+      "escalation": 3,
+      "persian_only": false,
+      "_from": "newsapi"
+    },
+    {
+      "headline": "Iran Strikes Back: Record 8 Oil Tankers Struck in Gulf Region in One Night",
+      "summary": "Iran is pressuring their Arab neighbors to persuade the Trump administration to halt its blockade of Iran.",
+      "source": "Juancole.com",
+      "url": "https://www.juancole.com/2026/12/strikes-record-tankers.html",
+      "bloc": "western",
+      "date": "2026-12-18",
+      "datetime": "2026-12-18T05:15:09Z",
+      "leaders": [
+        "Mojtaba Khamenei",
+        "Mohammed bin Salman",
+        "Xi Jinping"
+      ],
+      "watch_terms": [
+        "Strait of Hormuz"
+      ],
+      "dimensions": [
+        "survival",
+        "impulsivity"
+      ],
+      "variable_key": null,
+      "event_type": "leader_watch_term",
+      "escalation": 3,
+      "persian_only": false,
+      "_from": "newsapi"
+    },
+    {
       "headline": "Shipping costs to stay elevated until Mideast conflict ends, Goldman Sachs says",
       "summary": "Dec 18 : Goldman Sachs said on Friday that elevated shipping costs would likely persist until the Middle East conflict is resolved, citing ship-to-ship transfers, a blockade of Iran's tanker fleet and continued risks to vessels crossing the Strait of Hormuz.•…",
       "source": "CNA",
@@ -99,84 +177,6 @@
       "bloc": "western",
       "date": "2026-12-18",
       "datetime": "2026-12-18T03:37:49Z",
-      "leaders": [
-        "Mojtaba Khamenei",
-        "Mohammed bin Salman",
-        "Xi Jinping"
-      ],
-      "watch_terms": [
-        "Strait of Hormuz"
-      ],
-      "dimensions": [
-        "survival",
-        "impulsivity"
-      ],
-      "variable_key": null,
-      "event_type": "leader_watch_term",
-      "escalation": 2,
-      "persian_only": false,
-      "_from": "newsapi"
-    },
-    {
-      "headline": "Iran hits 8 oil tankers across Middle East in 24 hours, highest daily toll since war began",
-      "summary": "Iran struck at least eight oil tankers across the Middle East in a 24-hour period, marking the highest number of attacks on vessels in a single day since",
-      "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/world/middle-east/iran-hits-8-oil-tankers-across-middle-east-in-24-hours-highest-daily-toll-since-war-began/articleshow/136836727.cms",
-      "bloc": "regional",
-      "date": "2026-12-18",
-      "datetime": "2026-12-18T01:06:47Z",
-      "leaders": [
-        "Mojtaba Khamenei",
-        "Mohammed bin Salman",
-        "Xi Jinping"
-      ],
-      "watch_terms": [
-        "Strait of Hormuz"
-      ],
-      "dimensions": [
-        "survival",
-        "impulsivity"
-      ],
-      "variable_key": null,
-      "event_type": "leader_watch_term",
-      "escalation": 2,
-      "persian_only": false,
-      "_from": "newsapi"
-    },
-    {
-      "headline": "Iran hits record eight oil tankers in the Strait of Hormuz as part of ‘new phase of management’",
-      "summary": "Iran hit at least eight oil tankers across the Middle East over the last 24 hours, the most violent day in the waters since the war began as the regime touts its new management plan for the Strait of Hormuz, maritime security officials said Thursday.",
-      "source": "New York Post",
-      "url": "https://nypost.com/2026/12/17/world-news/iran-hits-record-eight-oil-tankers-in-the-strait-of-hormuz-as-part-of-new-phase-of-management/",
-      "bloc": "western",
-      "date": "2026-12-17",
-      "datetime": "2026-12-17T20:14:04Z",
-      "leaders": [
-        "Mojtaba Khamenei",
-        "Mohammed bin Salman",
-        "Xi Jinping"
-      ],
-      "watch_terms": [
-        "Strait of Hormuz"
-      ],
-      "dimensions": [
-        "survival",
-        "impulsivity"
-      ],
-      "variable_key": null,
-      "event_type": "leader_watch_term",
-      "escalation": 2,
-      "persian_only": false,
-      "_from": "newsapi"
-    },
-    {
-      "headline": "The Lost Art of Diplomacy",
-      "summary": "Jim Rickards on how three wars show America’s lack of diplomacy…",
-      "source": "Dailyreckoning.com",
-      "url": "https://dailyreckoning.com/post/the-lost-art-of-diplomacy",
-      "bloc": "western",
-      "date": "2026-12-17",
-      "datetime": "2026-12-17T18:00:00Z",
       "leaders": [
         "Mojtaba Khamenei",
         "Mohammed bin Salman",

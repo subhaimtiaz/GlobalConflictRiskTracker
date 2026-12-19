@@ -1,6 +1,6 @@
 {
   "created": "2026-04-03T17:43:12.385Z",
-  "updated": "2026-12-19T11:41:02.545Z",
+  "updated": "2026-12-19T16:44:08.504Z",
   "retention_days": 30,
   "items": [
     {
@@ -5436,7 +5436,35 @@
       "_from": "newsapi",
       "first_seen": "2026-12-19T11:41:02.545Z",
       "run_id": "2026-12-19T11:41"
+    },
+    {
+      "headline": "What does Unifil leave behind? Inside Israeli-occupied southern Lebanon",
+      "summary": "Unifil’s mandate in southern Lebanon, where tens of thousands of Irish soldiers have served since 1978, expires on December 31st. Now occupied by Israel, the region’s future is uncertain",
+      "source": "The Irish Times",
+      "url": "https://www.irishtimes.com/world/2026/12/18/what-does-unifil-leave-behind-inside-israeli-occupied-southern-lebanon/",
+      "bloc": "western",
+      "date": "2026-12-18",
+      "datetime": "2026-12-18T14:58:00Z",
+      "leaders": [
+        "Mojtaba Khamenei",
+        "Donald J. Trump",
+        "Benjamin Netanyahu"
+      ],
+      "watch_terms": [
+        "Iran war ceasefire"
+      ],
+      "dimensions": [
+        "survival",
+        "impulsivity"
+      ],
+      "variable_key": "diplomaticChannels",
+      "event_type": "static_variable",
+      "escalation": 2,
+      "persian_only": false,
+      "_from": "newsapi",
+      "first_seen": "2026-12-19T16:44:08.504Z",
+      "run_id": "2026-12-19T16:44"
     }
   ],
-  "total_items_ever": 4128
+  "total_items_ever": 4129
 }

@@ -1,5 +1,5 @@
 {
-  "ts": "2026-12-19T11:42:07.784Z",
+  "ts": "2026-12-19T16:45:13.734Z",
   "lookback_days": 7,
   "generated_by": "AGRA GitHub Action",
   "sources_used": {
@@ -10,9 +10,35 @@
   "live_variables": {
     "oilPrice": 91,
     "oilStress": 37,
-    "updatedAt": "2026-12-19T11:42:07.784Z"
+    "updatedAt": "2026-12-19T16:45:13.734Z"
   },
   "items": [
+    {
+      "headline": "What does Unifil leave behind? Inside Israeli-occupied southern Lebanon",
+      "summary": "Unifil’s mandate in southern Lebanon, where tens of thousands of Irish soldiers have served since 1978, expires on December 31st. Now occupied by Israel, the region’s future is uncertain",
+      "source": "The Irish Times",
+      "url": "https://www.irishtimes.com/world/2026/12/18/what-does-unifil-leave-behind-inside-israeli-occupied-southern-lebanon/",
+      "bloc": "western",
+      "date": "2026-12-18",
+      "datetime": "2026-12-18T14:58:00Z",
+      "leaders": [
+        "Mojtaba Khamenei",
+        "Donald J. Trump",
+        "Benjamin Netanyahu"
+      ],
+      "watch_terms": [
+        "Iran war ceasefire"
+      ],
+      "dimensions": [
+        "survival",
+        "impulsivity"
+      ],
+      "variable_key": "diplomaticChannels",
+      "event_type": "static_variable",
+      "escalation": 2,
+      "persian_only": false,
+      "_from": "newsapi"
+    },
     {
       "headline": "Iran Vows Regional Energy Infrastructure Destruction as Strait of Hormuz Crisis Deepens",
       "summary": "The Chief of Staff of the Iranian army, Major General Ali Abdollahi, warned on Dec. 2 that Tehran will destroy all energy infrastructure across the region if Iranian civilian sites such as gas and power plants are targeted by the U.S. or Israel [3]. Abdollahi…",

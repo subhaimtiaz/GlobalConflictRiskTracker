@@ -1,6 +1,6 @@
 {
   "created": "2026-04-03T17:43:12.385Z",
-  "updated": "2026-12-19T16:44:08.504Z",
+  "updated": "2026-12-19T21:00:04.910Z",
   "retention_days": 30,
   "items": [
     {
@@ -5464,7 +5464,35 @@
       "_from": "newsapi",
       "first_seen": "2026-12-19T16:44:08.504Z",
       "run_id": "2026-12-19T16:44"
+    },
+    {
+      "headline": "Iran proves Trump wrong by hitting new record for shipping strikes: report",
+      "summary": "Iran struck at least eight oil tankers in a single 24-hour span, the most ships hit in one day since the U.S.-Israeli war on Iran began nearly a year ago – undercutting President Donald Trump's assurances on the conflict.Maritime security sources told Reuters…",
+      "source": "Raw Story",
+      "url": "https://www.rawstory.com/strait-of-hormuz-trump-2678777108/",
+      "bloc": "western",
+      "date": "2026-12-18",
+      "datetime": "2026-12-18T16:43:58Z",
+      "leaders": [
+        "Mojtaba Khamenei",
+        "Mohammed bin Salman",
+        "Xi Jinping"
+      ],
+      "watch_terms": [
+        "Strait of Hormuz"
+      ],
+      "dimensions": [
+        "survival",
+        "impulsivity"
+      ],
+      "variable_key": null,
+      "event_type": "leader_watch_term",
+      "escalation": 3,
+      "persian_only": false,
+      "_from": "newsapi",
+      "first_seen": "2026-12-19T21:00:04.910Z",
+      "run_id": "2026-12-19T21:00"
     }
   ],
-  "total_items_ever": 4129
+  "total_items_ever": 4130
 }

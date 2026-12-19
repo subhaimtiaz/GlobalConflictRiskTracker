@@ -1,5 +1,5 @@
 {
-  "ts": "2026-12-19T16:45:13.734Z",
+  "ts": "2026-12-19T21:01:10.145Z",
   "lookback_days": 7,
   "generated_by": "AGRA GitHub Action",
   "sources_used": {
@@ -10,7 +10,7 @@
   "live_variables": {
     "oilPrice": 91,
     "oilStress": 37,
-    "updatedAt": "2026-12-19T16:45:13.734Z"
+    "updatedAt": "2026-12-19T21:01:10.145Z"
   },
   "items": [
     {
@@ -118,6 +118,32 @@
       "_from": "newsapi"
     },
     {
+      "headline": "Iran proves Trump wrong by hitting new record for shipping strikes: report",
+      "summary": "Iran struck at least eight oil tankers in a single 24-hour span, the most ships hit in one day since the U.S.-Israeli war on Iran began nearly a year ago – undercutting President Donald Trump's assurances on the conflict.Maritime security sources told Reuters…",
+      "source": "Raw Story",
+      "url": "https://www.rawstory.com/strait-of-hormuz-trump-2678777108/",
+      "bloc": "western",
+      "date": "2026-12-18",
+      "datetime": "2026-12-18T16:43:58Z",
+      "leaders": [
+        "Mojtaba Khamenei",
+        "Mohammed bin Salman",
+        "Xi Jinping"
+      ],
+      "watch_terms": [
+        "Strait of Hormuz"
+      ],
+      "dimensions": [
+        "survival",
+        "impulsivity"
+      ],
+      "variable_key": null,
+      "event_type": "leader_watch_term",
+      "escalation": 3,
+      "persian_only": false,
+      "_from": "newsapi"
+    },
+    {
       "headline": "How long can US hold out in Hormuz as Iran pushes back against blockade?",
       "summary": "A surge in tanker strikes and a US aircraft carrier kept at sea raise questions over how long the US can last.",
       "source": "Al Jazeera English",
@@ -192,32 +218,6 @@
       "variable_key": null,
       "event_type": "leader_watch_term",
       "escalation": 3,
-      "persian_only": false,
-      "_from": "newsapi"
-    },
-    {
-      "headline": "Shipping costs to stay elevated until Mideast conflict ends, Goldman Sachs says",
-      "summary": "Dec 18 : Goldman Sachs said on Friday that elevated shipping costs would likely persist until the Middle East conflict is resolved, citing ship-to-ship transfers, a blockade of Iran's tanker fleet and continued risks to vessels crossing the Strait of Hormuz.•…",
-      "source": "CNA",
-      "url": "https://www.channelnewsasia.com/business/shipping-costs-stay-elevated-until-mideast-conflict-ends-goldman-sachs-says-6724776",
-      "bloc": "western",
-      "date": "2026-12-18",
-      "datetime": "2026-12-18T03:37:49Z",
-      "leaders": [
-        "Mojtaba Khamenei",
-        "Mohammed bin Salman",
-        "Xi Jinping"
-      ],
-      "watch_terms": [
-        "Strait of Hormuz"
-      ],
-      "dimensions": [
-        "survival",
-        "impulsivity"
-      ],
-      "variable_key": null,
-      "event_type": "leader_watch_term",
-      "escalation": 2,
       "persian_only": false,
       "_from": "newsapi"
     },

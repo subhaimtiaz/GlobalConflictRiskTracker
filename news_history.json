@@ -1,6 +1,6 @@
 {
   "created": "2026-04-03T17:43:12.385Z",
-  "updated": "2026-12-20T04:14:44.974Z",
+  "updated": "2026-12-20T11:49:05.975Z",
   "retention_days": 30,
   "items": [
     {
@@ -5163,7 +5163,63 @@
       "_from": "newsapi",
       "first_seen": "2026-12-20T04:14:44.974Z",
       "run_id": "2026-12-20T04:14"
+    },
+    {
+      "headline": "Strait of Hormuz Latest: Iran Hits Record Eight Ships in a Day as Mines, Fires and Oil Fears Shake Shipping",
+      "summary": "Iran has intensified attacks on commercial shipping around the Strait of Hormuz, striking tankers and other vessels as diplomacy stalls and the key energy route nears closure.",
+      "source": "Ibtimes.com.au",
+      "url": "https://www.ibtimes.com.au/iran-escalates-attacks-strait-hormuz-shipping-1881009",
+      "bloc": "western",
+      "date": "2026-12-19",
+      "datetime": "2026-12-19T06:06:13Z",
+      "leaders": [
+        "Mojtaba Khamenei",
+        "Mohammed bin Salman",
+        "Xi Jinping"
+      ],
+      "watch_terms": [
+        "Strait of Hormuz"
+      ],
+      "dimensions": [
+        "survival",
+        "impulsivity"
+      ],
+      "variable_key": null,
+      "event_type": "leader_watch_term",
+      "escalation": 2,
+      "persian_only": false,
+      "_from": "newsapi",
+      "first_seen": "2026-12-20T11:49:05.975Z",
+      "run_id": "2026-12-20T11:49"
+    },
+    {
+      "headline": "Iran strikes eight tankers in single day as Houthi-linked attack sinks Saudi vessel off Djibouti",
+      "summary": "Iran struck at least eight oil tankers across the Middle East in 24 hours, the largest single-day escalation since the U.S.-Israeli war with Iran began in February 2026. A Saudi-linked tanker, the Dominica-flagged MT Lilac, sank off Djibouti’s coast with seve…",
+      "source": "Naturalnews.com",
+      "url": "https://www.naturalnews.com/2026-12-19-iran-strikes-eight-tankers-in-single-day.html",
+      "bloc": "western",
+      "date": "2026-12-19",
+      "datetime": "2026-12-19T06:00:00Z",
+      "leaders": [
+        "Mojtaba Khamenei",
+        "Mohammed bin Salman",
+        "Xi Jinping"
+      ],
+      "watch_terms": [
+        "Strait of Hormuz"
+      ],
+      "dimensions": [
+        "survival",
+        "impulsivity"
+      ],
+      "variable_key": null,
+      "event_type": "leader_watch_term",
+      "escalation": 3,
+      "persian_only": false,
+      "_from": "newsapi",
+      "first_seen": "2026-12-20T11:49:05.975Z",
+      "run_id": "2026-12-20T11:49"
     }
   ],
-  "total_items_ever": 4131
+  "total_items_ever": 4133
 }

@@ -1,5 +1,5 @@
 {
-  "ts": "2026-12-19T21:01:10.145Z",
+  "ts": "2026-12-20T04:15:50.204Z",
   "lookback_days": 7,
   "generated_by": "AGRA GitHub Action",
   "sources_used": {
@@ -10,7 +10,7 @@
   "live_variables": {
     "oilPrice": 91,
     "oilStress": 37,
-    "updatedAt": "2026-12-19T21:01:10.145Z"
+    "updatedAt": "2026-12-20T04:15:50.204Z"
   },
   "items": [
     {
@@ -345,30 +345,6 @@
       "_from": "newsapi"
     },
     {
-      "headline": "UK downplays China’s suggestions of new military ties: What that means",
-      "summary": "Several pain points remain between the two despite former Prime Minister Keir Starmer's efforts to mend ties.",
-      "source": "Al Jazeera English",
-      "url": "https://www.aljazeera.com/news/2026/12/12/uk-downplays-chinas-claims-of-new-military-ties-what-that-means",
-      "bloc": "regional",
-      "date": "2026-12-12",
-      "datetime": "2026-12-12T13:51:50Z",
-      "leaders": [
-        "Xi Jinping"
-      ],
-      "watch_terms": [
-        "Xi Jinping China"
-      ],
-      "dimensions": [
-        "survival",
-        "impulsivity"
-      ],
-      "variable_key": null,
-      "event_type": "leader_watch_term",
-      "escalation": 2,
-      "persian_only": false,
-      "_from": "newsapi"
-    },
-    {
       "headline": "Current price of oil as of December 14, 2026",
       "summary": "When oil prices change, it affects your energy costs—and even the price of everyday items. Here’s why.",
       "source": "Fortune",
@@ -447,58 +423,6 @@
       "_from": "newsapi"
     },
     {
-      "headline": "Oil Prices Plunge To Lowest Since August As Netanyahu Ouster And House Iran War Vote Drain Risk Premium",
-      "summary": "Oil prices fell about 6% to their lowest level since August as political developments involving Israel, Iran and the United States reduced fears of prolonged Middle East supply disruptions.",
-      "source": "Ibtimes.com.au",
-      "url": "https://www.ibtimes.com.au/oil-prices-fall-middle-east-tensions-ease-1880369",
-      "bloc": "western",
-      "date": "2026-12-12",
-      "datetime": "2026-12-12T15:05:23Z",
-      "leaders": [
-        "Mohammed bin Salman",
-        "Mojtaba Khamenei",
-        "Donald J. Trump"
-      ],
-      "watch_terms": [
-        "oil Brent crude"
-      ],
-      "dimensions": [
-        "survival",
-        "values"
-      ],
-      "variable_key": "oilPrice",
-      "event_type": "static_variable",
-      "escalation": 2,
-      "persian_only": false,
-      "_from": "newsapi"
-    },
-    {
-      "headline": "Oil falls to lowest level since August amid US economy slowdown concerns",
-      "summary": "Brent crude futures settled at $84.77 a barrel, down $5.41, or 6%. US West Texas Intermediate crude futures finished ​at $77.20 a barrel, down $4.71, or 5.75%",
-      "source": "Business Standard",
-      "url": "https://www.business-standard.com/world-news/oil-falls-to-lowest-level-since-august-amid-us-economy-slowdown-concerns-126121200050_1.html",
-      "bloc": "western",
-      "date": "2026-12-12",
-      "datetime": "2026-12-12T01:52:40Z",
-      "leaders": [
-        "Mohammed bin Salman",
-        "Mojtaba Khamenei",
-        "Donald J. Trump"
-      ],
-      "watch_terms": [
-        "oil Brent crude"
-      ],
-      "dimensions": [
-        "survival",
-        "values"
-      ],
-      "variable_key": "oilPrice",
-      "event_type": "static_variable",
-      "escalation": 2,
-      "persian_only": false,
-      "_from": "newsapi"
-    },
-    {
       "headline": "Why Russia still believes in big nuclear missiles",
       "summary": "Built to replace a legendary Soviet weapon, the Sarmat is set to become a cornerstone of Russia’s nuclear arsenal for decades to come Read Full Article at RT.com",
       "source": "Rt-english.com",
@@ -545,6 +469,29 @@
       "variable_key": "armsControlArchitecture",
       "event_type": "static_variable",
       "escalation": 4,
+      "persian_only": false,
+      "_from": "newsapi"
+    },
+    {
+      "headline": "Houthis Claim Attacks on Two Saudi Oil Refineries",
+      "summary": "Yemen's Houthis claimed attacks on two Saudi oil refineries, two power stations, and a natural gas plant on Friday. Saudi Arabia has confirmed an attack on an electricity distribution station in Jazan, but has not reported damage to either refinery or the gas…",
+      "source": "OilPrice.com",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/Houthis-Claim-Attacks-on-Two-Saudi-Oil-Refineries.html",
+      "bloc": "western",
+      "date": "2026-12-18",
+      "datetime": "2026-12-18T21:30:00Z",
+      "leaders": [],
+      "watch_terms": [
+        "oil refinery port"
+      ],
+      "dimensions": [
+        "survival",
+        "impulsivity",
+        "accountability"
+      ],
+      "variable_key": null,
+      "event_type": "infrastructure_attack",
+      "escalation": 3,
       "persian_only": false,
       "_from": "newsapi"
     },

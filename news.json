@@ -1,5 +1,5 @@
 {
-  "ts": "2026-12-20T21:17:43.751Z",
+  "ts": "2026-12-21T04:45:35.615Z",
   "lookback_days": 7,
   "generated_by": "AGRA GitHub Action",
   "sources_used": {
@@ -10,7 +10,7 @@
   "live_variables": {
     "oilPrice": 91,
     "oilStress": 37,
-    "updatedAt": "2026-12-20T21:17:43.751Z"
+    "updatedAt": "2026-12-21T04:45:35.615Z"
   },
   "items": [
     {
@@ -345,58 +345,6 @@
       "_from": "newsapi"
     },
     {
-      "headline": "Oil prices slump 6% to lowest since August on easing Iran war concerns",
-      "summary": "Brent crude settled at $84.77 a barrel and US WTI at $77.20, with rising inventories, concerns over US economic growth and political developments weighing on prices",
-      "source": "Business Standard",
-      "url": "https://www.business-standard.com/markets/commodities/oil-prices-slump-6-to-lowest-since-august-on-easing-iran-war-concerns-126121300144_1.html",
-      "bloc": "western",
-      "date": "2026-12-13",
-      "datetime": "2026-12-13T03:49:06Z",
-      "leaders": [
-        "Mohammed bin Salman",
-        "Mojtaba Khamenei",
-        "Donald J. Trump"
-      ],
-      "watch_terms": [
-        "oil Brent crude"
-      ],
-      "dimensions": [
-        "survival",
-        "values"
-      ],
-      "variable_key": "oilPrice",
-      "event_type": "static_variable",
-      "escalation": 2,
-      "persian_only": false,
-      "_from": "newsapi"
-    },
-    {
-      "headline": "Airlines Face 18% Higher Fuel Spending as Cheap Hedges Expire",
-      "summary": "Airlines are set to spend 18% more on fuel next year even though jet fuel prices are forecast to rise less than 4%, largely as the cheap hedges that cushioned this year's spike run out. Those hedges were mostly tied to crude oil, while the refining margin on …",
-      "source": "OilPrice.com",
-      "url": "https://oilprice.com/Energy/Energy-General/Airlines-Face-18-Higher-Fuel-Spending-as-Cheap-Hedges-Expire.html",
-      "bloc": "western",
-      "date": "2026-12-13",
-      "datetime": "2026-12-13T00:00:00Z",
-      "leaders": [
-        "Mohammed bin Salman",
-        "Mojtaba Khamenei",
-        "Donald J. Trump"
-      ],
-      "watch_terms": [
-        "oil Brent crude"
-      ],
-      "dimensions": [
-        "survival",
-        "values"
-      ],
-      "variable_key": "oilPrice",
-      "event_type": "static_variable",
-      "escalation": 2,
-      "persian_only": false,
-      "_from": "newsapi"
-    },
-    {
       "headline": "Why Russia still believes in big nuclear missiles",
       "summary": "Built to replace a legendary Soviet weapon, the Sarmat is set to become a cornerstone of Russia’s nuclear arsenal for decades to come Read Full Article at RT.com",
       "source": "Rt-english.com",
@@ -404,31 +352,6 @@
       "bloc": "western",
       "date": "2026-12-14",
       "datetime": "2026-12-14T17:01:37Z",
-      "leaders": [
-        "Vladimir Putin",
-        "Donald J. Trump"
-      ],
-      "watch_terms": [
-        "arms control New"
-      ],
-      "dimensions": [
-        "accountability",
-        "values"
-      ],
-      "variable_key": "armsControlArchitecture",
-      "event_type": "static_variable",
-      "escalation": 4,
-      "persian_only": false,
-      "_from": "newsapi"
-    },
-    {
-      "headline": "New Congress Faces Pressure to Address Nuclear Disarmament Agenda",
-      "summary": "The newly convened Congress is expected to take up nuclear disarmament legislation, an issue that advocates say has been largely absent from Capitol Hill’s agenda for decades. According to an op-ed published by Ivana Nikolic Hughes, president of the Nuclear A…",
-      "source": "Naturalnews.com",
-      "url": "https://www.naturalnews.com/2026-12-13-new-congress-faces-pressure-address-nuclear-disarmament.html",
-      "bloc": "western",
-      "date": "2026-12-13",
-      "datetime": "2026-12-13T06:00:00Z",
       "leaders": [
         "Vladimir Putin",
         "Donald J. Trump"

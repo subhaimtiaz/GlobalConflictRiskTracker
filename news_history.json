@@ -1,6 +1,6 @@
 {
   "created": "2026-04-03T17:43:12.385Z",
-  "updated": "2026-12-21T04:44:30.482Z",
+  "updated": "2026-12-21T14:37:09.163Z",
   "retention_days": 30,
   "items": [
     {
@@ -5054,7 +5054,63 @@
       "_from": "newsapi",
       "first_seen": "2026-12-20T11:49:05.975Z",
       "run_id": "2026-12-20T11:49"
+    },
+    {
+      "headline": "Weakened but not finished? Lebanon grapples with Hezbollah’s future",
+      "summary": "Supporters say Hezbollah has filled the state's void, but critics argue the group has undermined state efforts.",
+      "source": "Al Jazeera English",
+      "url": "https://www.aljazeera.com/news/2026/12/20/weakened-but-not-finished-lebanon-grapples-with-hezbollahs-future",
+      "bloc": "regional",
+      "date": "2026-12-20",
+      "datetime": "2026-12-20T11:22:43Z",
+      "leaders": [
+        "Mojtaba Khamenei",
+        "Donald J. Trump",
+        "Benjamin Netanyahu"
+      ],
+      "watch_terms": [
+        "Iran war ceasefire"
+      ],
+      "dimensions": [
+        "survival",
+        "impulsivity"
+      ],
+      "variable_key": "diplomaticChannels",
+      "event_type": "static_variable",
+      "escalation": 2,
+      "persian_only": false,
+      "_from": "newsapi",
+      "first_seen": "2026-12-21T14:37:09.162Z",
+      "run_id": "2026-12-21T14:37"
+    },
+    {
+      "headline": "Israel Completes Military Drill in Occupied Southern Lebanon as UN Investigators Document War Crimes",
+      "summary": "Israeli forces concluded a military drill described as “first-of-its-kind” inside occupied southern Lebanon and the Galilee region, the Israeli military announced on Dec. 17, with troops simulating raids, abductions, and the capture of Israeli outposts [1]. T…",
+      "source": "Naturalnews.com",
+      "url": "https://www.naturalnews.com/2026-12-20-israel-completes-military-drill-in-occupied-southern-lebanon.html",
+      "bloc": "western",
+      "date": "2026-12-20",
+      "datetime": "2026-12-20T06:00:00Z",
+      "leaders": [
+        "Mojtaba Khamenei",
+        "Donald J. Trump",
+        "Benjamin Netanyahu"
+      ],
+      "watch_terms": [
+        "Iran war ceasefire"
+      ],
+      "dimensions": [
+        "survival",
+        "impulsivity"
+      ],
+      "variable_key": "diplomaticChannels",
+      "event_type": "static_variable",
+      "escalation": 2,
+      "persian_only": false,
+      "_from": "newsapi",
+      "first_seen": "2026-12-21T14:37:09.162Z",
+      "run_id": "2026-12-21T14:37"
     }
   ],
-  "total_items_ever": 4133
+  "total_items_ever": 4135
 }

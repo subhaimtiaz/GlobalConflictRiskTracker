@@ -1,6 +1,6 @@
 {
   "created": "2026-04-03T17:43:12.385Z",
-  "updated": "2026-12-22T13:42:19.418Z",
+  "updated": "2026-12-22T22:50:52.609Z",
   "retention_days": 30,
   "items": [
     {
@@ -5199,7 +5199,146 @@
       "_from": "newsapi",
       "first_seen": "2026-12-22T13:42:19.418Z",
       "run_id": "2026-12-22T13:42"
+    },
+    {
+      "headline": "Trump says Iran given ‘hope certificate’ after Pentagon funding bill fails",
+      "summary": "US president condemns Democrats for opposing $1.1tn annual Pentagon budget in push for limits on war with Iran.",
+      "source": "Al Jazeera English",
+      "url": "https://www.aljazeera.com/news/2026/12/21/trump-says-iran-given-hope-certificate-after-pentagon-funding-bill-fails",
+      "bloc": "regional",
+      "date": "2026-12-21",
+      "datetime": "2026-12-21T18:26:21Z",
+      "leaders": [
+        "Mojtaba Khamenei",
+        "Donald J. Trump",
+        "Benjamin Netanyahu"
+      ],
+      "watch_terms": [
+        "Iran war ceasefire"
+      ],
+      "dimensions": [
+        "survival",
+        "impulsivity"
+      ],
+      "variable_key": "diplomaticChannels",
+      "event_type": "static_variable",
+      "escalation": 2,
+      "persian_only": false,
+      "_from": "newsapi",
+      "first_seen": "2026-12-22T22:50:52.609Z",
+      "run_id": "2026-12-22T22:50"
+    },
+    {
+      "headline": "Oil Extends Gains as Supply Risks Mount",
+      "summary": "Oil extended gains as shipping disruptions challenged forecasts of a supply glut.",
+      "source": "Rigzone",
+      "url": "https://www.rigzone.com/news/wire/oil_extends_gains_as_supply_risks_mount-21-dec-2026-185368-article/",
+      "bloc": "western",
+      "date": "2026-12-21",
+      "datetime": "2026-12-21T20:25:35Z",
+      "leaders": [
+        "Mojtaba Khamenei",
+        "Mohammed bin Salman",
+        "Xi Jinping"
+      ],
+      "watch_terms": [
+        "Strait of Hormuz"
+      ],
+      "dimensions": [
+        "survival",
+        "impulsivity"
+      ],
+      "variable_key": null,
+      "event_type": "leader_watch_term",
+      "escalation": 2,
+      "persian_only": false,
+      "_from": "newsapi",
+      "first_seen": "2026-12-22T22:50:52.609Z",
+      "run_id": "2026-12-22T22:50"
+    },
+    {
+      "headline": "Oil prices approach Sh11,732 as fresh tanker attacks in Strait of Hormuz escalate supply fears | The Eastleigh Voice",
+      "summary": "The upward pressure comes as the conflict approaches its 11th month, with attacks on shipping and port infrastructure across the Middle East raising fears.",
+      "source": "Eastleighvoice.co.ke",
+      "url": "https://eastleighvoice.co.ke/business/437260/oil-prices-approach-sh11732-as-fresh-tanker-attacks-in-strait-of-hormuz-escalate-supply-fears",
+      "bloc": "western",
+      "date": "2026-12-21",
+      "datetime": "2026-12-21T15:39:43Z",
+      "leaders": [
+        "Mojtaba Khamenei",
+        "Mohammed bin Salman",
+        "Xi Jinping"
+      ],
+      "watch_terms": [
+        "Strait of Hormuz"
+      ],
+      "dimensions": [
+        "survival",
+        "impulsivity"
+      ],
+      "variable_key": null,
+      "event_type": "leader_watch_term",
+      "escalation": 3,
+      "persian_only": false,
+      "_from": "newsapi",
+      "first_seen": "2026-12-22T22:50:52.609Z",
+      "run_id": "2026-12-22T22:50"
+    },
+    {
+      "headline": "Iranian General Threatens Preemptive Strikes on U.S. Blockade Ships as Revolutionary Guards Claim Four Tankers Ablaze",
+      "summary": "Iran's Islamic Revolutionary Guard Corps (IRGC) Navy announced on December 16 that four oil tankers had exploded and caught fire on both sides of the Strait of Hormuz.\nThe post Iranian General Threatens Preemptive Strikes on U.S. Blockade Ships as Revolutiona…",
+      "source": "Thegatewaypundit.com",
+      "url": "https://www.thegatewaypundit.com/2026/12/iranian-general-threatens-preemptive-strikes-u-s-blockade/",
+      "bloc": "western",
+      "date": "2026-12-21",
+      "datetime": "2026-12-21T15:30:00Z",
+      "leaders": [
+        "Mojtaba Khamenei",
+        "Mohammed bin Salman",
+        "Xi Jinping"
+      ],
+      "watch_terms": [
+        "Strait of Hormuz"
+      ],
+      "dimensions": [
+        "survival",
+        "impulsivity"
+      ],
+      "variable_key": null,
+      "event_type": "leader_watch_term",
+      "escalation": 3,
+      "persian_only": false,
+      "_from": "newsapi",
+      "first_seen": "2026-12-22T22:50:52.609Z",
+      "run_id": "2026-12-22T22:50"
+    },
+    {
+      "headline": "Dmitry Trenin: Russia is moving closer to peace in Ukraine than to war with NATO",
+      "summary": "Dmitry Trenin reviews Russia’s foreign policy in 2026, prospects for ending the Ukraine war and the challenges to global security in 2027 Read Full Article at RT.com",
+      "source": "Rt-english.com",
+      "url": "https://rt-english.com/russia/650424-trenin-russia-foreign-policy-2026/",
+      "bloc": "western",
+      "date": "2026-12-21",
+      "datetime": "2026-12-21T21:38:54Z",
+      "leaders": [
+        "Vladimir Putin",
+        "Donald J. Trump"
+      ],
+      "watch_terms": [
+        "arms control New"
+      ],
+      "dimensions": [
+        "accountability",
+        "values"
+      ],
+      "variable_key": "armsControlArchitecture",
+      "event_type": "static_variable",
+      "escalation": 2,
+      "persian_only": false,
+      "_from": "newsapi",
+      "first_seen": "2026-12-22T22:50:52.609Z",
+      "run_id": "2026-12-22T22:50"
     }
   ],
-  "total_items_ever": 4145
+  "total_items_ever": 4150
 }

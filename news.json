@@ -1,5 +1,5 @@
 {
-  "ts": "2026-12-22T13:43:24.568Z",
+  "ts": "2026-12-22T22:51:57.854Z",
   "lookback_days": 7,
   "generated_by": "AGRA GitHub Action",
   "sources_used": {
@@ -8,11 +8,37 @@
     "claude": true
   },
   "live_variables": {
-    "oilPrice": 93,
-    "oilStress": 42,
-    "updatedAt": "2026-12-22T13:43:24.568Z"
+    "oilPrice": 94,
+    "oilStress": 43,
+    "updatedAt": "2026-12-22T22:51:57.854Z"
   },
   "items": [
+    {
+      "headline": "Trump says Iran given ‘hope certificate’ after Pentagon funding bill fails",
+      "summary": "US president condemns Democrats for opposing $1.1tn annual Pentagon budget in push for limits on war with Iran.",
+      "source": "Al Jazeera English",
+      "url": "https://www.aljazeera.com/news/2026/12/21/trump-says-iran-given-hope-certificate-after-pentagon-funding-bill-fails",
+      "bloc": "regional",
+      "date": "2026-12-21",
+      "datetime": "2026-12-21T18:26:21Z",
+      "leaders": [
+        "Mojtaba Khamenei",
+        "Donald J. Trump",
+        "Benjamin Netanyahu"
+      ],
+      "watch_terms": [
+        "Iran war ceasefire"
+      ],
+      "dimensions": [
+        "survival",
+        "impulsivity"
+      ],
+      "variable_key": "diplomaticChannels",
+      "event_type": "static_variable",
+      "escalation": 2,
+      "persian_only": false,
+      "_from": "newsapi"
+    },
     {
       "headline": "‘Israel no longer gets a blank cheque’: Eisenkot to meet Trump in Florida",
       "summary": "Observers label Eisenkot's visit a photo op, but the stakes are high amid falling US support for Israel.",
@@ -118,6 +144,84 @@
       "_from": "newsapi"
     },
     {
+      "headline": "Oil Extends Gains as Supply Risks Mount",
+      "summary": "Oil extended gains as shipping disruptions challenged forecasts of a supply glut.",
+      "source": "Rigzone",
+      "url": "https://www.rigzone.com/news/wire/oil_extends_gains_as_supply_risks_mount-21-dec-2026-185368-article/",
+      "bloc": "western",
+      "date": "2026-12-21",
+      "datetime": "2026-12-21T20:25:35Z",
+      "leaders": [
+        "Mojtaba Khamenei",
+        "Mohammed bin Salman",
+        "Xi Jinping"
+      ],
+      "watch_terms": [
+        "Strait of Hormuz"
+      ],
+      "dimensions": [
+        "survival",
+        "impulsivity"
+      ],
+      "variable_key": null,
+      "event_type": "leader_watch_term",
+      "escalation": 2,
+      "persian_only": false,
+      "_from": "newsapi"
+    },
+    {
+      "headline": "Oil prices approach Sh11,732 as fresh tanker attacks in Strait of Hormuz escalate supply fears | The Eastleigh Voice",
+      "summary": "The upward pressure comes as the conflict approaches its 11th month, with attacks on shipping and port infrastructure across the Middle East raising fears.",
+      "source": "Eastleighvoice.co.ke",
+      "url": "https://eastleighvoice.co.ke/business/437260/oil-prices-approach-sh11732-as-fresh-tanker-attacks-in-strait-of-hormuz-escalate-supply-fears",
+      "bloc": "western",
+      "date": "2026-12-21",
+      "datetime": "2026-12-21T15:39:43Z",
+      "leaders": [
+        "Mojtaba Khamenei",
+        "Mohammed bin Salman",
+        "Xi Jinping"
+      ],
+      "watch_terms": [
+        "Strait of Hormuz"
+      ],
+      "dimensions": [
+        "survival",
+        "impulsivity"
+      ],
+      "variable_key": null,
+      "event_type": "leader_watch_term",
+      "escalation": 3,
+      "persian_only": false,
+      "_from": "newsapi"
+    },
+    {
+      "headline": "Iranian General Threatens Preemptive Strikes on U.S. Blockade Ships as Revolutionary Guards Claim Four Tankers Ablaze",
+      "summary": "Iran's Islamic Revolutionary Guard Corps (IRGC) Navy announced on December 16 that four oil tankers had exploded and caught fire on both sides of the Strait of Hormuz.\nThe post Iranian General Threatens Preemptive Strikes on U.S. Blockade Ships as Revolutiona…",
+      "source": "Thegatewaypundit.com",
+      "url": "https://www.thegatewaypundit.com/2026/12/iranian-general-threatens-preemptive-strikes-u-s-blockade/",
+      "bloc": "western",
+      "date": "2026-12-21",
+      "datetime": "2026-12-21T15:30:00Z",
+      "leaders": [
+        "Mojtaba Khamenei",
+        "Mohammed bin Salman",
+        "Xi Jinping"
+      ],
+      "watch_terms": [
+        "Strait of Hormuz"
+      ],
+      "dimensions": [
+        "survival",
+        "impulsivity"
+      ],
+      "variable_key": null,
+      "event_type": "leader_watch_term",
+      "escalation": 3,
+      "persian_only": false,
+      "_from": "newsapi"
+    },
+    {
       "headline": "Strait of Hormuz Latest: Two More Ships Struck and Set Ablaze as Attacks Choke World's Vital Oil Route",
       "summary": "Two commercial vessels were hit by unidentified projectiles and caught fire in the Strait of Hormuz, according to UKMTO, as attacks disrupt a route carrying a major share of global energy supplies.",
       "source": "Ibtimes.com.au",
@@ -166,84 +270,6 @@
       "variable_key": null,
       "event_type": "leader_watch_term",
       "escalation": 2,
-      "persian_only": false,
-      "_from": "newsapi"
-    },
-    {
-      "headline": "Oil up as Middle East attacks stoke supply uncertainty",
-      "summary": "Oil prices rose today as focus returned to attacks on Saudi oil and gas facilities by Yemen's Iran-aligned Houthis and a recent uptick in tanker attacks in the Middle East, raising concern about shipping disruptions.",
-      "source": "RTE",
-      "url": "https://www.rte.ie/news/business/2026/1221/1603607-world-oil-prices/",
-      "bloc": "western",
-      "date": "2026-12-21",
-      "datetime": "2026-12-21T07:36:36Z",
-      "leaders": [
-        "Mojtaba Khamenei",
-        "Mohammed bin Salman",
-        "Xi Jinping"
-      ],
-      "watch_terms": [
-        "Strait of Hormuz"
-      ],
-      "dimensions": [
-        "survival",
-        "impulsivity"
-      ],
-      "variable_key": null,
-      "event_type": "leader_watch_term",
-      "escalation": 3,
-      "persian_only": false,
-      "_from": "newsapi"
-    },
-    {
-      "headline": "Oil prices were at a 4-month low. Now Middle East attacks are driving them up.",
-      "summary": "By Helen Clark and Jeslyn Lerh SINGAPORE, Dec 21 (Reuters) - Oil prices rose on Monday as focus returned to attacks on Saudi oil and gas facilities by Yemen's Iran-aligned ‌Houthis and a recent uptick in tanker attacks in the Middle East, raising concern abou…",
-      "source": "Yahoo Entertainment",
-      "url": "https://finance.yahoo.com/energy/articles/oil-prices-rise-supply-worries-012520817.html",
-      "bloc": "western",
-      "date": "2026-12-21",
-      "datetime": "2026-12-21T04:48:29Z",
-      "leaders": [
-        "Mojtaba Khamenei",
-        "Mohammed bin Salman",
-        "Xi Jinping"
-      ],
-      "watch_terms": [
-        "Strait of Hormuz"
-      ],
-      "dimensions": [
-        "survival",
-        "impulsivity"
-      ],
-      "variable_key": null,
-      "event_type": "leader_watch_term",
-      "escalation": 3,
-      "persian_only": false,
-      "_from": "newsapi"
-    },
-    {
-      "headline": "Oil prices rise as West Asia attacks stoke fears over supply disruptions",
-      "summary": "Brent ​futures rose 48 cents, or 0.53%, to $90.50 a barrel by 0116 ‌GMT. US West Texas Intermediate February futures rose 50 cents, or 0.62%, to $81.19",
-      "source": "Business Standard",
-      "url": "https://www.business-standard.com/markets/commodities/oil-prices-rise-as-west-asia-attacks-stoke-fears-over-supply-disruptions-126122100052_1.html",
-      "bloc": "western",
-      "date": "2026-12-21",
-      "datetime": "2026-12-21T02:16:37Z",
-      "leaders": [
-        "Mojtaba Khamenei",
-        "Mohammed bin Salman",
-        "Xi Jinping"
-      ],
-      "watch_terms": [
-        "Strait of Hormuz"
-      ],
-      "dimensions": [
-        "survival",
-        "impulsivity"
-      ],
-      "variable_key": null,
-      "event_type": "leader_watch_term",
-      "escalation": 3,
       "persian_only": false,
       "_from": "newsapi"
     },
@@ -370,6 +396,31 @@
         "values"
       ],
       "variable_key": "oilPrice",
+      "event_type": "static_variable",
+      "escalation": 2,
+      "persian_only": false,
+      "_from": "newsapi"
+    },
+    {
+      "headline": "Dmitry Trenin: Russia is moving closer to peace in Ukraine than to war with NATO",
+      "summary": "Dmitry Trenin reviews Russia’s foreign policy in 2026, prospects for ending the Ukraine war and the challenges to global security in 2027 Read Full Article at RT.com",
+      "source": "Rt-english.com",
+      "url": "https://rt-english.com/russia/650424-trenin-russia-foreign-policy-2026/",
+      "bloc": "western",
+      "date": "2026-12-21",
+      "datetime": "2026-12-21T21:38:54Z",
+      "leaders": [
+        "Vladimir Putin",
+        "Donald J. Trump"
+      ],
+      "watch_terms": [
+        "arms control New"
+      ],
+      "dimensions": [
+        "accountability",
+        "values"
+      ],
+      "variable_key": "armsControlArchitecture",
       "event_type": "static_variable",
       "escalation": 2,
       "persian_only": false,

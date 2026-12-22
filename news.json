@@ -1,5 +1,5 @@
 {
-  "ts": "2026-12-22T00:13:30.384Z",
+  "ts": "2026-12-22T13:43:24.568Z",
   "lookback_days": 7,
   "generated_by": "AGRA GitHub Action",
   "sources_used": {
@@ -8,11 +8,63 @@
     "claude": true
   },
   "live_variables": {
-    "oilPrice": 91,
-    "oilStress": 38,
-    "updatedAt": "2026-12-22T00:13:30.384Z"
+    "oilPrice": 93,
+    "oilStress": 42,
+    "updatedAt": "2026-12-22T13:43:24.568Z"
   },
   "items": [
+    {
+      "headline": "‘Israel no longer gets a blank cheque’: Eisenkot to meet Trump in Florida",
+      "summary": "Observers label Eisenkot's visit a photo op, but the stakes are high amid falling US support for Israel.",
+      "source": "Al Jazeera English",
+      "url": "https://www.aljazeera.com/news/2026/12/21/israel-no-longer-gets-a-blank-cheque-eisenkot-to-meet-trump-in-florida",
+      "bloc": "regional",
+      "date": "2026-12-21",
+      "datetime": "2026-12-21T13:13:56Z",
+      "leaders": [
+        "Mojtaba Khamenei",
+        "Donald J. Trump",
+        "Benjamin Netanyahu"
+      ],
+      "watch_terms": [
+        "Iran war ceasefire"
+      ],
+      "dimensions": [
+        "survival",
+        "impulsivity"
+      ],
+      "variable_key": "diplomaticChannels",
+      "event_type": "static_variable",
+      "escalation": 2,
+      "persian_only": false,
+      "_from": "newsapi"
+    },
+    {
+      "headline": "What Eisenkot Should Tell Trump",
+      "summary": "Hadar Susskind\n\n\n\nIsrael’s new way forward.\r\n\n\r\n\n\nThe post What Eisenkot Should Tell Trump appeared first on The Nation.",
+      "source": "Thenation.com",
+      "url": "https://www.thenation.com/article/world/what-eisenkot-should-tell-trump/",
+      "bloc": "western",
+      "date": "2026-12-21",
+      "datetime": "2026-12-21T10:00:00Z",
+      "leaders": [
+        "Mojtaba Khamenei",
+        "Donald J. Trump",
+        "Benjamin Netanyahu"
+      ],
+      "watch_terms": [
+        "Iran war ceasefire"
+      ],
+      "dimensions": [
+        "survival",
+        "impulsivity"
+      ],
+      "variable_key": "diplomaticChannels",
+      "event_type": "static_variable",
+      "escalation": 2,
+      "persian_only": false,
+      "_from": "newsapi"
+    },
     {
       "headline": "Weakened but not finished? Lebanon grapples with Hezbollah’s future",
       "summary": "Supporters say Hezbollah has filled the state's void, but critics argue the group has undermined state efforts.",
@@ -66,65 +118,13 @@
       "_from": "newsapi"
     },
     {
-      "headline": "What does Unifil leave behind? Inside Israeli-occupied southern Lebanon",
-      "summary": "Unifil’s mandate in southern Lebanon, where tens of thousands of Irish soldiers have served since 1978, expires on December 31st. Now occupied by Israel, the region’s future is uncertain",
-      "source": "The Irish Times",
-      "url": "https://www.irishtimes.com/world/2026/12/18/what-does-unifil-leave-behind-inside-israeli-occupied-southern-lebanon/",
-      "bloc": "western",
-      "date": "2026-12-18",
-      "datetime": "2026-12-18T14:58:00Z",
-      "leaders": [
-        "Mojtaba Khamenei",
-        "Donald J. Trump",
-        "Benjamin Netanyahu"
-      ],
-      "watch_terms": [
-        "Iran war ceasefire"
-      ],
-      "dimensions": [
-        "survival",
-        "impulsivity"
-      ],
-      "variable_key": "diplomaticChannels",
-      "event_type": "static_variable",
-      "escalation": 2,
-      "persian_only": false,
-      "_from": "newsapi"
-    },
-    {
-      "headline": "Strait of Hormuz Latest: Iran Hits Record Eight Ships in a Day as Mines, Fires and Oil Fears Shake Shipping",
-      "summary": "Iran has intensified attacks on commercial shipping around the Strait of Hormuz, striking tankers and other vessels as diplomacy stalls and the key energy route nears closure.",
+      "headline": "Strait of Hormuz Latest: Two More Ships Struck and Set Ablaze as Attacks Choke World's Vital Oil Route",
+      "summary": "Two commercial vessels were hit by unidentified projectiles and caught fire in the Strait of Hormuz, according to UKMTO, as attacks disrupt a route carrying a major share of global energy supplies.",
       "source": "Ibtimes.com.au",
-      "url": "https://www.ibtimes.com.au/iran-escalates-attacks-strait-hormuz-shipping-1881009",
+      "url": "https://www.ibtimes.com.au/two-vessels-hit-strait-hormuz-attacks-1881327",
       "bloc": "western",
-      "date": "2026-12-19",
-      "datetime": "2026-12-19T06:06:13Z",
-      "leaders": [
-        "Mojtaba Khamenei",
-        "Mohammed bin Salman",
-        "Xi Jinping"
-      ],
-      "watch_terms": [
-        "Strait of Hormuz"
-      ],
-      "dimensions": [
-        "survival",
-        "impulsivity"
-      ],
-      "variable_key": null,
-      "event_type": "leader_watch_term",
-      "escalation": 2,
-      "persian_only": false,
-      "_from": "newsapi"
-    },
-    {
-      "headline": "Iran strikes eight tankers in single day as Houthi-linked attack sinks Saudi vessel off Djibouti",
-      "summary": "Iran struck at least eight oil tankers across the Middle East in 24 hours, the largest single-day escalation since the U.S.-Israeli war with Iran began in February 2026. A Saudi-linked tanker, the Dominica-flagged MT Lilac, sank off Djibouti’s coast with seve…",
-      "source": "Naturalnews.com",
-      "url": "https://www.naturalnews.com/2026-12-19-iran-strikes-eight-tankers-in-single-day.html",
-      "bloc": "western",
-      "date": "2026-12-19",
-      "datetime": "2026-12-19T06:00:00Z",
+      "date": "2026-12-21",
+      "datetime": "2026-12-21T10:49:28Z",
       "leaders": [
         "Mojtaba Khamenei",
         "Mohammed bin Salman",
@@ -144,13 +144,39 @@
       "_from": "newsapi"
     },
     {
-      "headline": "Iran proves Trump wrong by hitting new record for shipping strikes: report",
-      "summary": "Iran struck at least eight oil tankers in a single 24-hour span, the most ships hit in one day since the U.S.-Israeli war on Iran began nearly a year ago – undercutting President Donald Trump's assurances on the conflict.Maritime security sources told Reuters…",
-      "source": "Raw Story",
-      "url": "https://www.rawstory.com/strait-of-hormuz-trump-2678777108/",
+      "headline": "Iran live updates: Bulk carrier hit by projectile in Strait of Hormuz, UKMTO says",
+      "summary": "Iranian forces have continued to claim regular strikes on regional shipping.",
+      "source": "Abcnews.com",
+      "url": "https://abcnews.com/International/live-updates/iran-live-updates-bulk-carrier-hit-projectile-strait/?id=139085063",
       "bloc": "western",
-      "date": "2026-12-18",
-      "datetime": "2026-12-18T16:43:58Z",
+      "date": "2026-12-21",
+      "datetime": "2026-12-21T08:22:09Z",
+      "leaders": [
+        "Mojtaba Khamenei",
+        "Mohammed bin Salman",
+        "Xi Jinping"
+      ],
+      "watch_terms": [
+        "Strait of Hormuz"
+      ],
+      "dimensions": [
+        "survival",
+        "impulsivity"
+      ],
+      "variable_key": null,
+      "event_type": "leader_watch_term",
+      "escalation": 2,
+      "persian_only": false,
+      "_from": "newsapi"
+    },
+    {
+      "headline": "Oil up as Middle East attacks stoke supply uncertainty",
+      "summary": "Oil prices rose today as focus returned to attacks on Saudi oil and gas facilities by Yemen's Iran-aligned Houthis and a recent uptick in tanker attacks in the Middle East, raising concern about shipping disruptions.",
+      "source": "RTE",
+      "url": "https://www.rte.ie/news/business/2026/1221/1603607-world-oil-prices/",
+      "bloc": "western",
+      "date": "2026-12-21",
+      "datetime": "2026-12-21T07:36:36Z",
       "leaders": [
         "Mojtaba Khamenei",
         "Mohammed bin Salman",
@@ -170,13 +196,13 @@
       "_from": "newsapi"
     },
     {
-      "headline": "How long can US hold out in Hormuz as Iran pushes back against blockade?",
-      "summary": "A surge in tanker strikes and a US aircraft carrier kept at sea raise questions over how long the US can last.",
-      "source": "Al Jazeera English",
-      "url": "https://www.aljazeera.com/news/2026/12/18/how-long-can-us-hold-out-in-hormuz-as-iran-pushes-back-against-blockade",
-      "bloc": "regional",
-      "date": "2026-12-18",
-      "datetime": "2026-12-18T10:35:35Z",
+      "headline": "Oil prices were at a 4-month low. Now Middle East attacks are driving them up.",
+      "summary": "By Helen Clark and Jeslyn Lerh SINGAPORE, Dec 21 (Reuters) - Oil prices rose on Monday as focus returned to attacks on Saudi oil and gas facilities by Yemen's Iran-aligned ‌Houthis and a recent uptick in tanker attacks in the Middle East, raising concern abou…",
+      "source": "Yahoo Entertainment",
+      "url": "https://finance.yahoo.com/energy/articles/oil-prices-rise-supply-worries-012520817.html",
+      "bloc": "western",
+      "date": "2026-12-21",
+      "datetime": "2026-12-21T04:48:29Z",
       "leaders": [
         "Mojtaba Khamenei",
         "Mohammed bin Salman",
@@ -191,7 +217,33 @@
       ],
       "variable_key": null,
       "event_type": "leader_watch_term",
-      "escalation": 2,
+      "escalation": 3,
+      "persian_only": false,
+      "_from": "newsapi"
+    },
+    {
+      "headline": "Oil prices rise as West Asia attacks stoke fears over supply disruptions",
+      "summary": "Brent ​futures rose 48 cents, or 0.53%, to $90.50 a barrel by 0116 ‌GMT. US West Texas Intermediate February futures rose 50 cents, or 0.62%, to $81.19",
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/markets/commodities/oil-prices-rise-as-west-asia-attacks-stoke-fears-over-supply-disruptions-126122100052_1.html",
+      "bloc": "western",
+      "date": "2026-12-21",
+      "datetime": "2026-12-21T02:16:37Z",
+      "leaders": [
+        "Mojtaba Khamenei",
+        "Mohammed bin Salman",
+        "Xi Jinping"
+      ],
+      "watch_terms": [
+        "Strait of Hormuz"
+      ],
+      "dimensions": [
+        "survival",
+        "impulsivity"
+      ],
+      "variable_key": null,
+      "event_type": "leader_watch_term",
+      "escalation": 3,
       "persian_only": false,
       "_from": "newsapi"
     },
@@ -241,6 +293,84 @@
       ],
       "variable_key": null,
       "event_type": "leader_watch_term",
+      "escalation": 2,
+      "persian_only": false,
+      "_from": "newsapi"
+    },
+    {
+      "headline": "Oil supplies will stay down in 2027—will CO2 emissions?",
+      "summary": "Supplies are crunched, and oil and gas demand is lagging, but whether future CO2 emissions will decline is less certain",
+      "source": "Scientific American",
+      "url": "https://www.scientificamerican.com/article/oil-supplies-will-stay-down-in-2027-will-co2-emissions/",
+      "bloc": "western",
+      "date": "2026-12-21",
+      "datetime": "2026-12-21T12:00:00Z",
+      "leaders": [
+        "Mohammed bin Salman",
+        "Mojtaba Khamenei",
+        "Donald J. Trump"
+      ],
+      "watch_terms": [
+        "oil Brent crude"
+      ],
+      "dimensions": [
+        "survival",
+        "values"
+      ],
+      "variable_key": "oilPrice",
+      "event_type": "static_variable",
+      "escalation": 2,
+      "persian_only": false,
+      "_from": "newsapi"
+    },
+    {
+      "headline": "Current price of oil as of December 21, 2026",
+      "summary": "When oil prices change, it affects your energy costs—and even the price of everyday items. Here’s why.",
+      "source": "Fortune",
+      "url": "https://fortune.com/article/price-of-oil-12-21-2026/",
+      "bloc": "western",
+      "date": "2026-12-21",
+      "datetime": "2026-12-21T12:00:00Z",
+      "leaders": [
+        "Mohammed bin Salman",
+        "Mojtaba Khamenei",
+        "Donald J. Trump"
+      ],
+      "watch_terms": [
+        "oil Brent crude"
+      ],
+      "dimensions": [
+        "survival",
+        "values"
+      ],
+      "variable_key": "oilPrice",
+      "event_type": "static_variable",
+      "escalation": 2,
+      "persian_only": false,
+      "_from": "newsapi"
+    },
+    {
+      "headline": "Iran War: Peering Through the Informational Fog as Iran Resolves to Break the Blockade",
+      "summary": "Today's Iran war sighting: Iran has been setting more tankers than ever ablaze, yet Mr. Market is chill. What gives?",
+      "source": "Nakedcapitalism.com",
+      "url": "https://www.nakedcapitalism.com/2026/12/iran-war-peering-through-the-informational-fog-as-iran-resolves-to-break-the-blockade.html",
+      "bloc": "western",
+      "date": "2026-12-21",
+      "datetime": "2026-12-21T11:54:56Z",
+      "leaders": [
+        "Mohammed bin Salman",
+        "Mojtaba Khamenei",
+        "Donald J. Trump"
+      ],
+      "watch_terms": [
+        "oil Brent crude"
+      ],
+      "dimensions": [
+        "survival",
+        "values"
+      ],
+      "variable_key": "oilPrice",
+      "event_type": "static_variable",
       "escalation": 2,
       "persian_only": false,
       "_from": "newsapi"

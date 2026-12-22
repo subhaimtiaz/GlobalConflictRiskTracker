@@ -1,5 +1,5 @@
 {
-  "ts": "2026-12-21T14:38:14.460Z",
+  "ts": "2026-12-22T00:13:30.384Z",
   "lookback_days": 7,
   "generated_by": "AGRA GitHub Action",
   "sources_used": {
@@ -10,7 +10,7 @@
   "live_variables": {
     "oilPrice": 91,
     "oilStress": 38,
-    "updatedAt": "2026-12-21T14:38:14.460Z"
+    "updatedAt": "2026-12-22T00:13:30.384Z"
   },
   "items": [
     {
@@ -196,31 +196,6 @@
       "_from": "newsapi"
     },
     {
-      "headline": "Trump to host Israeli Prime Minister Gadi Eisenkot at Mar-a-Lago next week",
-      "summary": "The two leaders are expected to discuss Gaza and the war in Iran, as the US-Israeli alliance comes under scrutiny.",
-      "source": "Al Jazeera English",
-      "url": "https://www.aljazeera.com/news/2026/12/14/trump-to-host-israeli-prime-minister-gadi-eisenkot-at-mar-a-lago-next-week",
-      "bloc": "regional",
-      "date": "2026-12-14",
-      "datetime": "2026-12-14T00:05:57Z",
-      "leaders": [
-        "Benjamin Netanyahu"
-      ],
-      "watch_terms": [
-        "Netanyahu trial ICC"
-      ],
-      "dimensions": [
-        "survival",
-        "accountability",
-        "narcissism"
-      ],
-      "variable_key": null,
-      "event_type": "leader_watch_term",
-      "escalation": 2,
-      "persian_only": false,
-      "_from": "newsapi"
-    },
-    {
       "headline": "Europe’s Leaders Lecture Putin and Defy Trump at G20, but Only Trump and Putin Can End the Ukraine War",
       "summary": "The war in Ukraine was a major topic of discussion at the G20 summit.\nThe post Europe’s Leaders Lecture Putin and Defy Trump at G20, but Only Trump and Putin Can End the Ukraine War appeared first on The Gateway Pundit.",
       "source": "Thegatewaypundit.com",
@@ -267,105 +242,6 @@
       "variable_key": null,
       "event_type": "leader_watch_term",
       "escalation": 2,
-      "persian_only": false,
-      "_from": "newsapi"
-    },
-    {
-      "headline": "Trump’s Weakness Is a Problem for China",
-      "summary": "Eyes are on how Xi Jinping treats his host at the G20 summit this week.",
-      "source": "The Atlantic",
-      "url": "https://www.theatlantic.com/international/2026/12/xi-trump-relationship-breakdown/689761/?utm_source=feed",
-      "bloc": "western",
-      "date": "2026-12-14",
-      "datetime": "2026-12-14T15:53:00Z",
-      "leaders": [
-        "Xi Jinping"
-      ],
-      "watch_terms": [
-        "Xi Jinping China"
-      ],
-      "dimensions": [
-        "survival",
-        "impulsivity"
-      ],
-      "variable_key": null,
-      "event_type": "leader_watch_term",
-      "escalation": 2,
-      "persian_only": false,
-      "_from": "newsapi"
-    },
-    {
-      "headline": "China, Japan and South Korea bring competing interests to G20",
-      "summary": "What will be on the agenda as the East Asian nations with a combined GDP of more than $28 trillion attend the summit.",
-      "source": "Al Jazeera English",
-      "url": "https://www.aljazeera.com/economy/2026/12/14/china-japan-and-south-korea-bring-competing-interests-to-g20",
-      "bloc": "regional",
-      "date": "2026-12-14",
-      "datetime": "2026-12-14T09:41:33Z",
-      "leaders": [
-        "Xi Jinping"
-      ],
-      "watch_terms": [
-        "Xi Jinping China"
-      ],
-      "dimensions": [
-        "survival",
-        "impulsivity"
-      ],
-      "variable_key": null,
-      "event_type": "leader_watch_term",
-      "escalation": 2,
-      "persian_only": false,
-      "_from": "newsapi"
-    },
-    {
-      "headline": "Current price of oil as of December 14, 2026",
-      "summary": "When oil prices change, it affects your energy costs—and even the price of everyday items. Here’s why.",
-      "source": "Fortune",
-      "url": "https://fortune.com/article/price-of-oil-12-14-2026/",
-      "bloc": "western",
-      "date": "2026-12-14",
-      "datetime": "2026-12-14T12:00:00Z",
-      "leaders": [
-        "Mohammed bin Salman",
-        "Mojtaba Khamenei",
-        "Donald J. Trump"
-      ],
-      "watch_terms": [
-        "oil Brent crude"
-      ],
-      "dimensions": [
-        "survival",
-        "values"
-      ],
-      "variable_key": "oilPrice",
-      "event_type": "static_variable",
-      "escalation": 2,
-      "persian_only": false,
-      "_from": "newsapi"
-    },
-    {
-      "headline": "Why Russia still believes in big nuclear missiles",
-      "summary": "Built to replace a legendary Soviet weapon, the Sarmat is set to become a cornerstone of Russia’s nuclear arsenal for decades to come Read Full Article at RT.com",
-      "source": "Rt-english.com",
-      "url": "https://rt-english.com/russia/650137-russia-sarmat-putin-kornev/",
-      "bloc": "western",
-      "date": "2026-12-14",
-      "datetime": "2026-12-14T17:01:37Z",
-      "leaders": [
-        "Vladimir Putin",
-        "Donald J. Trump"
-      ],
-      "watch_terms": [
-        "arms control New"
-      ],
-      "dimensions": [
-        "accountability",
-        "values"
-      ],
-      "variable_key": "armsControlArchitecture",
-      "event_type": "static_variable",
-      "escalation": 4,
       "persian_only": false,
       "_from": "newsapi"
     },

@@ -1,5 +1,5 @@
 {
-  "ts": "2026-12-23T05:23:23.827Z",
+  "ts": "2026-12-23T13:22:38.995Z",
   "lookback_days": 7,
   "generated_by": "AGRA GitHub Action",
   "sources_used": {
@@ -8,9 +8,9 @@
     "claude": true
   },
   "live_variables": {
-    "oilPrice": 93,
-    "oilStress": 41,
-    "updatedAt": "2026-12-23T05:23:23.827Z"
+    "oilPrice": 91,
+    "oilStress": 38,
+    "updatedAt": "2026-12-23T13:22:38.995Z"
   },
   "items": [
     {
@@ -144,6 +144,84 @@
       "_from": "newsapi"
     },
     {
+      "headline": "Oil's $90 Battle Raises Uncomfortable Demand Question",
+      "summary": "Brent's inability to establish a convincing recovery above $90 despite escalating Middle Eastern hostilities raises an uncomfortable question about the underlying strength of demand, ZCM CIO Naeem Aslam said.",
+      "source": "Rigzone",
+      "url": "https://www.rigzone.com/news/oils_90_battle_raises_uncomfortable_demand_question-22-dec-2026-185371-article/",
+      "bloc": "western",
+      "date": "2026-12-22",
+      "datetime": "2026-12-22T11:35:50Z",
+      "leaders": [
+        "Mojtaba Khamenei",
+        "Mohammed bin Salman",
+        "Xi Jinping"
+      ],
+      "watch_terms": [
+        "Strait of Hormuz"
+      ],
+      "dimensions": [
+        "survival",
+        "impulsivity"
+      ],
+      "variable_key": null,
+      "event_type": "leader_watch_term",
+      "escalation": 2,
+      "persian_only": false,
+      "_from": "newsapi"
+    },
+    {
+      "headline": "Iran Turns to Caspian Trade Route as US Tries to Expand Blockade",
+      "summary": "Iran has ramped up purchases of food and animal feed from Russia through its northern ports on the Caspian Sea as it tries to offset the impact of the US military blockade of its major trade hubs on the Persian Gulf.",
+      "source": "gcaptain.com",
+      "url": "https://gcaptain.com/iran-turns-to-caspian-trade-route-as-us-tries-to-expand-blockade/",
+      "bloc": "western",
+      "date": "2026-12-22",
+      "datetime": "2026-12-22T11:10:32Z",
+      "leaders": [
+        "Mojtaba Khamenei",
+        "Mohammed bin Salman",
+        "Xi Jinping"
+      ],
+      "watch_terms": [
+        "Strait of Hormuz"
+      ],
+      "dimensions": [
+        "survival",
+        "impulsivity"
+      ],
+      "variable_key": null,
+      "event_type": "leader_watch_term",
+      "escalation": 2,
+      "persian_only": false,
+      "_from": "newsapi"
+    },
+    {
+      "headline": "Iran’s IRGC says it hit US Patriot missile site at Kuwait military base",
+      "summary": "Iran’s Islamic Revolutionary Guard Corps (IRGC) said it targeted a United States Patriot missile defence system.",
+      "source": "Al Jazeera English",
+      "url": "https://www.aljazeera.com/news/2026/12/22/irans-irgc-says-it-hits-us-patriot-missile-site-at-kuwait-military",
+      "bloc": "regional",
+      "date": "2026-12-22",
+      "datetime": "2026-12-22T08:14:20Z",
+      "leaders": [
+        "Mojtaba Khamenei",
+        "Mohammed bin Salman",
+        "Xi Jinping"
+      ],
+      "watch_terms": [
+        "Strait of Hormuz"
+      ],
+      "dimensions": [
+        "survival",
+        "impulsivity"
+      ],
+      "variable_key": null,
+      "event_type": "leader_watch_term",
+      "escalation": 3,
+      "persian_only": false,
+      "_from": "newsapi"
+    },
+    {
       "headline": "Oil Extends Gains as Supply Risks Mount",
       "summary": "Oil extended gains as shipping disruptions challenged forecasts of a supply glut.",
       "source": "Rigzone",
@@ -170,80 +248,27 @@
       "_from": "newsapi"
     },
     {
-      "headline": "Oil prices approach Sh11,732 as fresh tanker attacks in Strait of Hormuz escalate supply fears | The Eastleigh Voice",
-      "summary": "The upward pressure comes as the conflict approaches its 11th month, with attacks on shipping and port infrastructure across the Middle East raising fears.",
-      "source": "Eastleighvoice.co.ke",
-      "url": "https://eastleighvoice.co.ke/business/437260/oil-prices-approach-sh11732-as-fresh-tanker-attacks-in-strait-of-hormuz-escalate-supply-fears",
+      "headline": "Cornered into Conflict: The nuclear spring (VIDEOS, PHOTOS)",
+      "summary": "In early 2026, France’s nuclear expansion stalled peace talks and bought Ukraine time to prepare for a bombing campaign against Russia Read Full Article at RT.com",
+      "source": "Rt-english.com",
+      "url": "https://rt-english.com/news/650406-ukraine-conflict-macron-nuclear-escalation/",
       "bloc": "western",
-      "date": "2026-12-21",
-      "datetime": "2026-12-21T15:39:43Z",
+      "date": "2026-12-22",
+      "datetime": "2026-12-22T09:46:28Z",
       "leaders": [
-        "Mojtaba Khamenei",
-        "Mohammed bin Salman",
-        "Xi Jinping"
+        "Vladimir Putin"
       ],
       "watch_terms": [
-        "Strait of Hormuz"
+        "Putin Ukraine ceasefire"
       ],
       "dimensions": [
         "survival",
-        "impulsivity"
+        "impulsivity",
+        "narcissism"
       ],
       "variable_key": null,
       "event_type": "leader_watch_term",
-      "escalation": 3,
-      "persian_only": false,
-      "_from": "newsapi"
-    },
-    {
-      "headline": "Iranian General Threatens Preemptive Strikes on U.S. Blockade Ships as Revolutionary Guards Claim Four Tankers Ablaze",
-      "summary": "Iran's Islamic Revolutionary Guard Corps (IRGC) Navy announced on December 16 that four oil tankers had exploded and caught fire on both sides of the Strait of Hormuz.\nThe post Iranian General Threatens Preemptive Strikes on U.S. Blockade Ships as Revolutiona…",
-      "source": "Thegatewaypundit.com",
-      "url": "https://www.thegatewaypundit.com/2026/12/iranian-general-threatens-preemptive-strikes-u-s-blockade/",
-      "bloc": "western",
-      "date": "2026-12-21",
-      "datetime": "2026-12-21T15:30:00Z",
-      "leaders": [
-        "Mojtaba Khamenei",
-        "Mohammed bin Salman",
-        "Xi Jinping"
-      ],
-      "watch_terms": [
-        "Strait of Hormuz"
-      ],
-      "dimensions": [
-        "survival",
-        "impulsivity"
-      ],
-      "variable_key": null,
-      "event_type": "leader_watch_term",
-      "escalation": 3,
-      "persian_only": false,
-      "_from": "newsapi"
-    },
-    {
-      "headline": "Strait of Hormuz Latest: Two More Ships Struck and Set Ablaze as Attacks Choke World's Vital Oil Route",
-      "summary": "Two commercial vessels were hit by unidentified projectiles and caught fire in the Strait of Hormuz, according to UKMTO, as attacks disrupt a route carrying a major share of global energy supplies.",
-      "source": "Ibtimes.com.au",
-      "url": "https://www.ibtimes.com.au/two-vessels-hit-strait-hormuz-attacks-1881327",
-      "bloc": "western",
-      "date": "2026-12-21",
-      "datetime": "2026-12-21T10:49:28Z",
-      "leaders": [
-        "Mojtaba Khamenei",
-        "Mohammed bin Salman",
-        "Xi Jinping"
-      ],
-      "watch_terms": [
-        "Strait of Hormuz"
-      ],
-      "dimensions": [
-        "survival",
-        "impulsivity"
-      ],
-      "variable_key": null,
-      "event_type": "leader_watch_term",
-      "escalation": 3,
+      "escalation": 4,
       "persian_only": false,
       "_from": "newsapi"
     },
@@ -290,6 +315,30 @@
         "survival",
         "impulsivity",
         "narcissism"
+      ],
+      "variable_key": null,
+      "event_type": "leader_watch_term",
+      "escalation": 2,
+      "persian_only": false,
+      "_from": "newsapi"
+    },
+    {
+      "headline": "Is Japan’s $410bn defence overhaul aimed at countering China?",
+      "summary": "Tokyo to spend billions on defence as it announces plan amid growing military challenges in the Asia Pacific.",
+      "source": "Al Jazeera English",
+      "url": "https://www.aljazeera.com/news-analysis/2026/12/22/is-japans-410bn-defence-overhaul-aimed-at-countering-china",
+      "bloc": "regional",
+      "date": "2026-12-22",
+      "datetime": "2026-12-22T10:24:45Z",
+      "leaders": [
+        "Xi Jinping"
+      ],
+      "watch_terms": [
+        "Xi Jinping China"
+      ],
+      "dimensions": [
+        "survival",
+        "impulsivity"
       ],
       "variable_key": null,
       "event_type": "leader_watch_term",

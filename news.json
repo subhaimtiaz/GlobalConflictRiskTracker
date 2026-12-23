@@ -1,5 +1,5 @@
 {
-  "ts": "2026-12-23T13:22:38.995Z",
+  "ts": "2026-12-23T22:42:37.257Z",
   "lookback_days": 7,
   "generated_by": "AGRA GitHub Action",
   "sources_used": {
@@ -8,9 +8,9 @@
     "claude": true
   },
   "live_variables": {
-    "oilPrice": 91,
-    "oilStress": 38,
-    "updatedAt": "2026-12-23T13:22:38.995Z"
+    "oilPrice": 90,
+    "oilStress": 37,
+    "updatedAt": "2026-12-23T22:42:37.257Z"
   },
   "items": [
     {
@@ -144,6 +144,32 @@
       "_from": "newsapi"
     },
     {
+      "headline": "Rubio Suggests the Iran War Is Becoming the New Normal for Global Oil Markets",
+      "summary": "Secretary of State Marco Rubio says the US is no closer to resolving the Iran war, now nearly ten months old. By early Monday, two days after his remarks aired on Fox News, two more ships had been hit by projectiles in the Strait of Hormuz and caught fire. As…",
+      "source": "OilPrice.com",
+      "url": "https://oilprice.com/Energy/Energy-General/Rubio-Suggests-the-Iran-War-Is-Becoming-the-New-Normal-for-Global-Oil-Markets.html",
+      "bloc": "western",
+      "date": "2026-12-22",
+      "datetime": "2026-12-22T18:00:00Z",
+      "leaders": [
+        "Mojtaba Khamenei",
+        "Mohammed bin Salman",
+        "Xi Jinping"
+      ],
+      "watch_terms": [
+        "Strait of Hormuz"
+      ],
+      "dimensions": [
+        "survival",
+        "impulsivity"
+      ],
+      "variable_key": null,
+      "event_type": "leader_watch_term",
+      "escalation": 2,
+      "persian_only": false,
+      "_from": "newsapi"
+    },
+    {
       "headline": "Oil's $90 Battle Raises Uncomfortable Demand Question",
       "summary": "Brent's inability to establish a convincing recovery above $90 despite escalating Middle Eastern hostilities raises an uncomfortable question about the underlying strength of demand, ZCM CIO Naeem Aslam said.",
       "source": "Rigzone",
@@ -177,58 +203,6 @@
       "bloc": "western",
       "date": "2026-12-22",
       "datetime": "2026-12-22T11:10:32Z",
-      "leaders": [
-        "Mojtaba Khamenei",
-        "Mohammed bin Salman",
-        "Xi Jinping"
-      ],
-      "watch_terms": [
-        "Strait of Hormuz"
-      ],
-      "dimensions": [
-        "survival",
-        "impulsivity"
-      ],
-      "variable_key": null,
-      "event_type": "leader_watch_term",
-      "escalation": 2,
-      "persian_only": false,
-      "_from": "newsapi"
-    },
-    {
-      "headline": "Iran’s IRGC says it hit US Patriot missile site at Kuwait military base",
-      "summary": "Iran’s Islamic Revolutionary Guard Corps (IRGC) said it targeted a United States Patriot missile defence system.",
-      "source": "Al Jazeera English",
-      "url": "https://www.aljazeera.com/news/2026/12/22/irans-irgc-says-it-hits-us-patriot-missile-site-at-kuwait-military",
-      "bloc": "regional",
-      "date": "2026-12-22",
-      "datetime": "2026-12-22T08:14:20Z",
-      "leaders": [
-        "Mojtaba Khamenei",
-        "Mohammed bin Salman",
-        "Xi Jinping"
-      ],
-      "watch_terms": [
-        "Strait of Hormuz"
-      ],
-      "dimensions": [
-        "survival",
-        "impulsivity"
-      ],
-      "variable_key": null,
-      "event_type": "leader_watch_term",
-      "escalation": 3,
-      "persian_only": false,
-      "_from": "newsapi"
-    },
-    {
-      "headline": "Oil Extends Gains as Supply Risks Mount",
-      "summary": "Oil extended gains as shipping disruptions challenged forecasts of a supply glut.",
-      "source": "Rigzone",
-      "url": "https://www.rigzone.com/news/wire/oil_extends_gains_as_supply_risks_mount-21-dec-2026-185368-article/",
-      "bloc": "western",
-      "date": "2026-12-21",
-      "datetime": "2026-12-21T20:25:35Z",
       "leaders": [
         "Mojtaba Khamenei",
         "Mohammed bin Salman",
@@ -446,6 +420,29 @@
       "variable_key": "armsControlArchitecture",
       "event_type": "static_variable",
       "escalation": 2,
+      "persian_only": false,
+      "_from": "newsapi"
+    },
+    {
+      "headline": "Saudi Port Attacked as Houthis Step Up Strikes",
+      "summary": "The Houthis struck the Jazan port on Saudi Arabia's Red Sea coast.",
+      "source": "Rigzone",
+      "url": "https://www.rigzone.com/news/wire/saudi_port_attacked_as_houthis_step_up_strikes-22-dec-2026-185375-article/",
+      "bloc": "western",
+      "date": "2026-12-22",
+      "datetime": "2026-12-22T14:55:38Z",
+      "leaders": [],
+      "watch_terms": [
+        "oil refinery port"
+      ],
+      "dimensions": [
+        "survival",
+        "impulsivity",
+        "accountability"
+      ],
+      "variable_key": null,
+      "event_type": "infrastructure_attack",
+      "escalation": 3,
       "persian_only": false,
       "_from": "newsapi"
     },

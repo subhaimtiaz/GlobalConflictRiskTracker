@@ -1,6 +1,6 @@
 {
   "created": "2026-04-03T17:43:12.385Z",
-  "updated": "2026-12-23T13:21:33.822Z",
+  "updated": "2026-12-23T22:41:31.961Z",
   "retention_days": 30,
   "items": [
     {
@@ -5392,7 +5392,60 @@
       "_from": "newsapi",
       "first_seen": "2026-12-23T13:21:33.822Z",
       "run_id": "2026-12-23T13:21"
+    },
+    {
+      "headline": "Rubio Suggests the Iran War Is Becoming the New Normal for Global Oil Markets",
+      "summary": "Secretary of State Marco Rubio says the US is no closer to resolving the Iran war, now nearly ten months old. By early Monday, two days after his remarks aired on Fox News, two more ships had been hit by projectiles in the Strait of Hormuz and caught fire. As…",
+      "source": "OilPrice.com",
+      "url": "https://oilprice.com/Energy/Energy-General/Rubio-Suggests-the-Iran-War-Is-Becoming-the-New-Normal-for-Global-Oil-Markets.html",
+      "bloc": "western",
+      "date": "2026-12-22",
+      "datetime": "2026-12-22T18:00:00Z",
+      "leaders": [
+        "Mojtaba Khamenei",
+        "Mohammed bin Salman",
+        "Xi Jinping"
+      ],
+      "watch_terms": [
+        "Strait of Hormuz"
+      ],
+      "dimensions": [
+        "survival",
+        "impulsivity"
+      ],
+      "variable_key": null,
+      "event_type": "leader_watch_term",
+      "escalation": 2,
+      "persian_only": false,
+      "_from": "newsapi",
+      "first_seen": "2026-12-23T22:41:31.961Z",
+      "run_id": "2026-12-23T22:41"
+    },
+    {
+      "headline": "Saudi Port Attacked as Houthis Step Up Strikes",
+      "summary": "The Houthis struck the Jazan port on Saudi Arabia's Red Sea coast.",
+      "source": "Rigzone",
+      "url": "https://www.rigzone.com/news/wire/saudi_port_attacked_as_houthis_step_up_strikes-22-dec-2026-185375-article/",
+      "bloc": "western",
+      "date": "2026-12-22",
+      "datetime": "2026-12-22T14:55:38Z",
+      "leaders": [],
+      "watch_terms": [
+        "oil refinery port"
+      ],
+      "dimensions": [
+        "survival",
+        "impulsivity",
+        "accountability"
+      ],
+      "variable_key": null,
+      "event_type": "infrastructure_attack",
+      "escalation": 3,
+      "persian_only": false,
+      "_from": "newsapi",
+      "first_seen": "2026-12-23T22:41:31.961Z",
+      "run_id": "2026-12-23T22:41"
     }
   ],
-  "total_items_ever": 4156
+  "total_items_ever": 4158
 }

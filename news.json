@@ -1,5 +1,5 @@
 {
-  "ts": "2026-12-22T22:51:57.854Z",
+  "ts": "2026-12-23T05:23:23.827Z",
   "lookback_days": 7,
   "generated_by": "AGRA GitHub Action",
   "sources_used": {
@@ -8,11 +8,37 @@
     "claude": true
   },
   "live_variables": {
-    "oilPrice": 94,
-    "oilStress": 43,
-    "updatedAt": "2026-12-22T22:51:57.854Z"
+    "oilPrice": 93,
+    "oilStress": 41,
+    "updatedAt": "2026-12-23T05:23:23.827Z"
   },
   "items": [
+    {
+      "headline": "From Iran war to Trump-Xi-Putin talks: How geopolitics shaped 2026 globally",
+      "summary": "From the US-Israel-Iran war and the Strait of Hormuz crisis to the Brics and Nato summits, 2026 witnessed military conflicts, diplomatic engagements and shifting global alliances",
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/world-news/from-iran-war-to-trump-xi-putin-talks-how-geopolitics-shaped-2026-globally-126122200050_1.html",
+      "bloc": "western",
+      "date": "2026-12-22",
+      "datetime": "2026-12-22T03:35:45Z",
+      "leaders": [
+        "Mojtaba Khamenei",
+        "Donald J. Trump",
+        "Benjamin Netanyahu"
+      ],
+      "watch_terms": [
+        "Iran war ceasefire"
+      ],
+      "dimensions": [
+        "survival",
+        "impulsivity"
+      ],
+      "variable_key": "diplomaticChannels",
+      "event_type": "static_variable",
+      "escalation": 2,
+      "persian_only": false,
+      "_from": "newsapi"
+    },
     {
       "headline": "Trump says Iran given ‘hope certificate’ after Pentagon funding bill fails",
       "summary": "US president condemns Democrats for opposing $1.1tn annual Pentagon budget in push for limits on war with Iran.",
@@ -99,32 +125,6 @@
       "bloc": "regional",
       "date": "2026-12-20",
       "datetime": "2026-12-20T11:22:43Z",
-      "leaders": [
-        "Mojtaba Khamenei",
-        "Donald J. Trump",
-        "Benjamin Netanyahu"
-      ],
-      "watch_terms": [
-        "Iran war ceasefire"
-      ],
-      "dimensions": [
-        "survival",
-        "impulsivity"
-      ],
-      "variable_key": "diplomaticChannels",
-      "event_type": "static_variable",
-      "escalation": 2,
-      "persian_only": false,
-      "_from": "newsapi"
-    },
-    {
-      "headline": "Israel Completes Military Drill in Occupied Southern Lebanon as UN Investigators Document War Crimes",
-      "summary": "Israeli forces concluded a military drill described as “first-of-its-kind” inside occupied southern Lebanon and the Galilee region, the Israeli military announced on Dec. 17, with troops simulating raids, abductions, and the capture of Israeli outposts [1]. T…",
-      "source": "Naturalnews.com",
-      "url": "https://www.naturalnews.com/2026-12-20-israel-completes-military-drill-in-occupied-southern-lebanon.html",
-      "bloc": "western",
-      "date": "2026-12-20",
-      "datetime": "2026-12-20T06:00:00Z",
       "leaders": [
         "Mojtaba Khamenei",
         "Donald J. Trump",
@@ -244,32 +244,6 @@
       "variable_key": null,
       "event_type": "leader_watch_term",
       "escalation": 3,
-      "persian_only": false,
-      "_from": "newsapi"
-    },
-    {
-      "headline": "Iran live updates: Bulk carrier hit by projectile in Strait of Hormuz, UKMTO says",
-      "summary": "Iranian forces have continued to claim regular strikes on regional shipping.",
-      "source": "Abcnews.com",
-      "url": "https://abcnews.com/International/live-updates/iran-live-updates-bulk-carrier-hit-projectile-strait/?id=139085063",
-      "bloc": "western",
-      "date": "2026-12-21",
-      "datetime": "2026-12-21T08:22:09Z",
-      "leaders": [
-        "Mojtaba Khamenei",
-        "Mohammed bin Salman",
-        "Xi Jinping"
-      ],
-      "watch_terms": [
-        "Strait of Hormuz"
-      ],
-      "dimensions": [
-        "survival",
-        "impulsivity"
-      ],
-      "variable_key": null,
-      "event_type": "leader_watch_term",
-      "escalation": 2,
       "persian_only": false,
       "_from": "newsapi"
     },
@@ -434,29 +408,6 @@
       "bloc": "western",
       "date": "2026-12-18",
       "datetime": "2026-12-18T21:30:00Z",
-      "leaders": [],
-      "watch_terms": [
-        "oil refinery port"
-      ],
-      "dimensions": [
-        "survival",
-        "impulsivity",
-        "accountability"
-      ],
-      "variable_key": null,
-      "event_type": "infrastructure_attack",
-      "escalation": 3,
-      "persian_only": false,
-      "_from": "newsapi"
-    },
-    {
-      "headline": "Inside Saudi Arabia’s Plan to Make the Strait of Hormuz Obsolete",
-      "summary": "Work on finalising the landmark energy and infrastructure cooperation memoranda of understanding (MoUs) signed on 11 October by Saudi Arabia with Qatar, Kuwait and Egypt has dramatically accelerated following the recent spate of attacks by the Iran-backed Hou…",
-      "source": "OilPrice.com",
-      "url": "https://oilprice.com/Energy/Crude-Oil/Inside-Saudi-Arabias-Plan-to-Make-the-Strait-of-Hormuz-Obsolete.html",
-      "bloc": "western",
-      "date": "2026-12-15",
-      "datetime": "2026-12-15T20:00:00Z",
       "leaders": [],
       "watch_terms": [
         "oil refinery port"

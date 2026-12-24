@@ -1,5 +1,5 @@
 {
-  "ts": "2026-12-24T05:29:02.166Z",
+  "ts": "2026-12-24T13:31:14.531Z",
   "lookback_days": 7,
   "generated_by": "AGRA GitHub Action",
   "sources_used": {
@@ -9,10 +9,36 @@
   },
   "live_variables": {
     "oilPrice": 90,
-    "oilStress": 36,
-    "updatedAt": "2026-12-24T05:29:02.166Z"
+    "oilStress": 37,
+    "updatedAt": "2026-12-24T13:31:14.531Z"
   },
   "items": [
+    {
+      "headline": "The contradictory policies of Eisenkot and Lapid can’t reinvent diplomacy",
+      "summary": "Israel’s new government is trying to appeal to two different constituencies-the Trump administration and its opponents-at the same time. Opinion.",
+      "source": "Israelnationalnews.com",
+      "url": "https://www.israelnationalnews.com/news/439341",
+      "bloc": "western",
+      "date": "2026-12-23",
+      "datetime": "2026-12-23T06:29:30Z",
+      "leaders": [
+        "Mojtaba Khamenei",
+        "Donald J. Trump",
+        "Benjamin Netanyahu"
+      ],
+      "watch_terms": [
+        "Iran war ceasefire"
+      ],
+      "dimensions": [
+        "survival",
+        "impulsivity"
+      ],
+      "variable_key": "diplomaticChannels",
+      "event_type": "static_variable",
+      "escalation": 2,
+      "persian_only": false,
+      "_from": "newsapi"
+    },
     {
       "headline": "Trump says he and Israel's Eisenkot have no immediate plan' for new military action against Iran",
       "summary": "Eisenkot stressed Monday that Israel will do “everything in our power” to prevent Iran from obtaining nuclear weapons",
@@ -118,39 +144,39 @@
       "_from": "newsapi"
     },
     {
-      "headline": "‘Israel no longer gets a blank cheque’: Eisenkot to meet Trump in Florida",
-      "summary": "Observers label Eisenkot's visit a photo op, but the stakes are high amid falling US support for Israel.",
-      "source": "Al Jazeera English",
-      "url": "https://www.aljazeera.com/news/2026/12/21/israel-no-longer-gets-a-blank-cheque-eisenkot-to-meet-trump-in-florida",
-      "bloc": "regional",
-      "date": "2026-12-21",
-      "datetime": "2026-12-21T13:13:56Z",
+      "headline": "Iraq orders officials to Iran, implying blame for tanker attacks",
+      "summary": "Shipping experts say Iran was likely behind unclaimed drone attacks on at least seven tankers in Gulf waters off Iraq in recent days.",
+      "source": "Free Malaysia Today",
+      "url": "https://www.freemalaysiatoday.com/category/world/2026/12/23/iraq-orders-officials-to-iran-implying-blame-for-tanker-attacks",
+      "bloc": "western",
+      "date": "2026-12-23",
+      "datetime": "2026-12-23T11:57:36Z",
       "leaders": [
         "Mojtaba Khamenei",
-        "Donald J. Trump",
-        "Benjamin Netanyahu"
+        "Mohammed bin Salman",
+        "Xi Jinping"
       ],
       "watch_terms": [
-        "Iran war ceasefire"
+        "Strait of Hormuz"
       ],
       "dimensions": [
         "survival",
         "impulsivity"
       ],
-      "variable_key": "diplomaticChannels",
-      "event_type": "static_variable",
-      "escalation": 2,
+      "variable_key": null,
+      "event_type": "leader_watch_term",
+      "escalation": 3,
       "persian_only": false,
       "_from": "newsapi"
     },
     {
-      "headline": "Strait of Hormuz Latest News Update: Rubio Says War Not Close to Ending as Iran Tightens Grip on Key Waterway",
-      "summary": "Secretary of State Marco Rubio says the US-Iran war is not nearing an end, while attacks and restrictions in the Strait of Hormuz disrupt shipping, raise oil prices and deepen Iran's economic crisis.",
-      "source": "Ibtimes.com.au",
-      "url": "https://www.ibtimes.com.au/us-iran-war-strait-hormuz-shipping-crisis-1881636",
+      "headline": "Energy Security Trumps Climate Fears, Again",
+      "summary": "The climate establishment will say that Hormuz proves the case for renewables. The people who had to keep the lights on reached for coal, oil and whatever gas they could find. Their actions are what counts.\nThe post Energy Security Trumps Climate Fears, Again…",
+      "source": "Wattsupwiththat.com",
+      "url": "https://wattsupwiththat.com/2026/12/22/energy-security-trumps-climate-fears-again/",
       "bloc": "western",
       "date": "2026-12-23",
-      "datetime": "2026-12-23T03:15:30Z",
+      "datetime": "2026-12-23T06:00:00Z",
       "leaders": [
         "Mojtaba Khamenei",
         "Mohammed bin Salman",
@@ -170,13 +196,13 @@
       "_from": "newsapi"
     },
     {
-      "headline": "Rubio Suggests the Iran War Is Becoming the New Normal for Global Oil Markets",
-      "summary": "Secretary of State Marco Rubio says the US is no closer to resolving the Iran war, now nearly ten months old. By early Monday, two days after his remarks aired on Fox News, two more ships had been hit by projectiles in the Strait of Hormuz and caught fire. As…",
-      "source": "OilPrice.com",
-      "url": "https://oilprice.com/Energy/Energy-General/Rubio-Suggests-the-Iran-War-Is-Becoming-the-New-Normal-for-Global-Oil-Markets.html",
+      "headline": "Strait of Hormuz Latest News Update: Rubio Says War Not Close to Ending as Iran Tightens Grip on Key Waterway",
+      "summary": "Secretary of State Marco Rubio says the US-Iran war is not nearing an end, while attacks and restrictions in the Strait of Hormuz disrupt shipping, raise oil prices and deepen Iran's economic crisis.",
+      "source": "Ibtimes.com.au",
+      "url": "https://www.ibtimes.com.au/us-iran-war-strait-hormuz-shipping-crisis-1881636",
       "bloc": "western",
-      "date": "2026-12-22",
-      "datetime": "2026-12-22T18:00:00Z",
+      "date": "2026-12-23",
+      "datetime": "2026-12-23T03:15:30Z",
       "leaders": [
         "Mojtaba Khamenei",
         "Mohammed bin Salman",

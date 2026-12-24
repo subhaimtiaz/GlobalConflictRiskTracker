@@ -1,6 +1,6 @@
 {
   "created": "2026-04-03T17:43:12.385Z",
-  "updated": "2026-12-24T05:27:56.975Z",
+  "updated": "2026-12-24T13:30:09.207Z",
   "retention_days": 30,
   "items": [
     {
@@ -5230,7 +5230,91 @@
       "_from": "newsapi",
       "first_seen": "2026-12-24T05:27:56.974Z",
       "run_id": "2026-12-24T05:27"
+    },
+    {
+      "headline": "The contradictory policies of Eisenkot and Lapid can’t reinvent diplomacy",
+      "summary": "Israel’s new government is trying to appeal to two different constituencies-the Trump administration and its opponents-at the same time. Opinion.",
+      "source": "Israelnationalnews.com",
+      "url": "https://www.israelnationalnews.com/news/439341",
+      "bloc": "western",
+      "date": "2026-12-23",
+      "datetime": "2026-12-23T06:29:30Z",
+      "leaders": [
+        "Mojtaba Khamenei",
+        "Donald J. Trump",
+        "Benjamin Netanyahu"
+      ],
+      "watch_terms": [
+        "Iran war ceasefire"
+      ],
+      "dimensions": [
+        "survival",
+        "impulsivity"
+      ],
+      "variable_key": "diplomaticChannels",
+      "event_type": "static_variable",
+      "escalation": 2,
+      "persian_only": false,
+      "_from": "newsapi",
+      "first_seen": "2026-12-24T13:30:09.207Z",
+      "run_id": "2026-12-24T13:30"
+    },
+    {
+      "headline": "Iraq orders officials to Iran, implying blame for tanker attacks",
+      "summary": "Shipping experts say Iran was likely behind unclaimed drone attacks on at least seven tankers in Gulf waters off Iraq in recent days.",
+      "source": "Free Malaysia Today",
+      "url": "https://www.freemalaysiatoday.com/category/world/2026/12/23/iraq-orders-officials-to-iran-implying-blame-for-tanker-attacks",
+      "bloc": "western",
+      "date": "2026-12-23",
+      "datetime": "2026-12-23T11:57:36Z",
+      "leaders": [
+        "Mojtaba Khamenei",
+        "Mohammed bin Salman",
+        "Xi Jinping"
+      ],
+      "watch_terms": [
+        "Strait of Hormuz"
+      ],
+      "dimensions": [
+        "survival",
+        "impulsivity"
+      ],
+      "variable_key": null,
+      "event_type": "leader_watch_term",
+      "escalation": 3,
+      "persian_only": false,
+      "_from": "newsapi",
+      "first_seen": "2026-12-24T13:30:09.207Z",
+      "run_id": "2026-12-24T13:30"
+    },
+    {
+      "headline": "Energy Security Trumps Climate Fears, Again",
+      "summary": "The climate establishment will say that Hormuz proves the case for renewables. The people who had to keep the lights on reached for coal, oil and whatever gas they could find. Their actions are what counts.\nThe post Energy Security Trumps Climate Fears, Again…",
+      "source": "Wattsupwiththat.com",
+      "url": "https://wattsupwiththat.com/2026/12/22/energy-security-trumps-climate-fears-again/",
+      "bloc": "western",
+      "date": "2026-12-23",
+      "datetime": "2026-12-23T06:00:00Z",
+      "leaders": [
+        "Mojtaba Khamenei",
+        "Mohammed bin Salman",
+        "Xi Jinping"
+      ],
+      "watch_terms": [
+        "Strait of Hormuz"
+      ],
+      "dimensions": [
+        "survival",
+        "impulsivity"
+      ],
+      "variable_key": null,
+      "event_type": "leader_watch_term",
+      "escalation": 2,
+      "persian_only": false,
+      "_from": "newsapi",
+      "first_seen": "2026-12-24T13:30:09.207Z",
+      "run_id": "2026-12-24T13:30"
     }
   ],
-  "total_items_ever": 4161
+  "total_items_ever": 4164
 }

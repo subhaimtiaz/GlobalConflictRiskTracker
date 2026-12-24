@@ -1,5 +1,5 @@
 {
-  "ts": "2026-12-24T13:31:14.531Z",
+  "ts": "2026-12-24T22:37:30.242Z",
   "lookback_days": 7,
   "generated_by": "AGRA GitHub Action",
   "sources_used": {
@@ -8,9 +8,9 @@
     "claude": true
   },
   "live_variables": {
-    "oilPrice": 90,
+    "oilPrice": 91,
     "oilStress": 37,
-    "updatedAt": "2026-12-24T13:31:14.531Z"
+    "updatedAt": "2026-12-24T22:37:30.242Z"
   },
   "items": [
     {
@@ -144,6 +144,32 @@
       "_from": "newsapi"
     },
     {
+      "headline": "Five Stories That Shook the Maritime World in 2026",
+      "summary": "From war in the Strait of Hormuz to the political impasse over shipping's landmark climate agreement, 2026 was a year in which geopolitics reshaped nearly every aspect of the maritime industry.",
+      "source": "gcaptain.com",
+      "url": "https://gcaptain.com/five-stories-that-shook-the-maritime-world-in-2026/",
+      "bloc": "western",
+      "date": "2026-12-23",
+      "datetime": "2026-12-23T17:02:34Z",
+      "leaders": [
+        "Mojtaba Khamenei",
+        "Mohammed bin Salman",
+        "Xi Jinping"
+      ],
+      "watch_terms": [
+        "Strait of Hormuz"
+      ],
+      "dimensions": [
+        "survival",
+        "impulsivity"
+      ],
+      "variable_key": null,
+      "event_type": "leader_watch_term",
+      "escalation": 2,
+      "persian_only": false,
+      "_from": "newsapi"
+    },
+    {
       "headline": "Iraq orders officials to Iran, implying blame for tanker attacks",
       "summary": "Shipping experts say Iran was likely behind unclaimed drone attacks on at least seven tankers in Gulf waters off Iraq in recent days.",
       "source": "Free Malaysia Today",
@@ -243,6 +269,30 @@
       "variable_key": null,
       "event_type": "leader_watch_term",
       "escalation": 4,
+      "persian_only": false,
+      "_from": "newsapi"
+    },
+    {
+      "headline": "A leaked G20 note shows China's true position on Taiwan",
+      "summary": "A simple photograph has accidentally shown just how important the issue of Taiwan is to China, and an off-the-cuff comment has indicated the US might be changing its stance.",
+      "source": "ABC News (AU)",
+      "url": "https://www.abc.net.au/news/2026-12-24/china-rewrite-the-rules-on-taiwan-for-reunification-strategy/107523702",
+      "bloc": "western",
+      "date": "2026-12-23",
+      "datetime": "2026-12-23T18:00:00Z",
+      "leaders": [
+        "Xi Jinping"
+      ],
+      "watch_terms": [
+        "Xi Jinping China"
+      ],
+      "dimensions": [
+        "survival",
+        "impulsivity"
+      ],
+      "variable_key": null,
+      "event_type": "leader_watch_term",
+      "escalation": 2,
       "persian_only": false,
       "_from": "newsapi"
     },
@@ -370,6 +420,52 @@
       "variable_key": "armsControlArchitecture",
       "event_type": "static_variable",
       "escalation": 2,
+      "persian_only": false,
+      "_from": "newsapi"
+    },
+    {
+      "headline": "Cornered into Conflict: 40 days to win the war? (VIDEOS, PHOTOS)",
+      "summary": "Vladimir Zelensky’s summer “influence operation” burned up Ukraine’s money and missiles, and provoked a savage Russian retaliation Read Full Article at RT.com",
+      "source": "Rt-english.com",
+      "url": "https://rt-english.com/news/650501-ukraine-conflict-zelensky-russia-strikes/",
+      "bloc": "western",
+      "date": "2026-12-23",
+      "datetime": "2026-12-23T19:22:17Z",
+      "leaders": [],
+      "watch_terms": [
+        "oil refinery port"
+      ],
+      "dimensions": [
+        "survival",
+        "impulsivity",
+        "accountability"
+      ],
+      "variable_key": null,
+      "event_type": "infrastructure_attack",
+      "escalation": 3,
+      "persian_only": false,
+      "_from": "newsapi"
+    },
+    {
+      "headline": "Iran-Backed Houthis Hit Two Saudi Power Sites in Three Days, Claim Attacks on Refineries",
+      "summary": "Yemen's Iran-backed Houthis struck two electricity facilities in southwestern Saudi Arabia between December 16 and 18, then claimed attacks on oil refineries, power stations and gas plants across the kingdom.\nThe post Iran-Backed Houthis Hit Two Saudi Power S…",
+      "source": "Thegatewaypundit.com",
+      "url": "https://www.thegatewaypundit.com/2026/12/iran-backed-houthis-hit-two-saudi-power-sites/",
+      "bloc": "western",
+      "date": "2026-12-23",
+      "datetime": "2026-12-23T16:30:10Z",
+      "leaders": [],
+      "watch_terms": [
+        "oil refinery port"
+      ],
+      "dimensions": [
+        "survival",
+        "impulsivity",
+        "accountability"
+      ],
+      "variable_key": null,
+      "event_type": "infrastructure_attack",
+      "escalation": 3,
       "persian_only": false,
       "_from": "newsapi"
     },

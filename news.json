@@ -1,5 +1,5 @@
 {
-  "ts": "2026-12-23T22:42:37.257Z",
+  "ts": "2026-12-24T05:29:02.166Z",
   "lookback_days": 7,
   "generated_by": "AGRA GitHub Action",
   "sources_used": {
@@ -9,10 +9,62 @@
   },
   "live_variables": {
     "oilPrice": 90,
-    "oilStress": 37,
-    "updatedAt": "2026-12-23T22:42:37.257Z"
+    "oilStress": 36,
+    "updatedAt": "2026-12-24T05:29:02.166Z"
   },
   "items": [
+    {
+      "headline": "Trump says he and Israel's Eisenkot have no immediate plan' for new military action against Iran",
+      "summary": "Eisenkot stressed Monday that Israel will do “everything in our power” to prevent Iran from obtaining nuclear weapons",
+      "source": "BusinessLine",
+      "url": "https://www.thehindubusinessline.com/news/world/trump-says-he-and-israels-eisenkot-have-no-immediate-plan-for-new-military-action-against-iran/article71847535.ece",
+      "bloc": "western",
+      "date": "2026-12-23",
+      "datetime": "2026-12-23T03:12:09Z",
+      "leaders": [
+        "Mojtaba Khamenei",
+        "Donald J. Trump",
+        "Benjamin Netanyahu"
+      ],
+      "watch_terms": [
+        "Iran war ceasefire"
+      ],
+      "dimensions": [
+        "survival",
+        "impulsivity"
+      ],
+      "variable_key": "diplomaticChannels",
+      "event_type": "static_variable",
+      "escalation": 2,
+      "persian_only": false,
+      "_from": "newsapi"
+    },
+    {
+      "headline": "Trump And Israel's Eisenkot Meet To Discuss Iran, Gaza And Syria In First Face-To-Face Talks",
+      "summary": "The new Israeli prime minister is looking to get on solid footing with Trump during the sit-down at Mar-a-Lago.",
+      "source": "HuffPost",
+      "url": "https://www.huffpost.com/entry/trump-eisenkot-meeting_n_6b2b09e7e4b001816a7e596a",
+      "bloc": "western",
+      "date": "2026-12-22",
+      "datetime": "2026-12-22T23:45:11Z",
+      "leaders": [
+        "Mojtaba Khamenei",
+        "Donald J. Trump",
+        "Benjamin Netanyahu"
+      ],
+      "watch_terms": [
+        "Iran war ceasefire"
+      ],
+      "dimensions": [
+        "survival",
+        "impulsivity"
+      ],
+      "variable_key": "diplomaticChannels",
+      "event_type": "static_variable",
+      "escalation": 2,
+      "persian_only": false,
+      "_from": "newsapi"
+    },
     {
       "headline": "From Iran war to Trump-Xi-Putin talks: How geopolitics shaped 2026 globally",
       "summary": "From the US-Israel-Iran war and the Strait of Hormuz crisis to the Brics and Nato summits, 2026 witnessed military conflicts, diplomatic engagements and shifting global alliances",
@@ -92,53 +144,27 @@
       "_from": "newsapi"
     },
     {
-      "headline": "What Eisenkot Should Tell Trump",
-      "summary": "Hadar Susskind\n\n\n\nIsrael’s new way forward.\r\n\n\r\n\n\nThe post What Eisenkot Should Tell Trump appeared first on The Nation.",
-      "source": "Thenation.com",
-      "url": "https://www.thenation.com/article/world/what-eisenkot-should-tell-trump/",
+      "headline": "Strait of Hormuz Latest News Update: Rubio Says War Not Close to Ending as Iran Tightens Grip on Key Waterway",
+      "summary": "Secretary of State Marco Rubio says the US-Iran war is not nearing an end, while attacks and restrictions in the Strait of Hormuz disrupt shipping, raise oil prices and deepen Iran's economic crisis.",
+      "source": "Ibtimes.com.au",
+      "url": "https://www.ibtimes.com.au/us-iran-war-strait-hormuz-shipping-crisis-1881636",
       "bloc": "western",
-      "date": "2026-12-21",
-      "datetime": "2026-12-21T10:00:00Z",
+      "date": "2026-12-23",
+      "datetime": "2026-12-23T03:15:30Z",
       "leaders": [
         "Mojtaba Khamenei",
-        "Donald J. Trump",
-        "Benjamin Netanyahu"
+        "Mohammed bin Salman",
+        "Xi Jinping"
       ],
       "watch_terms": [
-        "Iran war ceasefire"
+        "Strait of Hormuz"
       ],
       "dimensions": [
         "survival",
         "impulsivity"
       ],
-      "variable_key": "diplomaticChannels",
-      "event_type": "static_variable",
-      "escalation": 2,
-      "persian_only": false,
-      "_from": "newsapi"
-    },
-    {
-      "headline": "Weakened but not finished? Lebanon grapples with Hezbollah’s future",
-      "summary": "Supporters say Hezbollah has filled the state's void, but critics argue the group has undermined state efforts.",
-      "source": "Al Jazeera English",
-      "url": "https://www.aljazeera.com/news/2026/12/20/weakened-but-not-finished-lebanon-grapples-with-hezbollahs-future",
-      "bloc": "regional",
-      "date": "2026-12-20",
-      "datetime": "2026-12-20T11:22:43Z",
-      "leaders": [
-        "Mojtaba Khamenei",
-        "Donald J. Trump",
-        "Benjamin Netanyahu"
-      ],
-      "watch_terms": [
-        "Iran war ceasefire"
-      ],
-      "dimensions": [
-        "survival",
-        "impulsivity"
-      ],
-      "variable_key": "diplomaticChannels",
-      "event_type": "static_variable",
+      "variable_key": null,
+      "event_type": "leader_watch_term",
       "escalation": 2,
       "persian_only": false,
       "_from": "newsapi"
@@ -151,58 +177,6 @@
       "bloc": "western",
       "date": "2026-12-22",
       "datetime": "2026-12-22T18:00:00Z",
-      "leaders": [
-        "Mojtaba Khamenei",
-        "Mohammed bin Salman",
-        "Xi Jinping"
-      ],
-      "watch_terms": [
-        "Strait of Hormuz"
-      ],
-      "dimensions": [
-        "survival",
-        "impulsivity"
-      ],
-      "variable_key": null,
-      "event_type": "leader_watch_term",
-      "escalation": 2,
-      "persian_only": false,
-      "_from": "newsapi"
-    },
-    {
-      "headline": "Oil's $90 Battle Raises Uncomfortable Demand Question",
-      "summary": "Brent's inability to establish a convincing recovery above $90 despite escalating Middle Eastern hostilities raises an uncomfortable question about the underlying strength of demand, ZCM CIO Naeem Aslam said.",
-      "source": "Rigzone",
-      "url": "https://www.rigzone.com/news/oils_90_battle_raises_uncomfortable_demand_question-22-dec-2026-185371-article/",
-      "bloc": "western",
-      "date": "2026-12-22",
-      "datetime": "2026-12-22T11:35:50Z",
-      "leaders": [
-        "Mojtaba Khamenei",
-        "Mohammed bin Salman",
-        "Xi Jinping"
-      ],
-      "watch_terms": [
-        "Strait of Hormuz"
-      ],
-      "dimensions": [
-        "survival",
-        "impulsivity"
-      ],
-      "variable_key": null,
-      "event_type": "leader_watch_term",
-      "escalation": 2,
-      "persian_only": false,
-      "_from": "newsapi"
-    },
-    {
-      "headline": "Iran Turns to Caspian Trade Route as US Tries to Expand Blockade",
-      "summary": "Iran has ramped up purchases of food and animal feed from Russia through its northern ports on the Caspian Sea as it tries to offset the impact of the US military blockade of its major trade hubs on the Persian Gulf.",
-      "source": "gcaptain.com",
-      "url": "https://gcaptain.com/iran-turns-to-caspian-trade-route-as-us-tries-to-expand-blockade/",
-      "bloc": "western",
-      "date": "2026-12-22",
-      "datetime": "2026-12-22T11:10:32Z",
       "leaders": [
         "Mojtaba Khamenei",
         "Mohammed bin Salman",
@@ -243,56 +217,6 @@
       "variable_key": null,
       "event_type": "leader_watch_term",
       "escalation": 4,
-      "persian_only": false,
-      "_from": "newsapi"
-    },
-    {
-      "headline": "Europe’s Leaders Lecture Putin and Defy Trump at G20, but Only Trump and Putin Can End the Ukraine War",
-      "summary": "The war in Ukraine was a major topic of discussion at the G20 summit.\nThe post Europe’s Leaders Lecture Putin and Defy Trump at G20, but Only Trump and Putin Can End the Ukraine War appeared first on The Gateway Pundit.",
-      "source": "Thegatewaypundit.com",
-      "url": "https://www.thegatewaypundit.com/2026/12/europes-leaders-lecture-putin-defy-trump-g20-only/",
-      "bloc": "western",
-      "date": "2026-12-16",
-      "datetime": "2026-12-16T14:15:03Z",
-      "leaders": [
-        "Vladimir Putin"
-      ],
-      "watch_terms": [
-        "Putin Ukraine ceasefire"
-      ],
-      "dimensions": [
-        "survival",
-        "impulsivity",
-        "narcissism"
-      ],
-      "variable_key": null,
-      "event_type": "leader_watch_term",
-      "escalation": 2,
-      "persian_only": false,
-      "_from": "newsapi"
-    },
-    {
-      "headline": "G20: Ireland narrowly escapes wrath of Trump as president delivers scatter gun closing speech",
-      "summary": "The US president’s final press conference of the global summit descended into a classic of the genre.",
-      "source": "TheJournal.ie",
-      "url": "https://www.thejournal.ie/donald-trump-sinead-o-connor-closing-g20-press-conference-7260210-Dec2026/",
-      "bloc": "western",
-      "date": "2026-12-16",
-      "datetime": "2026-12-16T08:00:52Z",
-      "leaders": [
-        "Vladimir Putin"
-      ],
-      "watch_terms": [
-        "Putin Ukraine ceasefire"
-      ],
-      "dimensions": [
-        "survival",
-        "impulsivity",
-        "narcissism"
-      ],
-      "variable_key": null,
-      "event_type": "leader_watch_term",
-      "escalation": 2,
       "persian_only": false,
       "_from": "newsapi"
     },

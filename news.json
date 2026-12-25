@@ -1,5 +1,5 @@
 {
-  "ts": "2026-12-24T22:37:30.242Z",
+  "ts": "2026-12-25T05:12:10.859Z",
   "lookback_days": 7,
   "generated_by": "AGRA GitHub Action",
   "sources_used": {
@@ -10,7 +10,7 @@
   "live_variables": {
     "oilPrice": 91,
     "oilStress": 37,
-    "updatedAt": "2026-12-24T22:37:30.242Z"
+    "updatedAt": "2026-12-25T05:12:10.859Z"
   },
   "items": [
     {
@@ -139,6 +139,32 @@
       ],
       "variable_key": "diplomaticChannels",
       "event_type": "static_variable",
+      "escalation": 2,
+      "persian_only": false,
+      "_from": "newsapi"
+    },
+    {
+      "headline": "Oil prices fall over 3% as Trump rules out immediate action against Iran",
+      "summary": "Brent settles at $90.65 a barrel and WTI at $81.29, as a firmer dollar and rising US crude inventories add to downward pressure in thin holiday trading",
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/markets/commodities/oil-prices-fall-over-3-as-trump-rules-out-immediate-action-against-iran-126122400042_1.html",
+      "bloc": "western",
+      "date": "2026-12-24",
+      "datetime": "2026-12-24T03:35:45Z",
+      "leaders": [
+        "Mojtaba Khamenei",
+        "Mohammed bin Salman",
+        "Xi Jinping"
+      ],
+      "watch_terms": [
+        "Strait of Hormuz"
+      ],
+      "dimensions": [
+        "survival",
+        "impulsivity"
+      ],
+      "variable_key": null,
+      "event_type": "leader_watch_term",
       "escalation": 2,
       "persian_only": false,
       "_from": "newsapi"

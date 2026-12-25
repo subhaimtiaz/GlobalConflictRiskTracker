@@ -1,5 +1,5 @@
 {
-  "ts": "2026-12-25T13:21:04.762Z",
+  "ts": "2026-12-25T22:37:47.893Z",
   "lookback_days": 7,
   "generated_by": "AGRA GitHub Action",
   "sources_used": {
@@ -10,7 +10,7 @@
   "live_variables": {
     "oilPrice": 91,
     "oilStress": 37,
-    "updatedAt": "2026-12-25T13:21:04.762Z"
+    "updatedAt": "2026-12-25T22:37:47.893Z"
   },
   "items": [
     {
@@ -144,6 +144,32 @@
       "_from": "newsapi"
     },
     {
+      "headline": "Two Indian crew missing after tankers struck off Oman coast",
+      "summary": "Iran's military officials say at least three tankers struck naval mines in the Strait of Hormuz on Thursday.",
+      "source": "Al Jazeera English",
+      "url": "https://www.aljazeera.com/news/2026/12/24/two-indian-crew-missing-after-tankers-struck-off-oman-coast",
+      "bloc": "regional",
+      "date": "2026-12-24",
+      "datetime": "2026-12-24T16:04:11Z",
+      "leaders": [
+        "Mojtaba Khamenei",
+        "Mohammed bin Salman",
+        "Xi Jinping"
+      ],
+      "watch_terms": [
+        "Strait of Hormuz"
+      ],
+      "dimensions": [
+        "survival",
+        "impulsivity"
+      ],
+      "variable_key": null,
+      "event_type": "leader_watch_term",
+      "escalation": 2,
+      "persian_only": false,
+      "_from": "newsapi"
+    },
+    {
       "headline": "Oil prices fall over 3% as Trump rules out immediate action against Iran",
       "summary": "Brent settles at $90.65 a barrel and WTI at $81.29, as a firmer dollar and rising US crude inventories add to downward pressure in thin holiday trading",
       "source": "Business Standard",
@@ -229,32 +255,6 @@
       "bloc": "western",
       "date": "2026-12-23",
       "datetime": "2026-12-23T06:00:00Z",
-      "leaders": [
-        "Mojtaba Khamenei",
-        "Mohammed bin Salman",
-        "Xi Jinping"
-      ],
-      "watch_terms": [
-        "Strait of Hormuz"
-      ],
-      "dimensions": [
-        "survival",
-        "impulsivity"
-      ],
-      "variable_key": null,
-      "event_type": "leader_watch_term",
-      "escalation": 2,
-      "persian_only": false,
-      "_from": "newsapi"
-    },
-    {
-      "headline": "Strait of Hormuz Latest News Update: Rubio Says War Not Close to Ending as Iran Tightens Grip on Key Waterway",
-      "summary": "Secretary of State Marco Rubio says the US-Iran war is not nearing an end, while attacks and restrictions in the Strait of Hormuz disrupt shipping, raise oil prices and deepen Iran's economic crisis.",
-      "source": "Ibtimes.com.au",
-      "url": "https://www.ibtimes.com.au/us-iran-war-strait-hormuz-shipping-crisis-1881636",
-      "bloc": "western",
-      "date": "2026-12-23",
-      "datetime": "2026-12-23T03:15:30Z",
       "leaders": [
         "Mojtaba Khamenei",
         "Mohammed bin Salman",
@@ -446,6 +446,29 @@
       "variable_key": "armsControlArchitecture",
       "event_type": "static_variable",
       "escalation": 2,
+      "persian_only": false,
+      "_from": "newsapi"
+    },
+    {
+      "headline": "Oil Gives Back War Premium After Tanker Attacks Spark Rally",
+      "summary": "Oil traders put the war premium back into crude this week after attacks on tankers and reported strikes on Saudi energy facilities raised the risk to Middle East supply. By Wednesday, sellers were taking some of it back out after President Donald Trump said t…",
+      "source": "OilPrice.com",
+      "url": "https://oilprice.com/Energy/Oil-Prices/Oil-Gives-Back-War-Premium-After-Tanker-Attacks-Spark-Rally.html",
+      "bloc": "western",
+      "date": "2026-12-24",
+      "datetime": "2026-12-24T15:08:00Z",
+      "leaders": [],
+      "watch_terms": [
+        "oil refinery port"
+      ],
+      "dimensions": [
+        "survival",
+        "impulsivity",
+        "accountability"
+      ],
+      "variable_key": null,
+      "event_type": "infrastructure_attack",
+      "escalation": 3,
       "persian_only": false,
       "_from": "newsapi"
     },

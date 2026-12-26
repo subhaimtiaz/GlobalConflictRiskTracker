@@ -1,5 +1,5 @@
 {
-  "ts": "2026-12-26T12:40:55.984Z",
+  "ts": "2026-12-26T21:33:07.906Z",
   "lookback_days": 7,
   "generated_by": "AGRA GitHub Action",
   "sources_used": {
@@ -10,9 +10,35 @@
   "live_variables": {
     "oilPrice": 91,
     "oilStress": 37,
-    "updatedAt": "2026-12-26T12:40:55.984Z"
+    "updatedAt": "2026-12-26T21:33:07.906Z"
   },
   "items": [
+    {
+      "headline": "As Trump again threatens Iran, what are the war’s prospects in 2027?",
+      "summary": "A likely breakthrough in diplomacy and more negative impacts on global energy trade are some of the predictions.",
+      "source": "Al Jazeera English",
+      "url": "https://www.aljazeera.com/news/2026/12/25/as-trump-again-threatens-iran-what-are-the-wars-prospects-in-2027",
+      "bloc": "regional",
+      "date": "2026-12-25",
+      "datetime": "2026-12-25T20:12:52Z",
+      "leaders": [
+        "Mojtaba Khamenei",
+        "Donald J. Trump",
+        "Benjamin Netanyahu"
+      ],
+      "watch_terms": [
+        "Iran war ceasefire"
+      ],
+      "dimensions": [
+        "survival",
+        "impulsivity"
+      ],
+      "variable_key": "diplomaticChannels",
+      "event_type": "static_variable",
+      "escalation": 3,
+      "persian_only": false,
+      "_from": "newsapi"
+    },
     {
       "headline": "The contradictory policies of Eisenkot and Lapid can’t reinvent diplomacy",
       "summary": "Israel’s new government is trying to appeal to two different constituencies-the Trump administration and its opponents-at the same time. Opinion.",
@@ -118,28 +144,28 @@
       "_from": "newsapi"
     },
     {
-      "headline": "Trump says Iran given ‘hope certificate’ after Pentagon funding bill fails",
-      "summary": "US president condemns Democrats for opposing $1.1tn annual Pentagon budget in push for limits on war with Iran.",
-      "source": "Al Jazeera English",
-      "url": "https://www.aljazeera.com/news/2026/12/21/trump-says-iran-given-hope-certificate-after-pentagon-funding-bill-fails",
-      "bloc": "regional",
-      "date": "2026-12-21",
-      "datetime": "2026-12-21T18:26:21Z",
+      "headline": "Strait of Hormuz Latest News Update: Iran Claims Tankers Ablaze After Mine Strikes as Oil Holds Near $90",
+      "summary": "Iran has intensified attacks on commercial shipping near the Strait of Hormuz, with conflicting claims of tanker fires, while confirmed strikes and sharply reduced traffic fuel concerns about energy supplies.",
+      "source": "Ibtimes.com.au",
+      "url": "https://www.ibtimes.com.au/iran-attacks-shipping-strait-hormuz-1881866",
+      "bloc": "western",
+      "date": "2026-12-25",
+      "datetime": "2026-12-25T15:05:39Z",
       "leaders": [
         "Mojtaba Khamenei",
-        "Donald J. Trump",
-        "Benjamin Netanyahu"
+        "Mohammed bin Salman",
+        "Xi Jinping"
       ],
       "watch_terms": [
-        "Iran war ceasefire"
+        "Strait of Hormuz"
       ],
       "dimensions": [
         "survival",
         "impulsivity"
       ],
-      "variable_key": "diplomaticChannels",
-      "event_type": "static_variable",
-      "escalation": 2,
+      "variable_key": null,
+      "event_type": "leader_watch_term",
+      "escalation": 3,
       "persian_only": false,
       "_from": "newsapi"
     },
@@ -244,32 +270,6 @@
       "variable_key": null,
       "event_type": "leader_watch_term",
       "escalation": 3,
-      "persian_only": false,
-      "_from": "newsapi"
-    },
-    {
-      "headline": "Energy Security Trumps Climate Fears, Again",
-      "summary": "The climate establishment will say that Hormuz proves the case for renewables. The people who had to keep the lights on reached for coal, oil and whatever gas they could find. Their actions are what counts.\nThe post Energy Security Trumps Climate Fears, Again…",
-      "source": "Wattsupwiththat.com",
-      "url": "https://wattsupwiththat.com/2026/12/22/energy-security-trumps-climate-fears-again/",
-      "bloc": "western",
-      "date": "2026-12-23",
-      "datetime": "2026-12-23T06:00:00Z",
-      "leaders": [
-        "Mojtaba Khamenei",
-        "Mohammed bin Salman",
-        "Xi Jinping"
-      ],
-      "watch_terms": [
-        "Strait of Hormuz"
-      ],
-      "dimensions": [
-        "survival",
-        "impulsivity"
-      ],
-      "variable_key": null,
-      "event_type": "leader_watch_term",
-      "escalation": 2,
       "persian_only": false,
       "_from": "newsapi"
     },

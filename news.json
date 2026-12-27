@@ -1,5 +1,5 @@
 {
-  "ts": "2026-12-27T04:57:33.310Z",
+  "ts": "2026-12-27T12:53:13.291Z",
   "lookback_days": 7,
   "generated_by": "AGRA GitHub Action",
   "sources_used": {
@@ -10,9 +10,35 @@
   "live_variables": {
     "oilPrice": 91,
     "oilStress": 37,
-    "updatedAt": "2026-12-27T04:57:33.310Z"
+    "updatedAt": "2026-12-27T12:53:13.290Z"
   },
   "items": [
+    {
+      "headline": "The pressure-cooker year of ‘epic fury’, emergency plans and Euro-bashing",
+      "summary": "In a weird 2026, distinguishing between friends and enemies, ‘doomerism’ and real risks, was a murky affair. But had we really emotionally checked out?",
+      "source": "The Irish Times",
+      "url": "https://www.irishtimes.com/life-style/people/2026/12/26/the-pressure-cooker-year-of-epic-fury-emergency-plans-and-euro-bashing/",
+      "bloc": "western",
+      "date": "2026-12-26",
+      "datetime": "2026-12-26T06:00:00Z",
+      "leaders": [
+        "Mojtaba Khamenei",
+        "Donald J. Trump",
+        "Benjamin Netanyahu"
+      ],
+      "watch_terms": [
+        "Iran war ceasefire"
+      ],
+      "dimensions": [
+        "survival",
+        "impulsivity"
+      ],
+      "variable_key": "diplomaticChannels",
+      "event_type": "static_variable",
+      "escalation": 2,
+      "persian_only": false,
+      "_from": "newsapi"
+    },
     {
       "headline": "As Trump again threatens Iran, what are the war’s prospects in 2027?",
       "summary": "A likely breakthrough in diplomacy and more negative impacts on global energy trade are some of the predictions.",
@@ -99,32 +125,6 @@
       "bloc": "western",
       "date": "2026-12-22",
       "datetime": "2026-12-22T23:45:11Z",
-      "leaders": [
-        "Mojtaba Khamenei",
-        "Donald J. Trump",
-        "Benjamin Netanyahu"
-      ],
-      "watch_terms": [
-        "Iran war ceasefire"
-      ],
-      "dimensions": [
-        "survival",
-        "impulsivity"
-      ],
-      "variable_key": "diplomaticChannels",
-      "event_type": "static_variable",
-      "escalation": 2,
-      "persian_only": false,
-      "_from": "newsapi"
-    },
-    {
-      "headline": "From Iran war to Trump-Xi-Putin talks: How geopolitics shaped 2026 globally",
-      "summary": "From the US-Israel-Iran war and the Strait of Hormuz crisis to the Brics and Nato summits, 2026 witnessed military conflicts, diplomatic engagements and shifting global alliances",
-      "source": "Business Standard",
-      "url": "https://www.business-standard.com/world-news/from-iran-war-to-trump-xi-putin-talks-how-geopolitics-shaped-2026-globally-126122200050_1.html",
-      "bloc": "western",
-      "date": "2026-12-22",
-      "datetime": "2026-12-22T03:35:45Z",
       "leaders": [
         "Mojtaba Khamenei",
         "Donald J. Trump",
@@ -299,6 +299,30 @@
       "_from": "newsapi"
     },
     {
+      "headline": "China’s Political and Economic Nightmare",
+      "summary": "Jim Rickards says China may be on the verge of a breakdown...",
+      "source": "Dailyreckoning.com",
+      "url": "https://dailyreckoning.com/post/chinas-political-and-economic-nightmare",
+      "bloc": "western",
+      "date": "2026-12-26",
+      "datetime": "2026-12-26T10:30:00Z",
+      "leaders": [
+        "Xi Jinping"
+      ],
+      "watch_terms": [
+        "Xi Jinping China"
+      ],
+      "dimensions": [
+        "survival",
+        "impulsivity"
+      ],
+      "variable_key": null,
+      "event_type": "leader_watch_term",
+      "escalation": 2,
+      "persian_only": false,
+      "_from": "newsapi"
+    },
+    {
       "headline": "A leaked G20 note shows China's true position on Taiwan",
       "summary": "A simple photograph has accidentally shown just how important the issue of Taiwan is to China, and an off-the-cuff comment has indicated the US might be changing its stance.",
       "source": "ABC News (AU)",
@@ -421,6 +445,33 @@
       "variable_key": "oilPrice",
       "event_type": "static_variable",
       "escalation": 2,
+      "persian_only": false,
+      "_from": "newsapi"
+    },
+    {
+      "headline": "Newsmakers of 2026: Four figures who made the papers this year... and will next year too",
+      "summary": "Four Irish Times correspondents focus on four individual newsmakers",
+      "source": "The Irish Times",
+      "url": "https://www.irishtimes.com/life-style/people/2026/12/26/newsmakers-of-2026-four-figures-who-made-the-papers-this-year-and-will-next-year-too/",
+      "bloc": "western",
+      "date": "2026-12-26",
+      "datetime": "2026-12-26T06:00:00Z",
+      "leaders": [
+        "Kim Jong-un",
+        "Vladimir Putin",
+        "General Asim Munir"
+      ],
+      "watch_terms": [
+        "nuclear signalling threat"
+      ],
+      "dimensions": [
+        "impulsivity",
+        "survival",
+        "narcissism"
+      ],
+      "variable_key": "nuclearSignalling",
+      "event_type": "static_variable",
+      "escalation": 4,
       "persian_only": false,
       "_from": "newsapi"
     },

@@ -1,6 +1,6 @@
 {
   "created": "2026-04-03T17:43:12.385Z",
-  "updated": "2026-12-27T04:56:28.038Z",
+  "updated": "2026-12-27T12:52:08.012Z",
   "retention_days": 30,
   "items": [
     {
@@ -5011,7 +5011,90 @@
       "_from": "newsapi",
       "first_seen": "2026-12-26T21:32:02.660Z",
       "run_id": "2026-12-26T21:32"
+    },
+    {
+      "headline": "The pressure-cooker year of ‘epic fury’, emergency plans and Euro-bashing",
+      "summary": "In a weird 2026, distinguishing between friends and enemies, ‘doomerism’ and real risks, was a murky affair. But had we really emotionally checked out?",
+      "source": "The Irish Times",
+      "url": "https://www.irishtimes.com/life-style/people/2026/12/26/the-pressure-cooker-year-of-epic-fury-emergency-plans-and-euro-bashing/",
+      "bloc": "western",
+      "date": "2026-12-26",
+      "datetime": "2026-12-26T06:00:00Z",
+      "leaders": [
+        "Mojtaba Khamenei",
+        "Donald J. Trump",
+        "Benjamin Netanyahu"
+      ],
+      "watch_terms": [
+        "Iran war ceasefire"
+      ],
+      "dimensions": [
+        "survival",
+        "impulsivity"
+      ],
+      "variable_key": "diplomaticChannels",
+      "event_type": "static_variable",
+      "escalation": 2,
+      "persian_only": false,
+      "_from": "newsapi",
+      "first_seen": "2026-12-27T12:52:08.012Z",
+      "run_id": "2026-12-27T12:52"
+    },
+    {
+      "headline": "China’s Political and Economic Nightmare",
+      "summary": "Jim Rickards says China may be on the verge of a breakdown...",
+      "source": "Dailyreckoning.com",
+      "url": "https://dailyreckoning.com/post/chinas-political-and-economic-nightmare",
+      "bloc": "western",
+      "date": "2026-12-26",
+      "datetime": "2026-12-26T10:30:00Z",
+      "leaders": [
+        "Xi Jinping"
+      ],
+      "watch_terms": [
+        "Xi Jinping China"
+      ],
+      "dimensions": [
+        "survival",
+        "impulsivity"
+      ],
+      "variable_key": null,
+      "event_type": "leader_watch_term",
+      "escalation": 2,
+      "persian_only": false,
+      "_from": "newsapi",
+      "first_seen": "2026-12-27T12:52:08.012Z",
+      "run_id": "2026-12-27T12:52"
+    },
+    {
+      "headline": "Newsmakers of 2026: Four figures who made the papers this year... and will next year too",
+      "summary": "Four Irish Times correspondents focus on four individual newsmakers",
+      "source": "The Irish Times",
+      "url": "https://www.irishtimes.com/life-style/people/2026/12/26/newsmakers-of-2026-four-figures-who-made-the-papers-this-year-and-will-next-year-too/",
+      "bloc": "western",
+      "date": "2026-12-26",
+      "datetime": "2026-12-26T06:00:00Z",
+      "leaders": [
+        "Kim Jong-un",
+        "Vladimir Putin",
+        "General Asim Munir"
+      ],
+      "watch_terms": [
+        "nuclear signalling threat"
+      ],
+      "dimensions": [
+        "impulsivity",
+        "survival",
+        "narcissism"
+      ],
+      "variable_key": "nuclearSignalling",
+      "event_type": "static_variable",
+      "escalation": 4,
+      "persian_only": false,
+      "_from": "newsapi",
+      "first_seen": "2026-12-27T12:52:08.012Z",
+      "run_id": "2026-12-27T12:52"
     }
   ],
-  "total_items_ever": 4173
+  "total_items_ever": 4176
 }

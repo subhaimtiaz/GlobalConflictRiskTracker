@@ -1,5 +1,5 @@
 {
-  "ts": "2026-12-28T05:27:08.318Z",
+  "ts": "2026-12-28T15:55:39.713Z",
   "lookback_days": 7,
   "generated_by": "AGRA GitHub Action",
   "sources_used": {
@@ -8,11 +8,37 @@
     "claude": true
   },
   "live_variables": {
-    "oilPrice": 91,
-    "oilStress": 38,
-    "updatedAt": "2026-12-28T05:27:08.318Z"
+    "oilPrice": 90,
+    "oilStress": 36,
+    "updatedAt": "2026-12-28T15:55:39.713Z"
   },
   "items": [
+    {
+      "headline": "Hezbollah confirms death of senior commander in Israeli strike",
+      "summary": "Hezbollah said on Dec. 27 that an Israeli strike killed one of the armed group's senior commanders south of Lebanon's capital.",
+      "source": "Hurriyet Daily News",
+      "url": "https://www.hurriyetdailynews.com/hezbollah-confirms-death-of-senior-commander-in-israeli-strike-231045",
+      "bloc": "western",
+      "date": "2026-12-27",
+      "datetime": "2026-12-27T06:21:26Z",
+      "leaders": [
+        "Mojtaba Khamenei",
+        "Donald J. Trump",
+        "Benjamin Netanyahu"
+      ],
+      "watch_terms": [
+        "Iran war ceasefire"
+      ],
+      "dimensions": [
+        "survival",
+        "impulsivity"
+      ],
+      "variable_key": "diplomaticChannels",
+      "event_type": "static_variable",
+      "escalation": 3,
+      "persian_only": false,
+      "_from": "newsapi"
+    },
     {
       "headline": "Israel says it targeted Hezbollah's chief of staff in strike",
       "summary": "The Israeli army said Saturday that it targeted the head of the militant group Hezbollah's military wing in an airstrike south of the Lebanese capital Beirut.",
@@ -99,32 +125,6 @@
       "bloc": "western",
       "date": "2026-12-23",
       "datetime": "2026-12-23T06:29:30Z",
-      "leaders": [
-        "Mojtaba Khamenei",
-        "Donald J. Trump",
-        "Benjamin Netanyahu"
-      ],
-      "watch_terms": [
-        "Iran war ceasefire"
-      ],
-      "dimensions": [
-        "survival",
-        "impulsivity"
-      ],
-      "variable_key": "diplomaticChannels",
-      "event_type": "static_variable",
-      "escalation": 2,
-      "persian_only": false,
-      "_from": "newsapi"
-    },
-    {
-      "headline": "Trump says he and Israel's Eisenkot have no immediate plan' for new military action against Iran",
-      "summary": "Eisenkot stressed Monday that Israel will do “everything in our power” to prevent Iran from obtaining nuclear weapons",
-      "source": "BusinessLine",
-      "url": "https://www.thehindubusinessline.com/news/world/trump-says-he-and-israels-eisenkot-have-no-immediate-plan-for-new-military-action-against-iran/article71847535.ece",
-      "bloc": "western",
-      "date": "2026-12-23",
-      "datetime": "2026-12-23T03:12:09Z",
       "leaders": [
         "Mojtaba Khamenei",
         "Donald J. Trump",
@@ -266,6 +266,31 @@
       "dimensions": [
         "survival",
         "impulsivity"
+      ],
+      "variable_key": null,
+      "event_type": "leader_watch_term",
+      "escalation": 3,
+      "persian_only": false,
+      "_from": "newsapi"
+    },
+    {
+      "headline": "Day 1,768 of WW3: Zelensky warns that Russia is preparing 'massive' strikes on Ukraine ahead of New Year's ceasefire, a word that apparently has no meaning whatsoever to Russians. This is your Sunday Ukraine War discussion [News]",
+      "summary": "Day 1,768 of WW3: Zelensky warns that Russia is preparing 'massive' strikes on Ukraine ahead of New Year's ceasefire, a word that apparently has no meaning whatsoever to Russians. This is your Sunday Ukraine War discussion",
+      "source": "Fark.com",
+      "url": "https://www.fark.com/comments/14304794/Day-1768-of-WW3-Zelensky-warns-that-Russia-is-preparing-massive-strikes-on-Ukraine-ahead-of-New-Years-ceasefire-a-word-that-apparently-has-no-meaning-whatsoever-to-Russians-This-is-your-Sunday-Ukraine-War-discussion",
+      "bloc": "western",
+      "date": "2026-12-27",
+      "datetime": "2026-12-27T13:00:00Z",
+      "leaders": [
+        "Vladimir Putin"
+      ],
+      "watch_terms": [
+        "Putin Ukraine ceasefire"
+      ],
+      "dimensions": [
+        "survival",
+        "impulsivity",
+        "narcissism"
       ],
       "variable_key": null,
       "event_type": "leader_watch_term",

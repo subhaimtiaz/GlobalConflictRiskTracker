@@ -1,6 +1,6 @@
 {
   "created": "2026-04-03T17:43:12.385Z",
-  "updated": "2026-12-28T05:26:03.043Z",
+  "updated": "2026-12-28T15:54:34.420Z",
   "retention_days": 30,
   "items": [
     {
@@ -4927,7 +4927,62 @@
       "_from": "newsapi",
       "first_seen": "2026-12-28T05:26:03.043Z",
       "run_id": "2026-12-28T05:26"
+    },
+    {
+      "headline": "Hezbollah confirms death of senior commander in Israeli strike",
+      "summary": "Hezbollah said on Dec. 27 that an Israeli strike killed one of the armed group's senior commanders south of Lebanon's capital.",
+      "source": "Hurriyet Daily News",
+      "url": "https://www.hurriyetdailynews.com/hezbollah-confirms-death-of-senior-commander-in-israeli-strike-231045",
+      "bloc": "western",
+      "date": "2026-12-27",
+      "datetime": "2026-12-27T06:21:26Z",
+      "leaders": [
+        "Mojtaba Khamenei",
+        "Donald J. Trump",
+        "Benjamin Netanyahu"
+      ],
+      "watch_terms": [
+        "Iran war ceasefire"
+      ],
+      "dimensions": [
+        "survival",
+        "impulsivity"
+      ],
+      "variable_key": "diplomaticChannels",
+      "event_type": "static_variable",
+      "escalation": 3,
+      "persian_only": false,
+      "_from": "newsapi",
+      "first_seen": "2026-12-28T15:54:34.420Z",
+      "run_id": "2026-12-28T15:54"
+    },
+    {
+      "headline": "Day 1,768 of WW3: Zelensky warns that Russia is preparing 'massive' strikes on Ukraine ahead of New Year's ceasefire, a word that apparently has no meaning whatsoever to Russians. This is your Sunday Ukraine War discussion [News]",
+      "summary": "Day 1,768 of WW3: Zelensky warns that Russia is preparing 'massive' strikes on Ukraine ahead of New Year's ceasefire, a word that apparently has no meaning whatsoever to Russians. This is your Sunday Ukraine War discussion",
+      "source": "Fark.com",
+      "url": "https://www.fark.com/comments/14304794/Day-1768-of-WW3-Zelensky-warns-that-Russia-is-preparing-massive-strikes-on-Ukraine-ahead-of-New-Years-ceasefire-a-word-that-apparently-has-no-meaning-whatsoever-to-Russians-This-is-your-Sunday-Ukraine-War-discussion",
+      "bloc": "western",
+      "date": "2026-12-27",
+      "datetime": "2026-12-27T13:00:00Z",
+      "leaders": [
+        "Vladimir Putin"
+      ],
+      "watch_terms": [
+        "Putin Ukraine ceasefire"
+      ],
+      "dimensions": [
+        "survival",
+        "impulsivity",
+        "narcissism"
+      ],
+      "variable_key": null,
+      "event_type": "leader_watch_term",
+      "escalation": 3,
+      "persian_only": false,
+      "_from": "newsapi",
+      "first_seen": "2026-12-28T15:54:34.420Z",
+      "run_id": "2026-12-28T15:54"
     }
   ],
-  "total_items_ever": 4177
+  "total_items_ever": 4179
 }

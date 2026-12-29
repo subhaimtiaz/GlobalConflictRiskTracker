@@ -1,5 +1,5 @@
 {
-  "ts": "2026-12-28T15:55:39.713Z",
+  "ts": "2026-12-29T01:37:53.359Z",
   "lookback_days": 7,
   "generated_by": "AGRA GitHub Action",
   "sources_used": {
@@ -8,9 +8,9 @@
     "claude": true
   },
   "live_variables": {
-    "oilPrice": 90,
-    "oilStress": 36,
-    "updatedAt": "2026-12-28T15:55:39.713Z"
+    "oilPrice": 91,
+    "oilStress": 39,
+    "updatedAt": "2026-12-29T01:37:53.359Z"
   },
   "items": [
     {
@@ -324,6 +324,30 @@
       "_from": "newsapi"
     },
     {
+      "headline": "Beijing’s Narrowing Window of Opportunity to Squeeze Taiwan",
+      "summary": "Guest post by Guermantes Lailari Most analysts expect Beijing to open a war over Taiwan with a massive amphibious landing.\nThe post Beijing’s Narrowing Window of Opportunity to Squeeze Taiwan appeared first on The Gateway Pundit.",
+      "source": "Thegatewaypundit.com",
+      "url": "https://www.thegatewaypundit.com/2026/12/beijings-narrowing-window-opportunity-squeeze-taiwan/",
+      "bloc": "western",
+      "date": "2026-12-27",
+      "datetime": "2026-12-27T21:40:27Z",
+      "leaders": [
+        "Xi Jinping"
+      ],
+      "watch_terms": [
+        "Xi Jinping China"
+      ],
+      "dimensions": [
+        "survival",
+        "impulsivity"
+      ],
+      "variable_key": null,
+      "event_type": "leader_watch_term",
+      "escalation": 2,
+      "persian_only": false,
+      "_from": "newsapi"
+    },
+    {
       "headline": "China’s Political and Economic Nightmare",
       "summary": "Jim Rickards says China may be on the verge of a breakdown...",
       "source": "Dailyreckoning.com",
@@ -396,84 +420,6 @@
       "_from": "newsapi"
     },
     {
-      "headline": "Oil supplies will stay down in 2027—will CO2 emissions?",
-      "summary": "Supplies are crunched, and oil and gas demand is lagging, but whether future CO2 emissions will decline is less certain",
-      "source": "Scientific American",
-      "url": "https://www.scientificamerican.com/article/oil-supplies-will-stay-down-in-2027-will-co2-emissions/",
-      "bloc": "western",
-      "date": "2026-12-21",
-      "datetime": "2026-12-21T12:00:00Z",
-      "leaders": [
-        "Mohammed bin Salman",
-        "Mojtaba Khamenei",
-        "Donald J. Trump"
-      ],
-      "watch_terms": [
-        "oil Brent crude"
-      ],
-      "dimensions": [
-        "survival",
-        "values"
-      ],
-      "variable_key": "oilPrice",
-      "event_type": "static_variable",
-      "escalation": 2,
-      "persian_only": false,
-      "_from": "newsapi"
-    },
-    {
-      "headline": "Current price of oil as of December 21, 2026",
-      "summary": "When oil prices change, it affects your energy costs—and even the price of everyday items. Here’s why.",
-      "source": "Fortune",
-      "url": "https://fortune.com/article/price-of-oil-12-21-2026/",
-      "bloc": "western",
-      "date": "2026-12-21",
-      "datetime": "2026-12-21T12:00:00Z",
-      "leaders": [
-        "Mohammed bin Salman",
-        "Mojtaba Khamenei",
-        "Donald J. Trump"
-      ],
-      "watch_terms": [
-        "oil Brent crude"
-      ],
-      "dimensions": [
-        "survival",
-        "values"
-      ],
-      "variable_key": "oilPrice",
-      "event_type": "static_variable",
-      "escalation": 2,
-      "persian_only": false,
-      "_from": "newsapi"
-    },
-    {
-      "headline": "Iran War: Peering Through the Informational Fog as Iran Resolves to Break the Blockade",
-      "summary": "Today's Iran war sighting: Iran has been setting more tankers than ever ablaze, yet Mr. Market is chill. What gives?",
-      "source": "Nakedcapitalism.com",
-      "url": "https://www.nakedcapitalism.com/2026/12/iran-war-peering-through-the-informational-fog-as-iran-resolves-to-break-the-blockade.html",
-      "bloc": "western",
-      "date": "2026-12-21",
-      "datetime": "2026-12-21T11:54:56Z",
-      "leaders": [
-        "Mohammed bin Salman",
-        "Mojtaba Khamenei",
-        "Donald J. Trump"
-      ],
-      "watch_terms": [
-        "oil Brent crude"
-      ],
-      "dimensions": [
-        "survival",
-        "values"
-      ],
-      "variable_key": "oilPrice",
-      "event_type": "static_variable",
-      "escalation": 2,
-      "persian_only": false,
-      "_from": "newsapi"
-    },
-    {
       "headline": "Newsmakers of 2026: Four figures who made the papers this year... and will next year too",
       "summary": "Four Irish Times correspondents focus on four individual newsmakers",
       "source": "The Irish Times",
@@ -497,31 +443,6 @@
       "variable_key": "nuclearSignalling",
       "event_type": "static_variable",
       "escalation": 4,
-      "persian_only": false,
-      "_from": "newsapi"
-    },
-    {
-      "headline": "Dmitry Trenin: Russia is moving closer to peace in Ukraine than to war with NATO",
-      "summary": "Dmitry Trenin reviews Russia’s foreign policy in 2026, prospects for ending the Ukraine war and the challenges to global security in 2027 Read Full Article at RT.com",
-      "source": "Rt-english.com",
-      "url": "https://rt-english.com/russia/650424-trenin-russia-foreign-policy-2026/",
-      "bloc": "western",
-      "date": "2026-12-21",
-      "datetime": "2026-12-21T21:38:54Z",
-      "leaders": [
-        "Vladimir Putin",
-        "Donald J. Trump"
-      ],
-      "watch_terms": [
-        "arms control New"
-      ],
-      "dimensions": [
-        "accountability",
-        "values"
-      ],
-      "variable_key": "armsControlArchitecture",
-      "event_type": "static_variable",
-      "escalation": 2,
       "persian_only": false,
       "_from": "newsapi"
     },

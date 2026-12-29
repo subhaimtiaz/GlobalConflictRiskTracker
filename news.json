@@ -1,5 +1,5 @@
 {
-  "ts": "2026-12-29T14:45:28.902Z",
+  "ts": "2026-12-29T23:16:38.536Z",
   "lookback_days": 7,
   "generated_by": "AGRA GitHub Action",
   "sources_used": {
@@ -8,11 +8,37 @@
     "claude": true
   },
   "live_variables": {
-    "oilPrice": 90,
-    "oilStress": 37,
-    "updatedAt": "2026-12-29T14:45:28.902Z"
+    "oilPrice": 89,
+    "oilStress": 35,
+    "updatedAt": "2026-12-29T23:16:38.536Z"
   },
   "items": [
+    {
+      "headline": "Middle East in 2026: How Washington’s war with Iran reshaped the region",
+      "summary": "The Iran war exposed the limits of US power in 2026 as Tehran resisted regime change and Middle Eastern states charted their own course Read Full Article at RT.com",
+      "source": "Rt-english.com",
+      "url": "https://rt-english.com/news/650619-middle-east-in-2026/",
+      "bloc": "western",
+      "date": "2026-12-28",
+      "datetime": "2026-12-28T20:06:36Z",
+      "leaders": [
+        "Mojtaba Khamenei",
+        "Donald J. Trump",
+        "Benjamin Netanyahu"
+      ],
+      "watch_terms": [
+        "Iran war ceasefire"
+      ],
+      "dimensions": [
+        "survival",
+        "impulsivity"
+      ],
+      "variable_key": "diplomaticChannels",
+      "event_type": "static_variable",
+      "escalation": 2,
+      "persian_only": false,
+      "_from": "newsapi"
+    },
     {
       "headline": "Once More Unto the Breach",
       "summary": "Happy post-Boxing Day Holiday Monday to readers in the British Isles, Canada, Australia and many other parts of the Commonwealth. Happy Brand New Kinetic Action Day to readers in the United States: Unmanned attack drones 90 miles from our shores are a",
@@ -114,32 +140,6 @@
       "variable_key": "diplomaticChannels",
       "event_type": "static_variable",
       "escalation": 2,
-      "persian_only": false,
-      "_from": "newsapi"
-    },
-    {
-      "headline": "As Trump again threatens Iran, what are the war’s prospects in 2027?",
-      "summary": "A likely breakthrough in diplomacy and more negative impacts on global energy trade are some of the predictions.",
-      "source": "Al Jazeera English",
-      "url": "https://www.aljazeera.com/news/2026/12/25/as-trump-again-threatens-iran-what-are-the-wars-prospects-in-2027",
-      "bloc": "regional",
-      "date": "2026-12-25",
-      "datetime": "2026-12-25T20:12:52Z",
-      "leaders": [
-        "Mojtaba Khamenei",
-        "Donald J. Trump",
-        "Benjamin Netanyahu"
-      ],
-      "watch_terms": [
-        "Iran war ceasefire"
-      ],
-      "dimensions": [
-        "survival",
-        "impulsivity"
-      ],
-      "variable_key": "diplomaticChannels",
-      "event_type": "static_variable",
-      "escalation": 3,
       "persian_only": false,
       "_from": "newsapi"
     },
@@ -274,13 +274,85 @@
       "_from": "newsapi"
     },
     {
-      "headline": "Congress was NOT consulted...",
-      "summary": "Congress was NOT consulted...\r\n\n \n \n \n (Top headline, 3rd story, link)\r\n\n \r\n\n \r\n\n \n Related stories:World Leaders Condemn Havana Military Operation...\r\n'State terrorism'...\r\nImpeachment cries ring out...\r\nWas Drone Program Threat?\r\nNow what?",
-      "source": "Washingtonsun.com",
-      "url": "https://www.washingtonsun.com/congress/democrats-trump-cuba-strikes-war-powers-funding",
+      "headline": "'Stunning': CNN Reporter Catches 'Crucial' Trump Admission In Aftermath Of Strike",
+      "summary": "CNN White House correspondent Alayna Treene seized on President Donald Trump's concession that he had no evidence Cuba was about to attack when he ordered a strike on Havana.\n\n\nTreene flagged the remark on CNN after Trump's news conference Monday at Mar-a-Lag…",
+      "source": "Crooksandliars.com",
+      "url": "https://crooksandliars.com/2026/12/stunning-cnn-reporter-catches-crucial",
       "bloc": "western",
       "date": "2026-12-28",
-      "datetime": "2026-12-28T14:34:36Z",
+      "datetime": "2026-12-28T22:52:36Z",
+      "leaders": [
+        "Donald J. Trump"
+      ],
+      "watch_terms": [
+        "Trump Iran war"
+      ],
+      "dimensions": [
+        "accountability",
+        "impulsivity"
+      ],
+      "variable_key": null,
+      "event_type": "leader_watch_term",
+      "escalation": 3,
+      "persian_only": false,
+      "_from": "newsapi"
+    },
+    {
+      "headline": "Did Trump Need Congressional Authorization for Military Strike on Cuba?",
+      "summary": "The U.S. military strike on Cuba on Dec. 28 has once again raised questions about whether the president could take such action without congressional authorization. Experts have told us that under an originalist interpretation of the Constitution, Congress wou…",
+      "source": "FactCheck.org",
+      "url": "https://www.factcheck.org/2026/12/did-trump-need-congressional-authorization-for-military-strike-on-cuba/",
+      "bloc": "western",
+      "date": "2026-12-28",
+      "datetime": "2026-12-28T22:48:42Z",
+      "leaders": [
+        "Donald J. Trump"
+      ],
+      "watch_terms": [
+        "Trump Iran war"
+      ],
+      "dimensions": [
+        "accountability",
+        "impulsivity"
+      ],
+      "variable_key": null,
+      "event_type": "leader_watch_term",
+      "escalation": 3,
+      "persian_only": false,
+      "_from": "newsapi"
+    },
+    {
+      "headline": "Democrats vow to rein in Trump’s military power after Cuba strikes",
+      "summary": "Democrats on Capitol Hill are planning to ratchet up scrutiny of a president they say has too often seen lawmakers as an afterthought.",
+      "source": "CNN",
+      "url": "https://www.cnn.com/2026/12/28/politics/democrats-trump-cuba-strikes-congress",
+      "bloc": "western",
+      "date": "2026-12-28",
+      "datetime": "2026-12-28T19:51:20Z",
+      "leaders": [
+        "Donald J. Trump"
+      ],
+      "watch_terms": [
+        "Trump Iran war"
+      ],
+      "dimensions": [
+        "accountability",
+        "impulsivity"
+      ],
+      "variable_key": null,
+      "event_type": "leader_watch_term",
+      "escalation": 3,
+      "persian_only": false,
+      "_from": "newsapi"
+    },
+    {
+      "headline": "What, if anything, can Congress do to stop Trump’s war with Cuba?",
+      "summary": "Lawmakers woke up today to discover that President Donald Trump has started another war. Early Monday morning, US warplanes bombed Cuban military facilities in Havana, despite bipartisan opposition to yet another Trump-led military campaign. This puts him on …",
+      "source": "Vox",
+      "url": "https://www.vox.com/politics/515878/trump-cuba-war-powers-resolution-congress-stop-constitution",
+      "bloc": "western",
+      "date": "2026-12-28",
+      "datetime": "2026-12-28T19:36:57Z",
       "leaders": [
         "Donald J. Trump"
       ],
@@ -298,13 +370,13 @@
       "_from": "newsapi"
     },
     {
-      "headline": "U.S. Conducts Precision Military Strike on Cuba",
-      "summary": "The United States launched military strikes against Cuba early Monday, Dec. 28, 2026, targeting a military facility and a naval shipyard in the Port of Havana, according to a statement by President Donald Trump posted on Truth Social. The strikes, which the p…",
-      "source": "Naturalnews.com",
-      "url": "https://www.naturalnews.com/2026-12-28-us-conducts-precision-military-strike-on-cuba.html",
+      "headline": "Democrats vow to quickly restrain Trump on Cuba once they take power in Congress",
+      "summary": "Democrats are pushing back on President Donald Trump's overnight strikes on Cuba just days before they take control of the House and Senate",
+      "source": "Abcnews.com",
+      "url": "https://abcnews.com/US/wireStory/democrats-vow-quickly-restrain-trump-cuba-power-congress-139218879",
       "bloc": "western",
       "date": "2026-12-28",
-      "datetime": "2026-12-28T06:00:00Z",
+      "datetime": "2026-12-28T19:28:30Z",
       "leaders": [
         "Donald J. Trump"
       ],
@@ -317,7 +389,7 @@
       ],
       "variable_key": null,
       "event_type": "leader_watch_term",
-      "escalation": 3,
+      "escalation": 2,
       "persian_only": false,
       "_from": "newsapi"
     },

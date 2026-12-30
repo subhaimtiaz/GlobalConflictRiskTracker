@@ -1,5 +1,5 @@
 {
-  "ts": "2026-12-30T05:36:36.121Z",
+  "ts": "2026-12-30T13:53:34.289Z",
   "lookback_days": 7,
   "generated_by": "AGRA GitHub Action",
   "sources_used": {
@@ -9,8 +9,8 @@
   },
   "live_variables": {
     "oilPrice": 88,
-    "oilStress": 34,
-    "updatedAt": "2026-12-30T05:36:36.121Z"
+    "oilStress": 33,
+    "updatedAt": "2026-12-30T13:53:34.289Z"
   },
   "items": [
     {
@@ -144,6 +144,84 @@
       "_from": "newsapi"
     },
     {
+      "headline": "Oil Prices Steady As Traders Weigh Attacks On Tankers In Strait of Hormuz",
+      "summary": "Any lift to prices from a U.S. military strike on Cuba on Monday was brief, though analysts said it added to global uncertainty.",
+      "source": "HuffPost",
+      "url": "https://www.huffpost.com/entry/oil-prices-steady-traders-weigh-attacks-tankers-in-strait-of-hormuz_n_6b33ab9ee4b08ac8409652d5",
+      "bloc": "western",
+      "date": "2026-12-29",
+      "datetime": "2026-12-29T12:51:58Z",
+      "leaders": [
+        "Mojtaba Khamenei",
+        "Mohammed bin Salman",
+        "Xi Jinping"
+      ],
+      "watch_terms": [
+        "Strait of Hormuz"
+      ],
+      "dimensions": [
+        "survival",
+        "impulsivity"
+      ],
+      "variable_key": null,
+      "event_type": "leader_watch_term",
+      "escalation": 3,
+      "persian_only": false,
+      "_from": "newsapi"
+    },
+    {
+      "headline": "Oil rises as Hormuz tanker attacks revive supply concerns",
+      "summary": "Oil prices rose around 1% today, as attacks on shipping in the Strait of Hormuz and renewed geopolitical tensions in the Gulf kept investors focused on supply risks.",
+      "source": "RTE",
+      "url": "https://www.rte.ie/news/business/2026/1229/1604213-world-oil-prices/",
+      "bloc": "western",
+      "date": "2026-12-29",
+      "datetime": "2026-12-29T09:49:03Z",
+      "leaders": [
+        "Mojtaba Khamenei",
+        "Mohammed bin Salman",
+        "Xi Jinping"
+      ],
+      "watch_terms": [
+        "Strait of Hormuz"
+      ],
+      "dimensions": [
+        "survival",
+        "impulsivity"
+      ],
+      "variable_key": null,
+      "event_type": "leader_watch_term",
+      "escalation": 3,
+      "persian_only": false,
+      "_from": "newsapi"
+    },
+    {
+      "headline": "Oil Prices Rise as Fresh Tanker Attacks Rock the Strait of Hormuz",
+      "summary": "Crude oil prices moved higher today after two new attacks on tankers in the Strait of Hormuz and a report of an Iranian naval drone that was destroyed by U.S. forces on suspicion of attempting to lay mines in the strait. At the time of writing, Brent crude wa…",
+      "source": "OilPrice.com",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Rise-as-Fresh-Tanker-Attacks-Rock-the-Strait-of-Hormuz.html",
+      "bloc": "western",
+      "date": "2026-12-29",
+      "datetime": "2026-12-29T06:30:00Z",
+      "leaders": [
+        "Mojtaba Khamenei",
+        "Mohammed bin Salman",
+        "Xi Jinping"
+      ],
+      "watch_terms": [
+        "Strait of Hormuz"
+      ],
+      "dimensions": [
+        "survival",
+        "impulsivity"
+      ],
+      "variable_key": null,
+      "event_type": "leader_watch_term",
+      "escalation": 3,
+      "persian_only": false,
+      "_from": "newsapi"
+    },
+    {
       "headline": "Oil prices rise as Hormuz tanker attacks revive supply concern",
       "summary": "NEW DELHI, Dec 29 : Oil prices rose on Tuesday, as attacks on shipping in the Strait of Hormuz and renewed geopolitical tensions in the Gulf kept investors focused on supply risks.Brent crude futures were up $1.06, or 1.2 per cent, at $91.21 a barrel by 0459 …",
       "source": "CNA",
@@ -196,80 +274,26 @@
       "_from": "newsapi"
     },
     {
-      "headline": "Iran reports new Hormuz tanker mine strikes: How do they impact India?",
-      "summary": "India's crude oil supply continues to be affected by the situation around the strait",
-      "source": "Business Standard",
-      "url": "https://www.business-standard.com/blueprint-defence-magazine/reports/iran-reports-new-hormuz-tanker-mine-strikes-how-do-they-impact-india-126122800764_1.html",
+      "headline": "Trump's Havana strike lights fuse on war powers showdown",
+      "summary": "Pete Hegseth says U.S. strikes destroyed Cuban attack drones threatening the homeland, as legal experts clash over Donald Trump's Article II war powers.",
+      "source": "Fox News",
+      "url": "https://www.foxnews.com/politics/trumps-havana-strike-lights-fuse-war-powers-showdown",
       "bloc": "western",
-      "date": "2026-12-28",
-      "datetime": "2026-12-28T11:31:16Z",
+      "date": "2026-12-29",
+      "datetime": "2026-12-29T10:00:38Z",
       "leaders": [
-        "Mojtaba Khamenei",
-        "Mohammed bin Salman",
-        "Xi Jinping"
+        "Donald J. Trump"
       ],
       "watch_terms": [
-        "Strait of Hormuz"
+        "Trump Iran war"
       ],
       "dimensions": [
-        "survival",
+        "accountability",
         "impulsivity"
       ],
       "variable_key": null,
       "event_type": "leader_watch_term",
       "escalation": 3,
-      "persian_only": false,
-      "_from": "newsapi"
-    },
-    {
-      "headline": "Strait of Hormuz Latest News Update: Iran Claims Tankers Ablaze After Mine Strikes as Oil Holds Near $90",
-      "summary": "Iran has intensified attacks on commercial shipping near the Strait of Hormuz, with conflicting claims of tanker fires, while confirmed strikes and sharply reduced traffic fuel concerns about energy supplies.",
-      "source": "Ibtimes.com.au",
-      "url": "https://www.ibtimes.com.au/iran-attacks-shipping-strait-hormuz-1881866",
-      "bloc": "western",
-      "date": "2026-12-25",
-      "datetime": "2026-12-25T15:05:39Z",
-      "leaders": [
-        "Mojtaba Khamenei",
-        "Mohammed bin Salman",
-        "Xi Jinping"
-      ],
-      "watch_terms": [
-        "Strait of Hormuz"
-      ],
-      "dimensions": [
-        "survival",
-        "impulsivity"
-      ],
-      "variable_key": null,
-      "event_type": "leader_watch_term",
-      "escalation": 3,
-      "persian_only": false,
-      "_from": "newsapi"
-    },
-    {
-      "headline": "Two Indian crew missing after tankers struck off Oman coast",
-      "summary": "Iran's military officials say at least three tankers struck naval mines in the Strait of Hormuz on Thursday.",
-      "source": "Al Jazeera English",
-      "url": "https://www.aljazeera.com/news/2026/12/24/two-indian-crew-missing-after-tankers-struck-off-oman-coast",
-      "bloc": "regional",
-      "date": "2026-12-24",
-      "datetime": "2026-12-24T16:04:11Z",
-      "leaders": [
-        "Mojtaba Khamenei",
-        "Mohammed bin Salman",
-        "Xi Jinping"
-      ],
-      "watch_terms": [
-        "Strait of Hormuz"
-      ],
-      "dimensions": [
-        "survival",
-        "impulsivity"
-      ],
-      "variable_key": null,
-      "event_type": "leader_watch_term",
-      "escalation": 2,
       "persian_only": false,
       "_from": "newsapi"
     },
@@ -370,30 +394,6 @@
       "_from": "newsapi"
     },
     {
-      "headline": "What, if anything, can Congress do to stop Trump’s war with Cuba?",
-      "summary": "Lawmakers woke up today to discover that President Donald Trump has started another war. Early Monday morning, US warplanes bombed Cuban military facilities in Havana, despite bipartisan opposition to yet another Trump-led military campaign. This puts him on …",
-      "source": "Vox",
-      "url": "https://www.vox.com/politics/515878/trump-cuba-war-powers-resolution-congress-stop-constitution",
-      "bloc": "western",
-      "date": "2026-12-28",
-      "datetime": "2026-12-28T19:36:57Z",
-      "leaders": [
-        "Donald J. Trump"
-      ],
-      "watch_terms": [
-        "Trump Iran war"
-      ],
-      "dimensions": [
-        "accountability",
-        "impulsivity"
-      ],
-      "variable_key": null,
-      "event_type": "leader_watch_term",
-      "escalation": 2,
-      "persian_only": false,
-      "_from": "newsapi"
-    },
-    {
       "headline": "Day 1,768 of WW3: Zelensky warns that Russia is preparing 'massive' strikes on Ukraine ahead of New Year's ceasefire, a word that apparently has no meaning whatsoever to Russians. This is your Sunday Ukraine War discussion [News]",
       "summary": "Day 1,768 of WW3: Zelensky warns that Russia is preparing 'massive' strikes on Ukraine ahead of New Year's ceasefire, a word that apparently has no meaning whatsoever to Russians. This is your Sunday Ukraine War discussion",
       "source": "Fark.com",
@@ -436,6 +436,30 @@
         "survival",
         "impulsivity",
         "narcissism"
+      ],
+      "variable_key": null,
+      "event_type": "leader_watch_term",
+      "escalation": 2,
+      "persian_only": false,
+      "_from": "newsapi"
+    },
+    {
+      "headline": "The Yalta 2.0 conspiracy: How Trump, Putin and Xi Are secretly dividing the world’s spheres of influence",
+      "summary": "In a spectacle that would make the ghosts of Yalta shudder, President Donald Trump, Russian President Vladimir Putin and Chinese President Xi Jinping recently gathered in Shenzhen for the most consequential three-way summit since Franklin Roosevelt, Winston C…",
+      "source": "Naturalnews.com",
+      "url": "https://www.naturalnews.com/2026-12-29-how-trump-putin-xi-secretly-dividing-world.html",
+      "bloc": "western",
+      "date": "2026-12-29",
+      "datetime": "2026-12-29T06:00:00Z",
+      "leaders": [
+        "Xi Jinping"
+      ],
+      "watch_terms": [
+        "Xi Jinping China"
+      ],
+      "dimensions": [
+        "survival",
+        "impulsivity"
       ],
       "variable_key": null,
       "event_type": "leader_watch_term",
@@ -511,6 +535,32 @@
       ],
       "variable_key": null,
       "event_type": "leader_watch_term",
+      "escalation": 2,
+      "persian_only": false,
+      "_from": "newsapi"
+    },
+    {
+      "headline": "From the jet fuel crunch to AI frenzy: 8 charts that defined the year in global markets",
+      "summary": "From oil and jet fuel to Nvidia, gold and government bonds, eight charts show how the Iran war and the AI boom reshaped global markets in 2026.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/29/global-markets-year-in-charts.html",
+      "bloc": "western",
+      "date": "2026-12-29",
+      "datetime": "2026-12-29T06:20:47Z",
+      "leaders": [
+        "Mohammed bin Salman",
+        "Mojtaba Khamenei",
+        "Donald J. Trump"
+      ],
+      "watch_terms": [
+        "oil Brent crude"
+      ],
+      "dimensions": [
+        "survival",
+        "values"
+      ],
+      "variable_key": "oilPrice",
+      "event_type": "static_variable",
       "escalation": 2,
       "persian_only": false,
       "_from": "newsapi"
@@ -685,6 +735,28 @@
       "variable_key": null,
       "event_type": "infrastructure_attack",
       "escalation": 3,
+      "persian_only": false,
+      "_from": "newsapi"
+    },
+    {
+      "headline": "Tuesday: Hili dialogue",
+      "summary": "Welcome to The Cruelest Day: Tuesday, December 29, 2026, the fifth and penultimate day of Coynezaa. It’s also National Pepper Pot Day, celebrating a soup I’ve never had.  And never will, since it includes the dreaded tripe. From Wikipedia: Pepper pot soup is …",
+      "source": "Whyevolutionistrue.com",
+      "url": "https://whyevolutionistrue.com/2026/12/29/tuesday-hili-dialogue-610/",
+      "bloc": "western",
+      "date": "2026-12-29",
+      "datetime": "2026-12-29T12:45:15Z",
+      "leaders": [],
+      "watch_terms": [
+        "airstrike missile drone"
+      ],
+      "dimensions": [
+        "impulsivity",
+        "survival"
+      ],
+      "variable_key": null,
+      "event_type": "regional_strike",
+      "escalation": 2,
       "persian_only": false,
       "_from": "newsapi"
     },

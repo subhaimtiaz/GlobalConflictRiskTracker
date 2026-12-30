@@ -1,5 +1,5 @@
 {
-  "ts": "2026-12-29T23:16:38.536Z",
+  "ts": "2026-12-30T05:36:36.121Z",
   "lookback_days": 7,
   "generated_by": "AGRA GitHub Action",
   "sources_used": {
@@ -8,11 +8,37 @@
     "claude": true
   },
   "live_variables": {
-    "oilPrice": 89,
-    "oilStress": 35,
-    "updatedAt": "2026-12-29T23:16:38.536Z"
+    "oilPrice": 88,
+    "oilStress": 34,
+    "updatedAt": "2026-12-30T05:36:36.121Z"
   },
   "items": [
+    {
+      "headline": "Trump attacks Cuba to escape the humiliation of defeat in Iran",
+      "summary": "Trump has made violations of international law a method of government and exposed entire peoples to violence",
+      "source": "Juancole.com",
+      "url": "https://www.juancole.com/2026/12/attacks-escape-humiliation.html",
+      "bloc": "western",
+      "date": "2026-12-29",
+      "datetime": "2026-12-29T05:06:54Z",
+      "leaders": [
+        "Mojtaba Khamenei",
+        "Donald J. Trump",
+        "Benjamin Netanyahu"
+      ],
+      "watch_terms": [
+        "Iran war ceasefire"
+      ],
+      "dimensions": [
+        "survival",
+        "impulsivity"
+      ],
+      "variable_key": "diplomaticChannels",
+      "event_type": "static_variable",
+      "escalation": 3,
+      "persian_only": false,
+      "_from": "newsapi"
+    },
     {
       "headline": "Middle East in 2026: How Washington’s war with Iran reshaped the region",
       "summary": "The Iran war exposed the limits of US power in 2026 as Tehran resisted regime change and Middle Eastern states charted their own course Read Full Article at RT.com",
@@ -118,28 +144,28 @@
       "_from": "newsapi"
     },
     {
-      "headline": "The pressure-cooker year of ‘epic fury’, emergency plans and Euro-bashing",
-      "summary": "In a weird 2026, distinguishing between friends and enemies, ‘doomerism’ and real risks, was a murky affair. But had we really emotionally checked out?",
-      "source": "The Irish Times",
-      "url": "https://www.irishtimes.com/life-style/people/2026/12/26/the-pressure-cooker-year-of-epic-fury-emergency-plans-and-euro-bashing/",
+      "headline": "Oil prices rise as Hormuz tanker attacks revive supply concern",
+      "summary": "NEW DELHI, Dec 29 : Oil prices rose on Tuesday, as attacks on shipping in the Strait of Hormuz and renewed geopolitical tensions in the Gulf kept investors focused on supply risks.Brent crude futures were up $1.06, or 1.2 per cent, at $91.21 a barrel by 0459 …",
+      "source": "CNA",
+      "url": "https://www.channelnewsasia.com/business/oil-prices-rise-hormuz-tanker-attacks-revive-supply-concern-6740511",
       "bloc": "western",
-      "date": "2026-12-26",
-      "datetime": "2026-12-26T06:00:00Z",
+      "date": "2026-12-29",
+      "datetime": "2026-12-29T01:44:44Z",
       "leaders": [
         "Mojtaba Khamenei",
-        "Donald J. Trump",
-        "Benjamin Netanyahu"
+        "Mohammed bin Salman",
+        "Xi Jinping"
       ],
       "watch_terms": [
-        "Iran war ceasefire"
+        "Strait of Hormuz"
       ],
       "dimensions": [
         "survival",
         "impulsivity"
       ],
-      "variable_key": "diplomaticChannels",
-      "event_type": "static_variable",
-      "escalation": 2,
+      "variable_key": null,
+      "event_type": "leader_watch_term",
+      "escalation": 3,
       "persian_only": false,
       "_from": "newsapi"
     },
@@ -248,23 +274,21 @@
       "_from": "newsapi"
     },
     {
-      "headline": "Oil prices fall over 3% as Trump rules out immediate action against Iran",
-      "summary": "Brent settles at $90.65 a barrel and WTI at $81.29, as a firmer dollar and rising US crude inventories add to downward pressure in thin holiday trading",
+      "headline": "Democrats vow to restrain Trump on Cuba once they take power in US Congress",
+      "summary": "Democrats, who will control US Congress in less than a week, furiously pushed back on President Donald Trump's overnight strikes on Cuba, making clear that they will use their new powers in the majority to try and prevent further military action.\nIncoming Sen…",
       "source": "Business Standard",
-      "url": "https://www.business-standard.com/markets/commodities/oil-prices-fall-over-3-as-trump-rules-out-immediate-action-against-iran-126122400042_1.html",
+      "url": "https://www.business-standard.com/world-news/democrats-vow-to-restrain-trump-on-cuba-once-they-take-power-in-us-congress-126122900020_1.html",
       "bloc": "western",
-      "date": "2026-12-24",
-      "datetime": "2026-12-24T03:35:45Z",
+      "date": "2026-12-29",
+      "datetime": "2026-12-29T02:25:37Z",
       "leaders": [
-        "Mojtaba Khamenei",
-        "Mohammed bin Salman",
-        "Xi Jinping"
+        "Donald J. Trump"
       ],
       "watch_terms": [
-        "Strait of Hormuz"
+        "Trump Iran war"
       ],
       "dimensions": [
-        "survival",
+        "accountability",
         "impulsivity"
       ],
       "variable_key": null,
@@ -370,30 +394,6 @@
       "_from": "newsapi"
     },
     {
-      "headline": "Democrats vow to quickly restrain Trump on Cuba once they take power in Congress",
-      "summary": "Democrats are pushing back on President Donald Trump's overnight strikes on Cuba just days before they take control of the House and Senate",
-      "source": "Abcnews.com",
-      "url": "https://abcnews.com/US/wireStory/democrats-vow-quickly-restrain-trump-cuba-power-congress-139218879",
-      "bloc": "western",
-      "date": "2026-12-28",
-      "datetime": "2026-12-28T19:28:30Z",
-      "leaders": [
-        "Donald J. Trump"
-      ],
-      "watch_terms": [
-        "Trump Iran war"
-      ],
-      "dimensions": [
-        "accountability",
-        "impulsivity"
-      ],
-      "variable_key": null,
-      "event_type": "leader_watch_term",
-      "escalation": 2,
-      "persian_only": false,
-      "_from": "newsapi"
-    },
-    {
       "headline": "Day 1,768 of WW3: Zelensky warns that Russia is preparing 'massive' strikes on Ukraine ahead of New Year's ceasefire, a word that apparently has no meaning whatsoever to Russians. This is your Sunday Ukraine War discussion [News]",
       "summary": "Day 1,768 of WW3: Zelensky warns that Russia is preparing 'massive' strikes on Ukraine ahead of New Year's ceasefire, a word that apparently has no meaning whatsoever to Russians. This is your Sunday Ukraine War discussion",
       "source": "Fark.com",
@@ -419,13 +419,13 @@
       "_from": "newsapi"
     },
     {
-      "headline": "Cornered into Conflict: The nuclear spring (VIDEOS, PHOTOS)",
-      "summary": "In early 2026, France’s nuclear expansion stalled peace talks and bought Ukraine time to prepare for a bombing campaign against Russia Read Full Article at RT.com",
-      "source": "Rt-english.com",
-      "url": "https://rt-english.com/news/650406-ukraine-conflict-macron-nuclear-escalation/",
+      "headline": "The pressure-cooker year of ‘epic fury’, emergency plans and Euro-bashing",
+      "summary": "In a weird 2026, distinguishing between friends and enemies, ‘doomerism’ and real risks, was a murky affair. But had we really emotionally checked out?",
+      "source": "The Irish Times",
+      "url": "https://www.irishtimes.com/life-style/people/2026/12/26/the-pressure-cooker-year-of-epic-fury-emergency-plans-and-euro-bashing/",
       "bloc": "western",
-      "date": "2026-12-22",
-      "datetime": "2026-12-22T09:46:28Z",
+      "date": "2026-12-26",
+      "datetime": "2026-12-26T06:00:00Z",
       "leaders": [
         "Vladimir Putin"
       ],
@@ -439,7 +439,7 @@
       ],
       "variable_key": null,
       "event_type": "leader_watch_term",
-      "escalation": 4,
+      "escalation": 2,
       "persian_only": false,
       "_from": "newsapi"
     },
@@ -516,25 +516,27 @@
       "_from": "newsapi"
     },
     {
-      "headline": "Is Japan’s $410bn defence overhaul aimed at countering China?",
-      "summary": "Tokyo to spend billions on defence as it announces plan amid growing military challenges in the Asia Pacific.",
-      "source": "Al Jazeera English",
-      "url": "https://www.aljazeera.com/news-analysis/2026/12/22/is-japans-410bn-defence-overhaul-aimed-at-countering-china",
-      "bloc": "regional",
-      "date": "2026-12-22",
-      "datetime": "2026-12-22T10:24:45Z",
+      "headline": "The Crude Imperative: The Petro-Centric State of US Foreign Policy in the Middle East",
+      "summary": "For decades, Washington has operated under a recurring and comforting illusion: the United States could eventually pivot eastward and leave the Middle East in the hands of its proxies.  Advances in fracking – the “Shale Revolution” – of the early-2000s transf…",
+      "source": "Antiwar.com",
+      "url": "https://original.antiwar.com/reza_behnam/2026/12/28/the-crude-imperative-the-petro-centric-state-of-us-foreign-policy-in-the-middle-east/",
+      "bloc": "western",
+      "date": "2026-12-29",
+      "datetime": "2026-12-29T00:00:34Z",
       "leaders": [
-        "Xi Jinping"
+        "Mohammed bin Salman",
+        "Mojtaba Khamenei",
+        "Donald J. Trump"
       ],
       "watch_terms": [
-        "Xi Jinping China"
+        "oil Brent crude"
       ],
       "dimensions": [
         "survival",
-        "impulsivity"
+        "values"
       ],
-      "variable_key": null,
-      "event_type": "leader_watch_term",
+      "variable_key": "oilPrice",
+      "event_type": "static_variable",
       "escalation": 2,
       "persian_only": false,
       "_from": "newsapi"
@@ -671,29 +673,6 @@
       "bloc": "western",
       "date": "2026-12-23",
       "datetime": "2026-12-23T16:30:10Z",
-      "leaders": [],
-      "watch_terms": [
-        "oil refinery port"
-      ],
-      "dimensions": [
-        "survival",
-        "impulsivity",
-        "accountability"
-      ],
-      "variable_key": null,
-      "event_type": "infrastructure_attack",
-      "escalation": 3,
-      "persian_only": false,
-      "_from": "newsapi"
-    },
-    {
-      "headline": "Saudi Port Attacked as Houthis Step Up Strikes",
-      "summary": "The Houthis struck the Jazan port on Saudi Arabia's Red Sea coast.",
-      "source": "Rigzone",
-      "url": "https://www.rigzone.com/news/wire/saudi_port_attacked_as_houthis_step_up_strikes-22-dec-2026-185375-article/",
-      "bloc": "western",
-      "date": "2026-12-22",
-      "datetime": "2026-12-22T14:55:38Z",
       "leaders": [],
       "watch_terms": [
         "oil refinery port"

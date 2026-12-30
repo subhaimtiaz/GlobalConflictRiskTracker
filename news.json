@@ -1,5 +1,5 @@
 {
-  "ts": "2026-12-30T13:53:34.289Z",
+  "ts": "2026-12-30T23:25:57.219Z",
   "lookback_days": 7,
   "generated_by": "AGRA GitHub Action",
   "sources_used": {
@@ -8,9 +8,9 @@
     "claude": true
   },
   "live_variables": {
-    "oilPrice": 88,
-    "oilStress": 33,
-    "updatedAt": "2026-12-30T13:53:34.289Z"
+    "oilPrice": 86,
+    "oilStress": 29,
+    "updatedAt": "2026-12-30T23:25:57.219Z"
   },
   "items": [
     {
@@ -144,6 +144,32 @@
       "_from": "newsapi"
     },
     {
+      "headline": "Texas oil tycoon warns people may be ‘severely underestimating’ the Cuba conflict’s risk to crude",
+      "summary": "Brent fell 0.7% the day the U.S. struck Havana. The bigger exposure is offshore, where 2,000 to 2,500 commercial vessels pass through the Straits of Florida each month.",
+      "source": "Fortune",
+      "url": "https://fortune.com/2026/12/29/cuba-strikes-oil-prices-cody-campbell-shipping-risk/",
+      "bloc": "western",
+      "date": "2026-12-29",
+      "datetime": "2026-12-29T18:46:14Z",
+      "leaders": [
+        "Mojtaba Khamenei",
+        "Mohammed bin Salman",
+        "Xi Jinping"
+      ],
+      "watch_terms": [
+        "Strait of Hormuz"
+      ],
+      "dimensions": [
+        "survival",
+        "impulsivity"
+      ],
+      "variable_key": null,
+      "event_type": "leader_watch_term",
+      "escalation": 2,
+      "persian_only": false,
+      "_from": "newsapi"
+    },
+    {
       "headline": "Oil Prices Steady As Traders Weigh Attacks On Tankers In Strait of Hormuz",
       "summary": "Any lift to prices from a U.S. military strike on Cuba on Monday was brief, though analysts said it added to global uncertainty.",
       "source": "HuffPost",
@@ -244,32 +270,6 @@
       "variable_key": null,
       "event_type": "leader_watch_term",
       "escalation": 3,
-      "persian_only": false,
-      "_from": "newsapi"
-    },
-    {
-      "headline": "MARK ALMOND: Trump is behaving like a senile old man whose half-cocked war with Cuba could end in a hostage crisis",
-      "summary": "The president should have acted comprehensively to remove the island's brutal communist regime quickly and decisively",
-      "source": "Dailymail.com",
-      "url": "https://www.dailymail.com/opinion/uk/article-16397583/Trump-Cuba-senile-hostages-war.html",
-      "bloc": "western",
-      "date": "2026-12-28",
-      "datetime": "2026-12-28T13:51:27Z",
-      "leaders": [
-        "Mojtaba Khamenei",
-        "Mohammed bin Salman",
-        "Xi Jinping"
-      ],
-      "watch_terms": [
-        "Strait of Hormuz"
-      ],
-      "dimensions": [
-        "survival",
-        "impulsivity"
-      ],
-      "variable_key": null,
-      "event_type": "leader_watch_term",
-      "escalation": 2,
       "persian_only": false,
       "_from": "newsapi"
     },
@@ -444,6 +444,30 @@
       "_from": "newsapi"
     },
     {
+      "headline": "Trump’s Cuba strike raises concerns for Taiwan | Honolulu Star-Advertiser",
+      "summary": "TAIPEI >> President Donald Trump’s strike against Cuba could bolster Beijing’s campaign to absorb Taiwan by lending weight to an idea that China has applied to its own region: that a great power can impose its will on neighbors.",
+      "source": "Honolulu Star-Advertiser",
+      "url": "https://www.staradvertiser.com/2026/12/29/breaking-news/trumps-cuba-strike-raises-concerns-for-taiwan/",
+      "bloc": "western",
+      "date": "2026-12-29",
+      "datetime": "2026-12-29T21:22:58Z",
+      "leaders": [
+        "Xi Jinping"
+      ],
+      "watch_terms": [
+        "Xi Jinping China"
+      ],
+      "dimensions": [
+        "survival",
+        "impulsivity"
+      ],
+      "variable_key": null,
+      "event_type": "leader_watch_term",
+      "escalation": 3,
+      "persian_only": false,
+      "_from": "newsapi"
+    },
+    {
       "headline": "The Yalta 2.0 conspiracy: How Trump, Putin and Xi Are secretly dividing the world’s spheres of influence",
       "summary": "In a spectacle that would make the ghosts of Yalta shudder, President Donald Trump, Russian President Vladimir Putin and Chinese President Xi Jinping recently gathered in Shenzhen for the most consequential three-way summit since Franklin Roosevelt, Winston C…",
       "source": "Naturalnews.com",
@@ -516,25 +540,27 @@
       "_from": "newsapi"
     },
     {
-      "headline": "A leaked G20 note shows China's true position on Taiwan",
-      "summary": "A simple photograph has accidentally shown just how important the issue of Taiwan is to China, and an off-the-cuff comment has indicated the US might be changing its stance.",
-      "source": "ABC News (AU)",
-      "url": "https://www.abc.net.au/news/2026-12-24/china-rewrite-the-rules-on-taiwan-for-reunification-strategy/107523702",
+      "headline": "Wars Cost Energy Importers $680 Billion in Extra Fuel Costs",
+      "summary": "Energy importers have paid $680 billion more on buying crude oil, natural gas, and fuels this year as the Iran war and the crippled Russian refining capacity hiked benchmark oil and gas prices to 2022 highs and fuel prices to record highs in many countries. T…",
+      "source": "OilPrice.com",
+      "url": "https://oilprice.com/Energy/Energy-General/Wars-Cost-Energy-Importers-680-Billion-in-Extra-Fuel-Costs.html",
       "bloc": "western",
-      "date": "2026-12-23",
-      "datetime": "2026-12-23T18:00:00Z",
+      "date": "2026-12-29",
+      "datetime": "2026-12-29T21:00:00Z",
       "leaders": [
-        "Xi Jinping"
+        "Mohammed bin Salman",
+        "Mojtaba Khamenei",
+        "Donald J. Trump"
       ],
       "watch_terms": [
-        "Xi Jinping China"
+        "oil Brent crude"
       ],
       "dimensions": [
         "survival",
-        "impulsivity"
+        "values"
       ],
-      "variable_key": null,
-      "event_type": "leader_watch_term",
+      "variable_key": "oilPrice",
+      "event_type": "static_variable",
       "escalation": 2,
       "persian_only": false,
       "_from": "newsapi"

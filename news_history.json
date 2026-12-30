@@ -1,6 +1,6 @@
 {
   "created": "2026-04-03T17:43:12.385Z",
-  "updated": "2026-12-30T13:52:29.031Z",
+  "updated": "2026-12-30T23:24:51.951Z",
   "retention_days": 30,
   "items": [
     {
@@ -5511,7 +5511,89 @@
       "_from": "newsapi",
       "first_seen": "2026-12-30T13:52:29.031Z",
       "run_id": "2026-12-30T13:52"
+    },
+    {
+      "headline": "Texas oil tycoon warns people may be ‘severely underestimating’ the Cuba conflict’s risk to crude",
+      "summary": "Brent fell 0.7% the day the U.S. struck Havana. The bigger exposure is offshore, where 2,000 to 2,500 commercial vessels pass through the Straits of Florida each month.",
+      "source": "Fortune",
+      "url": "https://fortune.com/2026/12/29/cuba-strikes-oil-prices-cody-campbell-shipping-risk/",
+      "bloc": "western",
+      "date": "2026-12-29",
+      "datetime": "2026-12-29T18:46:14Z",
+      "leaders": [
+        "Mojtaba Khamenei",
+        "Mohammed bin Salman",
+        "Xi Jinping"
+      ],
+      "watch_terms": [
+        "Strait of Hormuz"
+      ],
+      "dimensions": [
+        "survival",
+        "impulsivity"
+      ],
+      "variable_key": null,
+      "event_type": "leader_watch_term",
+      "escalation": 2,
+      "persian_only": false,
+      "_from": "newsapi",
+      "first_seen": "2026-12-30T23:24:51.951Z",
+      "run_id": "2026-12-30T23:24"
+    },
+    {
+      "headline": "Trump’s Cuba strike raises concerns for Taiwan | Honolulu Star-Advertiser",
+      "summary": "TAIPEI >> President Donald Trump’s strike against Cuba could bolster Beijing’s campaign to absorb Taiwan by lending weight to an idea that China has applied to its own region: that a great power can impose its will on neighbors.",
+      "source": "Honolulu Star-Advertiser",
+      "url": "https://www.staradvertiser.com/2026/12/29/breaking-news/trumps-cuba-strike-raises-concerns-for-taiwan/",
+      "bloc": "western",
+      "date": "2026-12-29",
+      "datetime": "2026-12-29T21:22:58Z",
+      "leaders": [
+        "Xi Jinping"
+      ],
+      "watch_terms": [
+        "Xi Jinping China"
+      ],
+      "dimensions": [
+        "survival",
+        "impulsivity"
+      ],
+      "variable_key": null,
+      "event_type": "leader_watch_term",
+      "escalation": 3,
+      "persian_only": false,
+      "_from": "newsapi",
+      "first_seen": "2026-12-30T23:24:51.951Z",
+      "run_id": "2026-12-30T23:24"
+    },
+    {
+      "headline": "Wars Cost Energy Importers $680 Billion in Extra Fuel Costs",
+      "summary": "Energy importers have paid $680 billion more on buying crude oil, natural gas, and fuels this year as the Iran war and the crippled Russian refining capacity hiked benchmark oil and gas prices to 2022 highs and fuel prices to record highs in many countries. T…",
+      "source": "OilPrice.com",
+      "url": "https://oilprice.com/Energy/Energy-General/Wars-Cost-Energy-Importers-680-Billion-in-Extra-Fuel-Costs.html",
+      "bloc": "western",
+      "date": "2026-12-29",
+      "datetime": "2026-12-29T21:00:00Z",
+      "leaders": [
+        "Mohammed bin Salman",
+        "Mojtaba Khamenei",
+        "Donald J. Trump"
+      ],
+      "watch_terms": [
+        "oil Brent crude"
+      ],
+      "dimensions": [
+        "survival",
+        "values"
+      ],
+      "variable_key": "oilPrice",
+      "event_type": "static_variable",
+      "escalation": 2,
+      "persian_only": false,
+      "_from": "newsapi",
+      "first_seen": "2026-12-30T23:24:51.951Z",
+      "run_id": "2026-12-30T23:24"
     }
   ],
-  "total_items_ever": 4205
+  "total_items_ever": 4208
 }

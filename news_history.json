@@ -1,6 +1,6 @@
 {
   "created": "2026-04-03T17:43:12.385Z",
-  "updated": "2026-12-31T14:04:38.551Z",
+  "updated": "2026-12-31T23:16:52.346Z",
   "retention_days": 30,
   "items": [
     {
@@ -5595,7 +5595,169 @@
       "_from": "newsapi",
       "first_seen": "2026-12-31T14:04:38.551Z",
       "run_id": "2026-12-31T14:04"
+    },
+    {
+      "headline": "Pentagon: Chinese firms helped Iran rebuild missiles, aided Houthis",
+      "summary": "Chinese companies reportedly helped Iran rebuild its missile capabilities and aided the Houthis, while Beijing's relations with Israel deteriorated.",
+      "source": "Israelnationalnews.com",
+      "url": "https://www.israelnationalnews.com/news/440025",
+      "bloc": "western",
+      "date": "2026-12-30",
+      "datetime": "2026-12-30T20:03:00Z",
+      "leaders": [
+        "Mojtaba Khamenei",
+        "Donald J. Trump",
+        "Benjamin Netanyahu"
+      ],
+      "watch_terms": [
+        "Iran war ceasefire"
+      ],
+      "dimensions": [
+        "survival",
+        "impulsivity"
+      ],
+      "variable_key": "diplomaticChannels",
+      "event_type": "static_variable",
+      "escalation": 3,
+      "persian_only": false,
+      "_from": "newsapi",
+      "first_seen": "2026-12-31T23:16:52.346Z",
+      "run_id": "2026-12-31T23:16"
+    },
+    {
+      "headline": "Year in Review: How the Strait of Hormuz Became Shipping’s Defining Crisis of 2026",
+      "summary": "Since the start of the Iran war, repeated pledges of a reopening have failed to restore normal service as shipping companies avoid the conflict-ridden conduit.",
+      "source": "WWD",
+      "url": "https://wwd.com/sourcing-journal/logistics/year-in-review-strait-of-hormuz-2026-iran-war-disruptions-cargo-1239515186/",
+      "bloc": "western",
+      "date": "2026-12-30",
+      "datetime": "2026-12-30T17:00:00Z",
+      "leaders": [
+        "Mojtaba Khamenei",
+        "Mohammed bin Salman",
+        "Xi Jinping"
+      ],
+      "watch_terms": [
+        "Strait of Hormuz"
+      ],
+      "dimensions": [
+        "survival",
+        "impulsivity"
+      ],
+      "variable_key": null,
+      "event_type": "leader_watch_term",
+      "escalation": 2,
+      "persian_only": false,
+      "_from": "newsapi",
+      "first_seen": "2026-12-31T23:16:52.346Z",
+      "run_id": "2026-12-31T23:16"
+    },
+    {
+      "headline": "Did Obama drop more than 26K bombs without approval from Congress?",
+      "summary": "The claim about Obama’s military action across seven countries recirculated amid debates over the legality of Trump's strikes on Cuba.",
+      "source": "Snopes.com",
+      "url": "https://www.snopes.com/news/2026/12/30/obama-bombs-congressional-approval/",
+      "bloc": "western",
+      "date": "2026-12-30",
+      "datetime": "2026-12-30T21:21:00Z",
+      "leaders": [
+        "Donald J. Trump"
+      ],
+      "watch_terms": [
+        "Trump Iran war"
+      ],
+      "dimensions": [
+        "accountability",
+        "impulsivity"
+      ],
+      "variable_key": null,
+      "event_type": "leader_watch_term",
+      "escalation": 2,
+      "persian_only": false,
+      "_from": "newsapi",
+      "first_seen": "2026-12-31T23:16:52.346Z",
+      "run_id": "2026-12-31T23:16"
+    },
+    {
+      "headline": "Trump Collects Cuba Endorsements at Mar-a-Lago",
+      "summary": "Latin American leaders offered rare praise for U.S. strikes on the island.",
+      "source": "Foreign Policy",
+      "url": "https://foreignpolicy.com/2026/12/30/trump-cuba-strikes-rubio-shield-americas-mar-lago/",
+      "bloc": "western",
+      "date": "2026-12-30",
+      "datetime": "2026-12-30T22:14:02Z",
+      "leaders": [
+        "Vladimir Putin"
+      ],
+      "watch_terms": [
+        "Putin Ukraine ceasefire"
+      ],
+      "dimensions": [
+        "survival",
+        "impulsivity",
+        "narcissism"
+      ],
+      "variable_key": null,
+      "event_type": "leader_watch_term",
+      "escalation": 2,
+      "persian_only": false,
+      "_from": "newsapi",
+      "first_seen": "2026-12-31T23:16:52.346Z",
+      "run_id": "2026-12-31T23:16"
+    },
+    {
+      "headline": "Pentagon flags Arunachal claim, Tibet dam, and Pakistan support will ‘undercut’ China’s India outreach",
+      "summary": "“Report To Congress on Military and Security Developments Involving The People’s Republic of China 2026” was presented by Department of War",
+      "source": "BusinessLine",
+      "url": "https://www.thehindubusinessline.com/news/pentagon-flags-arunachal-claim-tibet-dam-and-pakistan-support-will-undercut-chinas-india-outreach/article71873222.ece",
+      "bloc": "western",
+      "date": "2026-12-30",
+      "datetime": "2026-12-30T14:12:25Z",
+      "leaders": [
+        "Xi Jinping"
+      ],
+      "watch_terms": [
+        "Xi Jinping China"
+      ],
+      "dimensions": [
+        "survival",
+        "impulsivity"
+      ],
+      "variable_key": null,
+      "event_type": "leader_watch_term",
+      "escalation": 2,
+      "persian_only": false,
+      "_from": "newsapi",
+      "first_seen": "2026-12-31T23:16:52.346Z",
+      "run_id": "2026-12-31T23:16"
+    },
+    {
+      "headline": "Russia outlines conditions for new nuclear talks with US",
+      "summary": "The US needs to stop threatening Russian security interests for Moscow to consider new nuclear talks, the Russian Foreign Ministry said Read Full Article at RT.com",
+      "source": "Rt-english.com",
+      "url": "https://rt-english.com/russia/650852-russia-conditions-new-nuclear-talks-us/",
+      "bloc": "western",
+      "date": "2026-12-30",
+      "datetime": "2026-12-30T16:50:20Z",
+      "leaders": [
+        "Vladimir Putin",
+        "Donald J. Trump"
+      ],
+      "watch_terms": [
+        "arms control New"
+      ],
+      "dimensions": [
+        "accountability",
+        "values"
+      ],
+      "variable_key": "armsControlArchitecture",
+      "event_type": "static_variable",
+      "escalation": 4,
+      "persian_only": false,
+      "_from": "newsapi",
+      "first_seen": "2026-12-31T23:16:52.346Z",
+      "run_id": "2026-12-31T23:16"
     }
   ],
-  "total_items_ever": 4214
+  "total_items_ever": 4220
 }

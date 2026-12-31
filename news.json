@@ -1,5 +1,5 @@
 {
-  "ts": "2026-12-31T05:38:30.483Z",
+  "ts": "2026-12-31T14:05:43.753Z",
   "lookback_days": 7,
   "generated_by": "AGRA GitHub Action",
   "sources_used": {
@@ -8,11 +8,89 @@
     "claude": true
   },
   "live_variables": {
-    "oilPrice": 87,
-    "oilStress": 32,
-    "updatedAt": "2026-12-31T05:38:30.482Z"
+    "oilPrice": 89,
+    "oilStress": 35,
+    "updatedAt": "2026-12-31T14:05:43.753Z"
   },
   "items": [
+    {
+      "headline": "New Leaked Report: Despite Denying Munition Shortage, US Wasn't Ready for Iran War",
+      "summary": "A study found that in less than six weeks, the Air Force used about twice the munitions U.S. Central Command had forecast.",
+      "source": "Military.com",
+      "url": "https://www.military.com/leaked-report-air-force-wasnt-ready-for-iran-war-after-hegseth-denied-munitions-shortage",
+      "bloc": "western",
+      "date": "2026-12-30",
+      "datetime": "2026-12-30T10:00:20Z",
+      "leaders": [
+        "Mojtaba Khamenei",
+        "Donald J. Trump",
+        "Benjamin Netanyahu"
+      ],
+      "watch_terms": [
+        "Iran war ceasefire"
+      ],
+      "dimensions": [
+        "survival",
+        "impulsivity"
+      ],
+      "variable_key": "diplomaticChannels",
+      "event_type": "static_variable",
+      "escalation": 2,
+      "persian_only": false,
+      "_from": "newsapi"
+    },
+    {
+      "headline": "In 2026, everyone could block and no one could build",
+      "summary": "The year’s wars and vetoes did not produce a multipolar order. They produced paralysis and stagnation.",
+      "source": "Al Jazeera English",
+      "url": "https://www.aljazeera.com/opinions/2026/12/30/in-2026-everyone-could-block-and-no-one-could-build",
+      "bloc": "regional",
+      "date": "2026-12-30",
+      "datetime": "2026-12-30T08:09:45Z",
+      "leaders": [
+        "Mojtaba Khamenei",
+        "Donald J. Trump",
+        "Benjamin Netanyahu"
+      ],
+      "watch_terms": [
+        "Iran war ceasefire"
+      ],
+      "dimensions": [
+        "survival",
+        "impulsivity"
+      ],
+      "variable_key": "diplomaticChannels",
+      "event_type": "static_variable",
+      "escalation": 2,
+      "persian_only": false,
+      "_from": "newsapi"
+    },
+    {
+      "headline": "Forecasting the world in 2027: Will Marine Le Pen become French president? Will Hamas disarm?",
+      "summary": "Irish Times writers’ predictions for the next 12 months, from whether Andy Burnham calls a snap general election to who emerges as the leading contender for the US presidency",
+      "source": "The Irish Times",
+      "url": "https://www.irishtimes.com/world/2026/12/30/forecasting-the-world-in-2027-will-marine-le-pen-become-french-president-will-hamas-disarm/",
+      "bloc": "western",
+      "date": "2026-12-30",
+      "datetime": "2026-12-30T06:00:00Z",
+      "leaders": [
+        "Mojtaba Khamenei",
+        "Donald J. Trump",
+        "Benjamin Netanyahu"
+      ],
+      "watch_terms": [
+        "Iran war ceasefire"
+      ],
+      "dimensions": [
+        "survival",
+        "impulsivity"
+      ],
+      "variable_key": "diplomaticChannels",
+      "event_type": "static_variable",
+      "escalation": 2,
+      "persian_only": false,
+      "_from": "newsapi"
+    },
     {
       "headline": "Trump attacks Cuba to escape the humiliation of defeat in Iran",
       "summary": "Trump has made violations of international law a method of government and exposed entire peoples to violence",
@@ -66,80 +144,80 @@
       "_from": "newsapi"
     },
     {
-      "headline": "Once More Unto the Breach",
-      "summary": "Happy post-Boxing Day Holiday Monday to readers in the British Isles, Canada, Australia and many other parts of the Commonwealth. Happy Brand New Kinetic Action Day to readers in the United States: Unmanned attack drones 90 miles from our shores are a",
-      "source": "Steynonline.com",
-      "url": "https://www.steynonline.com/16627/once-more-unto-the-breach",
+      "headline": "Houthis claim new strikes on Saudi energy facilities",
+      "summary": "Yemen’s Houthis have claimed new strikes on Saudi energy facilities and an airport and demanded the evacuation of seven Red Sea ports Read Full Article at RT.com",
+      "source": "Rt-english.com",
+      "url": "https://rt-english.com/news/650824-houthis-saudi-energy-facilities-strikes/",
       "bloc": "western",
-      "date": "2026-12-28",
-      "datetime": "2026-12-28T14:00:00Z",
+      "date": "2026-12-30",
+      "datetime": "2026-12-30T11:23:55Z",
       "leaders": [
         "Mojtaba Khamenei",
-        "Donald J. Trump",
-        "Benjamin Netanyahu"
+        "Mohammed bin Salman",
+        "Xi Jinping"
       ],
       "watch_terms": [
-        "Iran war ceasefire"
+        "Strait of Hormuz"
       ],
       "dimensions": [
         "survival",
         "impulsivity"
       ],
-      "variable_key": "diplomaticChannels",
-      "event_type": "static_variable",
+      "variable_key": null,
+      "event_type": "leader_watch_term",
+      "escalation": 3,
+      "persian_only": false,
+      "_from": "newsapi"
+    },
+    {
+      "headline": "Strait of Hormuz Update: Tanker Hit Again and Sailor Killed as Trump Claims Total Control of Oil Route",
+      "summary": "A tanker was struck entering the Strait of Hormuz, according to UKMTO, as shipping traffic remains sharply reduced amid attacks, stalled US-Iran talks and rising regional tensions.",
+      "source": "Ibtimes.com.au",
+      "url": "https://www.ibtimes.com.au/another-tanker-struck-strait-hormuz-shipping-disruption-1882348",
+      "bloc": "western",
+      "date": "2026-12-30",
+      "datetime": "2026-12-30T06:23:47Z",
+      "leaders": [
+        "Mojtaba Khamenei",
+        "Mohammed bin Salman",
+        "Xi Jinping"
+      ],
+      "watch_terms": [
+        "Strait of Hormuz"
+      ],
+      "dimensions": [
+        "survival",
+        "impulsivity"
+      ],
+      "variable_key": null,
+      "event_type": "leader_watch_term",
+      "escalation": 4,
+      "persian_only": false,
+      "_from": "newsapi"
+    },
+    {
+      "headline": "Tankers take fire while traders shrug: the fragile story behind $89 oil",
+      "summary": "Oil markets ended Tuesday wrapped in a comfortable assumption: The crude is still flowing, so the world can relax. Brent slid to $89.37 a barrel even as projectiles menaced tankers in and around the Strait of Hormuz. That calm is far more fragile than the pri…",
+      "source": "Naturalnews.com",
+      "url": "https://www.naturalnews.com/2026-12-30-tankers-take-fire-while-traders-shrug-the-fragile-story-behind-89-oil.html",
+      "bloc": "western",
+      "date": "2026-12-30",
+      "datetime": "2026-12-30T06:00:00Z",
+      "leaders": [
+        "Mojtaba Khamenei",
+        "Mohammed bin Salman",
+        "Xi Jinping"
+      ],
+      "watch_terms": [
+        "Strait of Hormuz"
+      ],
+      "dimensions": [
+        "survival",
+        "impulsivity"
+      ],
+      "variable_key": null,
+      "event_type": "leader_watch_term",
       "escalation": 2,
-      "persian_only": false,
-      "_from": "newsapi"
-    },
-    {
-      "headline": "Hezbollah confirms death of senior commander in Israeli strike",
-      "summary": "Hezbollah said on Dec. 27 that an Israeli strike killed one of the armed group's senior commanders south of Lebanon's capital.",
-      "source": "Hurriyet Daily News",
-      "url": "https://www.hurriyetdailynews.com/hezbollah-confirms-death-of-senior-commander-in-israeli-strike-231045",
-      "bloc": "western",
-      "date": "2026-12-27",
-      "datetime": "2026-12-27T06:21:26Z",
-      "leaders": [
-        "Mojtaba Khamenei",
-        "Donald J. Trump",
-        "Benjamin Netanyahu"
-      ],
-      "watch_terms": [
-        "Iran war ceasefire"
-      ],
-      "dimensions": [
-        "survival",
-        "impulsivity"
-      ],
-      "variable_key": "diplomaticChannels",
-      "event_type": "static_variable",
-      "escalation": 3,
-      "persian_only": false,
-      "_from": "newsapi"
-    },
-    {
-      "headline": "Israel says it targeted Hezbollah's chief of staff in strike",
-      "summary": "The Israeli army said Saturday that it targeted the head of the militant group Hezbollah's military wing in an airstrike south of the Lebanese capital Beirut.",
-      "source": "CBS News",
-      "url": "https://www.cbsnews.com/news/israel-strike-targets-hezbollah-chief-bilal-abu-issa/",
-      "bloc": "western",
-      "date": "2026-12-26",
-      "datetime": "2026-12-26T22:32:03Z",
-      "leaders": [
-        "Mojtaba Khamenei",
-        "Donald J. Trump",
-        "Benjamin Netanyahu"
-      ],
-      "watch_terms": [
-        "Iran war ceasefire"
-      ],
-      "dimensions": [
-        "survival",
-        "impulsivity"
-      ],
-      "variable_key": "diplomaticChannels",
-      "event_type": "static_variable",
-      "escalation": 3,
       "persian_only": false,
       "_from": "newsapi"
     },
@@ -177,84 +255,6 @@
       "bloc": "western",
       "date": "2026-12-29",
       "datetime": "2026-12-29T12:51:58Z",
-      "leaders": [
-        "Mojtaba Khamenei",
-        "Mohammed bin Salman",
-        "Xi Jinping"
-      ],
-      "watch_terms": [
-        "Strait of Hormuz"
-      ],
-      "dimensions": [
-        "survival",
-        "impulsivity"
-      ],
-      "variable_key": null,
-      "event_type": "leader_watch_term",
-      "escalation": 3,
-      "persian_only": false,
-      "_from": "newsapi"
-    },
-    {
-      "headline": "Oil rises as Hormuz tanker attacks revive supply concerns",
-      "summary": "Oil prices rose around 1% today, as attacks on shipping in the Strait of Hormuz and renewed geopolitical tensions in the Gulf kept investors focused on supply risks.",
-      "source": "RTE",
-      "url": "https://www.rte.ie/news/business/2026/1229/1604213-world-oil-prices/",
-      "bloc": "western",
-      "date": "2026-12-29",
-      "datetime": "2026-12-29T09:49:03Z",
-      "leaders": [
-        "Mojtaba Khamenei",
-        "Mohammed bin Salman",
-        "Xi Jinping"
-      ],
-      "watch_terms": [
-        "Strait of Hormuz"
-      ],
-      "dimensions": [
-        "survival",
-        "impulsivity"
-      ],
-      "variable_key": null,
-      "event_type": "leader_watch_term",
-      "escalation": 3,
-      "persian_only": false,
-      "_from": "newsapi"
-    },
-    {
-      "headline": "Oil Prices Rise as Fresh Tanker Attacks Rock the Strait of Hormuz",
-      "summary": "Crude oil prices moved higher today after two new attacks on tankers in the Strait of Hormuz and a report of an Iranian naval drone that was destroyed by U.S. forces on suspicion of attempting to lay mines in the strait. At the time of writing, Brent crude wa…",
-      "source": "OilPrice.com",
-      "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Rise-as-Fresh-Tanker-Attacks-Rock-the-Strait-of-Hormuz.html",
-      "bloc": "western",
-      "date": "2026-12-29",
-      "datetime": "2026-12-29T06:30:00Z",
-      "leaders": [
-        "Mojtaba Khamenei",
-        "Mohammed bin Salman",
-        "Xi Jinping"
-      ],
-      "watch_terms": [
-        "Strait of Hormuz"
-      ],
-      "dimensions": [
-        "survival",
-        "impulsivity"
-      ],
-      "variable_key": null,
-      "event_type": "leader_watch_term",
-      "escalation": 3,
-      "persian_only": false,
-      "_from": "newsapi"
-    },
-    {
-      "headline": "Oil prices rise as Hormuz tanker attacks revive supply concern",
-      "summary": "NEW DELHI, Dec 29 : Oil prices rose on Tuesday, as attacks on shipping in the Strait of Hormuz and renewed geopolitical tensions in the Gulf kept investors focused on supply risks.Brent crude futures were up $1.06, or 1.2 per cent, at $91.21 a barrel by 0459 …",
-      "source": "CNA",
-      "url": "https://www.channelnewsasia.com/business/oil-prices-rise-hormuz-tanker-attacks-revive-supply-concern-6740511",
-      "bloc": "western",
-      "date": "2026-12-29",
-      "datetime": "2026-12-29T01:44:44Z",
       "leaders": [
         "Mojtaba Khamenei",
         "Mohammed bin Salman",

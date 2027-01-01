@@ -1,6 +1,6 @@
 {
   "created": "2026-04-03T17:43:12.385Z",
-  "updated": "2027-01-01T14:47:51.914Z",
+  "updated": "2027-01-01T23:24:00.663Z",
   "retention_days": 30,
   "items": [
     {
@@ -5645,7 +5645,89 @@
       "_from": "newsapi",
       "first_seen": "2027-01-01T14:47:51.914Z",
       "run_id": "2027-01-01T14:47"
+    },
+    {
+      "headline": "From Iran to Cuba: How Trump expanded U.S. military interventions in 2026",
+      "summary": "It has been a busy year for the U.S. military.",
+      "source": "NBC News",
+      "url": "https://www.nbcnews.com/news/us-news/iran-cuba-trump-expanded-us-military-interventions-2026-rcna617035",
+      "bloc": "western",
+      "date": "2026-12-31",
+      "datetime": "2026-12-31T18:35:02Z",
+      "leaders": [
+        "Mojtaba Khamenei",
+        "Donald J. Trump",
+        "Benjamin Netanyahu"
+      ],
+      "watch_terms": [
+        "Iran war ceasefire"
+      ],
+      "dimensions": [
+        "survival",
+        "impulsivity"
+      ],
+      "variable_key": "diplomaticChannels",
+      "event_type": "static_variable",
+      "escalation": 2,
+      "persian_only": false,
+      "_from": "newsapi",
+      "first_seen": "2027-01-01T23:24:00.663Z",
+      "run_id": "2027-01-01T23:24"
+    },
+    {
+      "headline": "Chay Bowes: Farewell to the ‘rules-based order’",
+      "summary": "From unchecked use of force to political persecution, the self-proclaimed guardians of democracy have time and again shown their real faces Read Full Article at RT.com",
+      "source": "Rt-english.com",
+      "url": "https://rt-english.com/news/650869-2026-rules-based-order/",
+      "bloc": "western",
+      "date": "2026-12-31",
+      "datetime": "2026-12-31T15:28:47Z",
+      "leaders": [
+        "Mojtaba Khamenei",
+        "Donald J. Trump",
+        "Benjamin Netanyahu"
+      ],
+      "watch_terms": [
+        "Iran war ceasefire"
+      ],
+      "dimensions": [
+        "survival",
+        "impulsivity"
+      ],
+      "variable_key": "diplomaticChannels",
+      "event_type": "static_variable",
+      "escalation": 2,
+      "persian_only": false,
+      "_from": "newsapi",
+      "first_seen": "2027-01-01T23:24:00.663Z",
+      "run_id": "2027-01-01T23:24"
+    },
+    {
+      "headline": "Trump signs PORCUPINE Act to streamline US arms sales to Taiwan",
+      "summary": "The White House announced Wednesday that President Donald Trump has signed the PORCUPINE Act into law, streamlining the approval process for U.S. arms sales to Taiwan and making it easier for allies to transfer U.S.-made defense articles to the island.",
+      "source": "VOA News",
+      "url": "https://www.voanews.com/a/trump-signs-porcupine-act-to-streamline-us-arms-sales-to-taiwan-20261231/8242344.html",
+      "bloc": "western",
+      "date": "2026-12-31",
+      "datetime": "2026-12-31T19:37:52Z",
+      "leaders": [
+        "Xi Jinping"
+      ],
+      "watch_terms": [
+        "Xi Jinping China"
+      ],
+      "dimensions": [
+        "survival",
+        "impulsivity"
+      ],
+      "variable_key": null,
+      "event_type": "leader_watch_term",
+      "escalation": 2,
+      "persian_only": false,
+      "_from": "newsapi",
+      "first_seen": "2027-01-01T23:24:00.663Z",
+      "run_id": "2027-01-01T23:24"
     }
   ],
-  "total_items_ever": 4224
+  "total_items_ever": 4227
 }

@@ -1,5 +1,5 @@
 {
-  "ts": "2027-01-01T14:48:57.146Z",
+  "ts": "2027-01-01T23:25:05.883Z",
   "lookback_days": 7,
   "generated_by": "AGRA GitHub Action",
   "sources_used": {
@@ -10,9 +10,61 @@
   "live_variables": {
     "oilPrice": 90,
     "oilStress": 37,
-    "updatedAt": "2027-01-01T14:48:57.146Z"
+    "updatedAt": "2027-01-01T23:25:05.883Z"
   },
   "items": [
+    {
+      "headline": "From Iran to Cuba: How Trump expanded U.S. military interventions in 2026",
+      "summary": "It has been a busy year for the U.S. military.",
+      "source": "NBC News",
+      "url": "https://www.nbcnews.com/news/us-news/iran-cuba-trump-expanded-us-military-interventions-2026-rcna617035",
+      "bloc": "western",
+      "date": "2026-12-31",
+      "datetime": "2026-12-31T18:35:02Z",
+      "leaders": [
+        "Mojtaba Khamenei",
+        "Donald J. Trump",
+        "Benjamin Netanyahu"
+      ],
+      "watch_terms": [
+        "Iran war ceasefire"
+      ],
+      "dimensions": [
+        "survival",
+        "impulsivity"
+      ],
+      "variable_key": "diplomaticChannels",
+      "event_type": "static_variable",
+      "escalation": 2,
+      "persian_only": false,
+      "_from": "newsapi"
+    },
+    {
+      "headline": "Chay Bowes: Farewell to the ‘rules-based order’",
+      "summary": "From unchecked use of force to political persecution, the self-proclaimed guardians of democracy have time and again shown their real faces Read Full Article at RT.com",
+      "source": "Rt-english.com",
+      "url": "https://rt-english.com/news/650869-2026-rules-based-order/",
+      "bloc": "western",
+      "date": "2026-12-31",
+      "datetime": "2026-12-31T15:28:47Z",
+      "leaders": [
+        "Mojtaba Khamenei",
+        "Donald J. Trump",
+        "Benjamin Netanyahu"
+      ],
+      "watch_terms": [
+        "Iran war ceasefire"
+      ],
+      "dimensions": [
+        "survival",
+        "impulsivity"
+      ],
+      "variable_key": "diplomaticChannels",
+      "event_type": "static_variable",
+      "escalation": 2,
+      "persian_only": false,
+      "_from": "newsapi"
+    },
     {
       "headline": "Peacekeeping mission ends on New Year’s Eve with terrorists still armed half a century later",
       "summary": "Israel's military opposes any United Nations successor force in southern Lebanon, saying decades of international intervention failed to disarm Hezbollah.",
@@ -62,58 +114,6 @@
       "variable_key": "diplomaticChannels",
       "event_type": "static_variable",
       "escalation": 3,
-      "persian_only": false,
-      "_from": "newsapi"
-    },
-    {
-      "headline": "New Leaked Report: Despite Denying Munition Shortage, US Wasn't Ready for Iran War",
-      "summary": "A study found that in less than six weeks, the Air Force used about twice the munitions U.S. Central Command had forecast.",
-      "source": "Military.com",
-      "url": "https://www.military.com/leaked-report-air-force-wasnt-ready-for-iran-war-after-hegseth-denied-munitions-shortage",
-      "bloc": "western",
-      "date": "2026-12-30",
-      "datetime": "2026-12-30T10:00:20Z",
-      "leaders": [
-        "Mojtaba Khamenei",
-        "Donald J. Trump",
-        "Benjamin Netanyahu"
-      ],
-      "watch_terms": [
-        "Iran war ceasefire"
-      ],
-      "dimensions": [
-        "survival",
-        "impulsivity"
-      ],
-      "variable_key": "diplomaticChannels",
-      "event_type": "static_variable",
-      "escalation": 2,
-      "persian_only": false,
-      "_from": "newsapi"
-    },
-    {
-      "headline": "In 2026, everyone could block and no one could build",
-      "summary": "The year’s wars and vetoes did not produce a multipolar order. They produced paralysis and stagnation.",
-      "source": "Al Jazeera English",
-      "url": "https://www.aljazeera.com/opinions/2026/12/30/in-2026-everyone-could-block-and-no-one-could-build",
-      "bloc": "regional",
-      "date": "2026-12-30",
-      "datetime": "2026-12-30T08:09:45Z",
-      "leaders": [
-        "Mojtaba Khamenei",
-        "Donald J. Trump",
-        "Benjamin Netanyahu"
-      ],
-      "watch_terms": [
-        "Iran war ceasefire"
-      ],
-      "dimensions": [
-        "survival",
-        "impulsivity"
-      ],
-      "variable_key": "diplomaticChannels",
-      "event_type": "static_variable",
-      "escalation": 2,
       "persian_only": false,
       "_from": "newsapi"
     },
@@ -468,6 +468,30 @@
       "_from": "newsapi"
     },
     {
+      "headline": "Trump signs PORCUPINE Act to streamline US arms sales to Taiwan",
+      "summary": "The White House announced Wednesday that President Donald Trump has signed the PORCUPINE Act into law, streamlining the approval process for U.S. arms sales to Taiwan and making it easier for allies to transfer U.S.-made defense articles to the island.",
+      "source": "VOA News",
+      "url": "https://www.voanews.com/a/trump-signs-porcupine-act-to-streamline-us-arms-sales-to-taiwan-20261231/8242344.html",
+      "bloc": "western",
+      "date": "2026-12-31",
+      "datetime": "2026-12-31T19:37:52Z",
+      "leaders": [
+        "Xi Jinping"
+      ],
+      "watch_terms": [
+        "Xi Jinping China"
+      ],
+      "dimensions": [
+        "survival",
+        "impulsivity"
+      ],
+      "variable_key": null,
+      "event_type": "leader_watch_term",
+      "escalation": 2,
+      "persian_only": false,
+      "_from": "newsapi"
+    },
+    {
       "headline": "Pentagon flags Arunachal claim, Tibet dam, and Pakistan support will ‘undercut’ China’s India outreach",
       "summary": "“Report To Congress on Military and Security Developments Involving The People’s Republic of China 2026” was presented by Department of War",
       "source": "BusinessLine",
@@ -523,54 +547,6 @@
       "bloc": "western",
       "date": "2026-12-29",
       "datetime": "2026-12-29T06:00:00Z",
-      "leaders": [
-        "Xi Jinping"
-      ],
-      "watch_terms": [
-        "Xi Jinping China"
-      ],
-      "dimensions": [
-        "survival",
-        "impulsivity"
-      ],
-      "variable_key": null,
-      "event_type": "leader_watch_term",
-      "escalation": 2,
-      "persian_only": false,
-      "_from": "newsapi"
-    },
-    {
-      "headline": "Beijing’s Narrowing Window of Opportunity to Squeeze Taiwan",
-      "summary": "Guest post by Guermantes Lailari Most analysts expect Beijing to open a war over Taiwan with a massive amphibious landing.\nThe post Beijing’s Narrowing Window of Opportunity to Squeeze Taiwan appeared first on The Gateway Pundit.",
-      "source": "Thegatewaypundit.com",
-      "url": "https://www.thegatewaypundit.com/2026/12/beijings-narrowing-window-opportunity-squeeze-taiwan/",
-      "bloc": "western",
-      "date": "2026-12-27",
-      "datetime": "2026-12-27T21:40:27Z",
-      "leaders": [
-        "Xi Jinping"
-      ],
-      "watch_terms": [
-        "Xi Jinping China"
-      ],
-      "dimensions": [
-        "survival",
-        "impulsivity"
-      ],
-      "variable_key": null,
-      "event_type": "leader_watch_term",
-      "escalation": 2,
-      "persian_only": false,
-      "_from": "newsapi"
-    },
-    {
-      "headline": "China’s Political and Economic Nightmare",
-      "summary": "Jim Rickards says China may be on the verge of a breakdown...",
-      "source": "Dailyreckoning.com",
-      "url": "https://dailyreckoning.com/post/chinas-political-and-economic-nightmare",
-      "bloc": "western",
-      "date": "2026-12-26",
-      "datetime": "2026-12-26T10:30:00Z",
       "leaders": [
         "Xi Jinping"
       ],

@@ -1,5 +1,5 @@
 {
-  "ts": "2027-01-01T05:57:56.185Z",
+  "ts": "2027-01-01T14:48:57.146Z",
   "lookback_days": 7,
   "generated_by": "AGRA GitHub Action",
   "sources_used": {
@@ -10,9 +10,35 @@
   "live_variables": {
     "oilPrice": 90,
     "oilStress": 37,
-    "updatedAt": "2027-01-01T05:57:56.185Z"
+    "updatedAt": "2027-01-01T14:48:57.146Z"
   },
   "items": [
+    {
+      "headline": "Peacekeeping mission ends on New Year’s Eve with terrorists still armed half a century later",
+      "summary": "Israel's military opposes any United Nations successor force in southern Lebanon, saying decades of international intervention failed to disarm Hezbollah.",
+      "source": "Fox News",
+      "url": "https://www.foxnews.com/world/peacekeeping-mission-ends-new-years-eve-terrorists-still-armed-half-century-later",
+      "bloc": "western",
+      "date": "2026-12-31",
+      "datetime": "2026-12-31T11:00:35Z",
+      "leaders": [
+        "Mojtaba Khamenei",
+        "Donald J. Trump",
+        "Benjamin Netanyahu"
+      ],
+      "watch_terms": [
+        "Iran war ceasefire"
+      ],
+      "dimensions": [
+        "survival",
+        "impulsivity"
+      ],
+      "variable_key": "diplomaticChannels",
+      "event_type": "static_variable",
+      "escalation": 2,
+      "persian_only": false,
+      "_from": "newsapi"
+    },
     {
       "headline": "Pentagon: Chinese firms helped Iran rebuild missiles, aided Houthis",
       "summary": "Chinese companies reportedly helped Iran rebuild its missile capabilities and aided the Houthis, while Beijing's relations with Israel deteriorated.",
@@ -92,27 +118,53 @@
       "_from": "newsapi"
     },
     {
-      "headline": "Forecasting the world in 2027: Will Marine Le Pen become French president? Will Hamas disarm?",
-      "summary": "Irish Times writers’ predictions for the next 12 months, from whether Andy Burnham calls a snap general election to who emerges as the leading contender for the US presidency",
-      "source": "The Irish Times",
-      "url": "https://www.irishtimes.com/world/2026/12/30/forecasting-the-world-in-2027-will-marine-le-pen-become-french-president-will-hamas-disarm/",
+      "headline": "Oil insiders spill on the weak spot Trump's latest attack just put on blast",
+      "summary": "President Donald Trump's strikes on Cuba have exposed how vulnerable America's booming Gulf Coast energy exports could be, industry analysts told Politico.Trump's war with Iran disrupted tanker traffic through the Strait of Hormuz for a stretch, and buyers tu…",
+      "source": "Raw Story",
+      "url": "https://www.rawstory.com/cuba-oil/",
       "bloc": "western",
-      "date": "2026-12-30",
-      "datetime": "2026-12-30T06:00:00Z",
+      "date": "2026-12-31",
+      "datetime": "2026-12-31T13:40:25Z",
       "leaders": [
         "Mojtaba Khamenei",
-        "Donald J. Trump",
-        "Benjamin Netanyahu"
+        "Mohammed bin Salman",
+        "Xi Jinping"
       ],
       "watch_terms": [
-        "Iran war ceasefire"
+        "Strait of Hormuz"
       ],
       "dimensions": [
         "survival",
         "impulsivity"
       ],
-      "variable_key": "diplomaticChannels",
-      "event_type": "static_variable",
+      "variable_key": null,
+      "event_type": "leader_watch_term",
+      "escalation": 3,
+      "persian_only": false,
+      "_from": "newsapi"
+    },
+    {
+      "headline": "Oil’s War Premium Returns With a Vengeance",
+      "summary": "Oil traders had several reasons to put a war premium into crude this week. Until Thursday, they had even more reason to take it back out. The U.S. strike on Cuba briefly brought in buyers, tanker attacks kept the Strait of Hormuz in focus, and Yemen’s Houthis…",
+      "source": "OilPrice.com",
+      "url": "https://oilprice.com/Energy/Oil-Prices/Oils-War-Premium-Returns-With-a-Vengeance.html",
+      "bloc": "western",
+      "date": "2026-12-31",
+      "datetime": "2026-12-31T11:12:00Z",
+      "leaders": [
+        "Mojtaba Khamenei",
+        "Mohammed bin Salman",
+        "Xi Jinping"
+      ],
+      "watch_terms": [
+        "Strait of Hormuz"
+      ],
+      "dimensions": [
+        "survival",
+        "impulsivity"
+      ],
+      "variable_key": null,
+      "event_type": "leader_watch_term",
       "escalation": 2,
       "persian_only": false,
       "_from": "newsapi"
@@ -192,58 +244,6 @@
       "variable_key": null,
       "event_type": "leader_watch_term",
       "escalation": 4,
-      "persian_only": false,
-      "_from": "newsapi"
-    },
-    {
-      "headline": "Tankers take fire while traders shrug: the fragile story behind $89 oil",
-      "summary": "Oil markets ended Tuesday wrapped in a comfortable assumption: The crude is still flowing, so the world can relax. Brent slid to $89.37 a barrel even as projectiles menaced tankers in and around the Strait of Hormuz. That calm is far more fragile than the pri…",
-      "source": "Naturalnews.com",
-      "url": "https://www.naturalnews.com/2026-12-30-tankers-take-fire-while-traders-shrug-the-fragile-story-behind-89-oil.html",
-      "bloc": "western",
-      "date": "2026-12-30",
-      "datetime": "2026-12-30T06:00:00Z",
-      "leaders": [
-        "Mojtaba Khamenei",
-        "Mohammed bin Salman",
-        "Xi Jinping"
-      ],
-      "watch_terms": [
-        "Strait of Hormuz"
-      ],
-      "dimensions": [
-        "survival",
-        "impulsivity"
-      ],
-      "variable_key": null,
-      "event_type": "leader_watch_term",
-      "escalation": 2,
-      "persian_only": false,
-      "_from": "newsapi"
-    },
-    {
-      "headline": "Texas oil tycoon warns people may be ‘severely underestimating’ the Cuba conflict’s risk to crude",
-      "summary": "Brent fell 0.7% the day the U.S. struck Havana. The bigger exposure is offshore, where 2,000 to 2,500 commercial vessels pass through the Straits of Florida each month.",
-      "source": "Fortune",
-      "url": "https://fortune.com/2026/12/29/cuba-strikes-oil-prices-cody-campbell-shipping-risk/",
-      "bloc": "western",
-      "date": "2026-12-29",
-      "datetime": "2026-12-29T18:46:14Z",
-      "leaders": [
-        "Mojtaba Khamenei",
-        "Mohammed bin Salman",
-        "Xi Jinping"
-      ],
-      "watch_terms": [
-        "Strait of Hormuz"
-      ],
-      "dimensions": [
-        "survival",
-        "impulsivity"
-      ],
-      "variable_key": null,
-      "event_type": "leader_watch_term",
-      "escalation": 2,
       "persian_only": false,
       "_from": "newsapi"
     },
@@ -364,6 +364,31 @@
       "variable_key": null,
       "event_type": "leader_watch_term",
       "escalation": 3,
+      "persian_only": false,
+      "_from": "newsapi"
+    },
+    {
+      "headline": "Day 1,772 of WW3. How news and propaganda flow in Ukraine. This is your Thursday Ukraine War discussion [News]",
+      "summary": "Day 1,772 of WW3. How news and propaganda flow in Ukraine. This is your Thursday Ukraine War discussion",
+      "source": "Fark.com",
+      "url": "https://www.fark.com/comments/14308576/Day-1772-of-WW3-How-news-propaganda-flow-in-Ukraine-This-is-your-Thursday-Ukraine-War-discussion",
+      "bloc": "western",
+      "date": "2026-12-31",
+      "datetime": "2026-12-31T13:00:00Z",
+      "leaders": [
+        "Vladimir Putin"
+      ],
+      "watch_terms": [
+        "Putin Ukraine ceasefire"
+      ],
+      "dimensions": [
+        "survival",
+        "impulsivity",
+        "narcissism"
+      ],
+      "variable_key": null,
+      "event_type": "leader_watch_term",
+      "escalation": 2,
       "persian_only": false,
       "_from": "newsapi"
     },
@@ -622,32 +647,6 @@
       "bloc": "western",
       "date": "2026-12-29",
       "datetime": "2026-12-29T00:00:34Z",
-      "leaders": [
-        "Mohammed bin Salman",
-        "Mojtaba Khamenei",
-        "Donald J. Trump"
-      ],
-      "watch_terms": [
-        "oil Brent crude"
-      ],
-      "dimensions": [
-        "survival",
-        "values"
-      ],
-      "variable_key": "oilPrice",
-      "event_type": "static_variable",
-      "escalation": 2,
-      "persian_only": false,
-      "_from": "newsapi"
-    },
-    {
-      "headline": "Current price of oil as of December 28, 2026",
-      "summary": "When oil prices change, it affects your energy costs—and even the price of everyday items. Here’s why.",
-      "source": "Fortune",
-      "url": "https://fortune.com/article/price-of-oil-12-28-2026/",
-      "bloc": "western",
-      "date": "2026-12-28",
-      "datetime": "2026-12-28T12:00:05Z",
       "leaders": [
         "Mohammed bin Salman",
         "Mojtaba Khamenei",

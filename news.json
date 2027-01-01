@@ -1,5 +1,5 @@
 {
-  "ts": "2026-12-31T23:17:57.649Z",
+  "ts": "2027-01-01T05:57:56.185Z",
   "lookback_days": 7,
   "generated_by": "AGRA GitHub Action",
   "sources_used": {
@@ -10,7 +10,7 @@
   "live_variables": {
     "oilPrice": 90,
     "oilStress": 37,
-    "updatedAt": "2026-12-31T23:17:57.649Z"
+    "updatedAt": "2027-01-01T05:57:56.185Z"
   },
   "items": [
     {
@@ -740,29 +740,6 @@
       "variable_key": "armsControlArchitecture",
       "event_type": "static_variable",
       "escalation": 2,
-      "persian_only": false,
-      "_from": "newsapi"
-    },
-    {
-      "headline": "Oil Gives Back War Premium After Tanker Attacks Spark Rally",
-      "summary": "Oil traders put the war premium back into crude this week after attacks on tankers and reported strikes on Saudi energy facilities raised the risk to Middle East supply. By Wednesday, sellers were taking some of it back out after President Donald Trump said t…",
-      "source": "OilPrice.com",
-      "url": "https://oilprice.com/Energy/Oil-Prices/Oil-Gives-Back-War-Premium-After-Tanker-Attacks-Spark-Rally.html",
-      "bloc": "western",
-      "date": "2026-12-24",
-      "datetime": "2026-12-24T15:08:00Z",
-      "leaders": [],
-      "watch_terms": [
-        "oil refinery port"
-      ],
-      "dimensions": [
-        "survival",
-        "impulsivity",
-        "accountability"
-      ],
-      "variable_key": null,
-      "event_type": "infrastructure_attack",
-      "escalation": 3,
       "persian_only": false,
       "_from": "newsapi"
     },

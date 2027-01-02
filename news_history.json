@@ -1,6 +1,6 @@
 {
   "created": "2026-04-03T17:43:12.385Z",
-  "updated": "2027-01-02T05:26:49.943Z",
+  "updated": "2027-01-02T13:16:12.632Z",
   "retention_days": 30,
   "items": [
     {
@@ -5643,7 +5643,63 @@
       "_from": "newsapi",
       "first_seen": "2027-01-02T05:26:49.943Z",
       "run_id": "2027-01-02T05:26"
+    },
+    {
+      "headline": "False logic and kumbaya",
+      "summary": "The real danger to Israel lies in an infinite capacity for self-delusion, starting with those in charge. Opinion.",
+      "source": "Israelnationalnews.com",
+      "url": "https://www.israelnationalnews.com/news/440182",
+      "bloc": "western",
+      "date": "2027-01-01",
+      "datetime": "2027-01-01T08:00:00Z",
+      "leaders": [
+        "Mojtaba Khamenei",
+        "Donald J. Trump",
+        "Benjamin Netanyahu"
+      ],
+      "watch_terms": [
+        "Iran war ceasefire"
+      ],
+      "dimensions": [
+        "survival",
+        "impulsivity"
+      ],
+      "variable_key": "diplomaticChannels",
+      "event_type": "static_variable",
+      "escalation": 2,
+      "persian_only": false,
+      "_from": "newsapi",
+      "first_seen": "2027-01-02T13:16:12.632Z",
+      "run_id": "2027-01-02T13:16"
+    },
+    {
+      "headline": "10 Catastrophes Waiting Inside 2027, and the Thin Margins That Would Have to Hold",
+      "summary": "A year rarely announces itself as dangerous. What makes one worse than the next is duller than the hazards involved: how many obligations fall inside the same 12 months, how much slack the systems carrying them still hold, and whether the institutions that wo…",
+      "source": "Activistpost.com",
+      "url": "https://activistpost.com/10-catastrophes-waiting-inside-2027-and-the-thin-margins-that-would-have-to-hold/",
+      "bloc": "western",
+      "date": "2027-01-01",
+      "datetime": "2027-01-01T10:53:00Z",
+      "leaders": [
+        "Mojtaba Khamenei",
+        "Mohammed bin Salman",
+        "Xi Jinping"
+      ],
+      "watch_terms": [
+        "Strait of Hormuz"
+      ],
+      "dimensions": [
+        "survival",
+        "impulsivity"
+      ],
+      "variable_key": null,
+      "event_type": "leader_watch_term",
+      "escalation": 2,
+      "persian_only": false,
+      "_from": "newsapi",
+      "first_seen": "2027-01-02T13:16:12.632Z",
+      "run_id": "2027-01-02T13:16"
     }
   ],
-  "total_items_ever": 4230
+  "total_items_ever": 4232
 }

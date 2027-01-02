@@ -1,5 +1,5 @@
 {
-  "ts": "2027-01-02T05:27:55.207Z",
+  "ts": "2027-01-02T13:17:17.835Z",
   "lookback_days": 7,
   "generated_by": "AGRA GitHub Action",
   "sources_used": {
@@ -10,9 +10,35 @@
   "live_variables": {
     "oilPrice": 90,
     "oilStress": 37,
-    "updatedAt": "2027-01-02T05:27:55.207Z"
+    "updatedAt": "2027-01-02T13:17:17.835Z"
   },
   "items": [
+    {
+      "headline": "False logic and kumbaya",
+      "summary": "The real danger to Israel lies in an infinite capacity for self-delusion, starting with those in charge. Opinion.",
+      "source": "Israelnationalnews.com",
+      "url": "https://www.israelnationalnews.com/news/440182",
+      "bloc": "western",
+      "date": "2027-01-01",
+      "datetime": "2027-01-01T08:00:00Z",
+      "leaders": [
+        "Mojtaba Khamenei",
+        "Donald J. Trump",
+        "Benjamin Netanyahu"
+      ],
+      "watch_terms": [
+        "Iran war ceasefire"
+      ],
+      "dimensions": [
+        "survival",
+        "impulsivity"
+      ],
+      "variable_key": "diplomaticChannels",
+      "event_type": "static_variable",
+      "escalation": 2,
+      "persian_only": false,
+      "_from": "newsapi"
+    },
     {
       "headline": "Will the Iran war end in 2027? Why experts see a prolonged standoff",
       "summary": "A June deal unraveled. The U.S. and Iran are at odds over sanctions and a naval blockade, and analysts differ on the prospects for a ceasefire in 2027",
@@ -92,27 +118,27 @@
       "_from": "newsapi"
     },
     {
-      "headline": "Chay Bowes: Farewell to the ‘rules-based order’",
-      "summary": "From unchecked use of force to political persecution, the self-proclaimed guardians of democracy have time and again shown their real faces Read Full Article at RT.com",
-      "source": "Rt-english.com",
-      "url": "https://rt-english.com/news/650869-2026-rules-based-order/",
+      "headline": "10 Catastrophes Waiting Inside 2027, and the Thin Margins That Would Have to Hold",
+      "summary": "A year rarely announces itself as dangerous. What makes one worse than the next is duller than the hazards involved: how many obligations fall inside the same 12 months, how much slack the systems carrying them still hold, and whether the institutions that wo…",
+      "source": "Activistpost.com",
+      "url": "https://activistpost.com/10-catastrophes-waiting-inside-2027-and-the-thin-margins-that-would-have-to-hold/",
       "bloc": "western",
-      "date": "2026-12-31",
-      "datetime": "2026-12-31T15:28:47Z",
+      "date": "2027-01-01",
+      "datetime": "2027-01-01T10:53:00Z",
       "leaders": [
         "Mojtaba Khamenei",
-        "Donald J. Trump",
-        "Benjamin Netanyahu"
+        "Mohammed bin Salman",
+        "Xi Jinping"
       ],
       "watch_terms": [
-        "Iran war ceasefire"
+        "Strait of Hormuz"
       ],
       "dimensions": [
         "survival",
         "impulsivity"
       ],
-      "variable_key": "diplomaticChannels",
-      "event_type": "static_variable",
+      "variable_key": null,
+      "event_type": "leader_watch_term",
       "escalation": 2,
       "persian_only": false,
       "_from": "newsapi"
@@ -218,32 +244,6 @@
       "variable_key": null,
       "event_type": "leader_watch_term",
       "escalation": 2,
-      "persian_only": false,
-      "_from": "newsapi"
-    },
-    {
-      "headline": "Houthis claim new strikes on Saudi energy facilities",
-      "summary": "Yemen’s Houthis have claimed new strikes on Saudi energy facilities and an airport and demanded the evacuation of seven Red Sea ports Read Full Article at RT.com",
-      "source": "Rt-english.com",
-      "url": "https://rt-english.com/news/650824-houthis-saudi-energy-facilities-strikes/",
-      "bloc": "western",
-      "date": "2026-12-30",
-      "datetime": "2026-12-30T11:23:55Z",
-      "leaders": [
-        "Mojtaba Khamenei",
-        "Mohammed bin Salman",
-        "Xi Jinping"
-      ],
-      "watch_terms": [
-        "Strait of Hormuz"
-      ],
-      "dimensions": [
-        "survival",
-        "impulsivity"
-      ],
-      "variable_key": null,
-      "event_type": "leader_watch_term",
-      "escalation": 3,
       "persian_only": false,
       "_from": "newsapi"
     },
@@ -540,30 +540,6 @@
       "_from": "newsapi"
     },
     {
-      "headline": "The Yalta 2.0 conspiracy: How Trump, Putin and Xi Are secretly dividing the world’s spheres of influence",
-      "summary": "In a spectacle that would make the ghosts of Yalta shudder, President Donald Trump, Russian President Vladimir Putin and Chinese President Xi Jinping recently gathered in Shenzhen for the most consequential three-way summit since Franklin Roosevelt, Winston C…",
-      "source": "Naturalnews.com",
-      "url": "https://www.naturalnews.com/2026-12-29-how-trump-putin-xi-secretly-dividing-world.html",
-      "bloc": "western",
-      "date": "2026-12-29",
-      "datetime": "2026-12-29T06:00:00Z",
-      "leaders": [
-        "Xi Jinping"
-      ],
-      "watch_terms": [
-        "Xi Jinping China"
-      ],
-      "dimensions": [
-        "survival",
-        "impulsivity"
-      ],
-      "variable_key": null,
-      "event_type": "leader_watch_term",
-      "escalation": 2,
-      "persian_only": false,
-      "_from": "newsapi"
-    },
-    {
       "headline": "Wars Cost Energy Importers $680 Billion in Extra Fuel Costs",
       "summary": "Energy importers have paid $680 billion more on buying crude oil, natural gas, and fuels this year as the Iran war and the crippled Russian refining capacity hiked benchmark oil and gas prices to 2022 highs and fuel prices to record highs in many countries. T…",
       "source": "OilPrice.com",
@@ -597,32 +573,6 @@
       "bloc": "western",
       "date": "2026-12-29",
       "datetime": "2026-12-29T06:20:47Z",
-      "leaders": [
-        "Mohammed bin Salman",
-        "Mojtaba Khamenei",
-        "Donald J. Trump"
-      ],
-      "watch_terms": [
-        "oil Brent crude"
-      ],
-      "dimensions": [
-        "survival",
-        "values"
-      ],
-      "variable_key": "oilPrice",
-      "event_type": "static_variable",
-      "escalation": 2,
-      "persian_only": false,
-      "_from": "newsapi"
-    },
-    {
-      "headline": "The Crude Imperative: The Petro-Centric State of US Foreign Policy in the Middle East",
-      "summary": "For decades, Washington has operated under a recurring and comforting illusion: the United States could eventually pivot eastward and leave the Middle East in the hands of its proxies.  Advances in fracking – the “Shale Revolution” – of the early-2000s transf…",
-      "source": "Antiwar.com",
-      "url": "https://original.antiwar.com/reza_behnam/2026/12/28/the-crude-imperative-the-petro-centric-state-of-us-foreign-policy-in-the-middle-east/",
-      "bloc": "western",
-      "date": "2026-12-29",
-      "datetime": "2026-12-29T00:00:34Z",
       "leaders": [
         "Mohammed bin Salman",
         "Mojtaba Khamenei",
@@ -715,6 +665,29 @@
       "variable_key": "armsControlArchitecture",
       "event_type": "static_variable",
       "escalation": 2,
+      "persian_only": false,
+      "_from": "newsapi"
+    },
+    {
+      "headline": "Houthis claim new strikes on Saudi energy facilities",
+      "summary": "Yemen’s Houthis have claimed new strikes on Saudi energy facilities and an airport and demanded the evacuation of seven Red Sea ports Read Full Article at RT.com",
+      "source": "Rt-english.com",
+      "url": "https://rt-english.com/news/650824-houthis-saudi-energy-facilities-strikes/",
+      "bloc": "western",
+      "date": "2026-12-30",
+      "datetime": "2026-12-30T11:23:55Z",
+      "leaders": [],
+      "watch_terms": [
+        "oil refinery port"
+      ],
+      "dimensions": [
+        "survival",
+        "impulsivity",
+        "accountability"
+      ],
+      "variable_key": null,
+      "event_type": "infrastructure_attack",
+      "escalation": 3,
       "persian_only": false,
       "_from": "newsapi"
     },

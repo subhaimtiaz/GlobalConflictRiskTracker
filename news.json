@@ -1,5 +1,5 @@
 {
-  "ts": "2027-01-01T23:25:05.883Z",
+  "ts": "2027-01-02T05:27:55.207Z",
   "lookback_days": 7,
   "generated_by": "AGRA GitHub Action",
   "sources_used": {
@@ -10,9 +10,61 @@
   "live_variables": {
     "oilPrice": 90,
     "oilStress": 37,
-    "updatedAt": "2027-01-01T23:25:05.883Z"
+    "updatedAt": "2027-01-02T05:27:55.207Z"
   },
   "items": [
+    {
+      "headline": "Will the Iran war end in 2027? Why experts see a prolonged standoff",
+      "summary": "A June deal unraveled. The U.S. and Iran are at odds over sanctions and a naval blockade, and analysts differ on the prospects for a ceasefire in 2027",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2027/01/01/will-the-iran-war-end-in-2027.html",
+      "bloc": "western",
+      "date": "2027-01-01",
+      "datetime": "2027-01-01T05:01:01Z",
+      "leaders": [
+        "Mojtaba Khamenei",
+        "Donald J. Trump",
+        "Benjamin Netanyahu"
+      ],
+      "watch_terms": [
+        "Iran war ceasefire"
+      ],
+      "dimensions": [
+        "survival",
+        "impulsivity"
+      ],
+      "variable_key": "diplomaticChannels",
+      "event_type": "static_variable",
+      "escalation": 2,
+      "persian_only": false,
+      "_from": "newsapi"
+    },
+    {
+      "headline": "European leaders address war, economic challenges in New Year messages",
+      "summary": "From Ukraine to Italy, leaders call for greater security and reflect on the financial pressures facing households.",
+      "source": "Al Jazeera English",
+      "url": "https://www.aljazeera.com/news/2027/1/1/european-leaders-address-war-economic-challenges-in-new-year-messages",
+      "bloc": "regional",
+      "date": "2027-01-01",
+      "datetime": "2027-01-01T01:05:39Z",
+      "leaders": [
+        "Mojtaba Khamenei",
+        "Donald J. Trump",
+        "Benjamin Netanyahu"
+      ],
+      "watch_terms": [
+        "Iran war ceasefire"
+      ],
+      "dimensions": [
+        "survival",
+        "impulsivity"
+      ],
+      "variable_key": "diplomaticChannels",
+      "event_type": "static_variable",
+      "escalation": 2,
+      "persian_only": false,
+      "_from": "newsapi"
+    },
     {
       "headline": "From Iran to Cuba: How Trump expanded U.S. military interventions in 2026",
       "summary": "It has been a busy year for the U.S. military.",
@@ -66,53 +118,27 @@
       "_from": "newsapi"
     },
     {
-      "headline": "Peacekeeping mission ends on New Year’s Eve with terrorists still armed half a century later",
-      "summary": "Israel's military opposes any United Nations successor force in southern Lebanon, saying decades of international intervention failed to disarm Hezbollah.",
-      "source": "Fox News",
-      "url": "https://www.foxnews.com/world/peacekeeping-mission-ends-new-years-eve-terrorists-still-armed-half-century-later",
+      "headline": "Strait of Hormuz Latest: Iran Says 7 More Tankers Burned as Trump Weighs New Strikes and Oil Jumps Over 5%",
+      "summary": "Iran says seven more oil tankers caught fire in the Strait of Hormuz, while the US weighs possible strikes and renewed attacks push oil prices higher.",
+      "source": "Ibtimes.com.au",
+      "url": "https://www.ibtimes.com.au/iran-claims-more-tankers-hit-strait-hormuz-1882588",
       "bloc": "western",
-      "date": "2026-12-31",
-      "datetime": "2026-12-31T11:00:35Z",
+      "date": "2027-01-01",
+      "datetime": "2027-01-01T04:04:16Z",
       "leaders": [
         "Mojtaba Khamenei",
-        "Donald J. Trump",
-        "Benjamin Netanyahu"
+        "Mohammed bin Salman",
+        "Xi Jinping"
       ],
       "watch_terms": [
-        "Iran war ceasefire"
+        "Strait of Hormuz"
       ],
       "dimensions": [
         "survival",
         "impulsivity"
       ],
-      "variable_key": "diplomaticChannels",
-      "event_type": "static_variable",
-      "escalation": 2,
-      "persian_only": false,
-      "_from": "newsapi"
-    },
-    {
-      "headline": "Pentagon: Chinese firms helped Iran rebuild missiles, aided Houthis",
-      "summary": "Chinese companies reportedly helped Iran rebuild its missile capabilities and aided the Houthis, while Beijing's relations with Israel deteriorated.",
-      "source": "Israelnationalnews.com",
-      "url": "https://www.israelnationalnews.com/news/440025",
-      "bloc": "western",
-      "date": "2026-12-30",
-      "datetime": "2026-12-30T20:03:00Z",
-      "leaders": [
-        "Mojtaba Khamenei",
-        "Donald J. Trump",
-        "Benjamin Netanyahu"
-      ],
-      "watch_terms": [
-        "Iran war ceasefire"
-      ],
-      "dimensions": [
-        "survival",
-        "impulsivity"
-      ],
-      "variable_key": "diplomaticChannels",
-      "event_type": "static_variable",
+      "variable_key": null,
+      "event_type": "leader_watch_term",
       "escalation": 3,
       "persian_only": false,
       "_from": "newsapi"
@@ -218,32 +244,6 @@
       "variable_key": null,
       "event_type": "leader_watch_term",
       "escalation": 3,
-      "persian_only": false,
-      "_from": "newsapi"
-    },
-    {
-      "headline": "Strait of Hormuz Update: Tanker Hit Again and Sailor Killed as Trump Claims Total Control of Oil Route",
-      "summary": "A tanker was struck entering the Strait of Hormuz, according to UKMTO, as shipping traffic remains sharply reduced amid attacks, stalled US-Iran talks and rising regional tensions.",
-      "source": "Ibtimes.com.au",
-      "url": "https://www.ibtimes.com.au/another-tanker-struck-strait-hormuz-shipping-disruption-1882348",
-      "bloc": "western",
-      "date": "2026-12-30",
-      "datetime": "2026-12-30T06:23:47Z",
-      "leaders": [
-        "Mojtaba Khamenei",
-        "Mohammed bin Salman",
-        "Xi Jinping"
-      ],
-      "watch_terms": [
-        "Strait of Hormuz"
-      ],
-      "dimensions": [
-        "survival",
-        "impulsivity"
-      ],
-      "variable_key": null,
-      "event_type": "leader_watch_term",
-      "escalation": 4,
       "persian_only": false,
       "_from": "newsapi"
     },

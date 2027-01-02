@@ -1,65 +1,8 @@
 {
   "created": "2026-04-03T17:43:12.385Z",
-  "updated": "2027-01-01T23:24:00.663Z",
+  "updated": "2027-01-02T05:26:49.943Z",
   "retention_days": 30,
   "items": [
-    {
-      "headline": "Iran threatens Gulf oil exports as Trump says he’s not looking for a deal",
-      "summary": "Iran's parliament speaker warns of retaliation unless the US lifts its blockade of Iranian ports.",
-      "source": "Al Jazeera English",
-      "url": "https://www.aljazeera.com/news/2026/12/2/iran-threatens-gulf-oil-exports-as-trump-says-hes-not-looking-for-a-deal",
-      "bloc": "regional",
-      "date": "2026-12-02",
-      "datetime": "2026-12-02T04:44:15Z",
-      "leaders": [
-        "Mojtaba Khamenei",
-        "Mohammed bin Salman",
-        "Xi Jinping"
-      ],
-      "watch_terms": [
-        "Strait of Hormuz"
-      ],
-      "dimensions": [
-        "survival",
-        "impulsivity"
-      ],
-      "variable_key": null,
-      "event_type": "leader_watch_term",
-      "escalation": 3,
-      "persian_only": false,
-      "_from": "newsapi",
-      "first_seen": "2026-12-03T06:37:34.975Z",
-      "run_id": "2026-12-03T06:37"
-    },
-    {
-      "headline": "US no longer seeking agreement with Iran, wants end to war: Trump",
-      "summary": "The US president said Washington was pursuing a long-term resolution to the conflict, while adding that he would not object to a change in Iran's leadership",
-      "source": "Business Standard",
-      "url": "https://www.business-standard.com/world-news/us-no-longer-seeking-agreement-with-iran-wants-end-to-war-trump-126120200044_1.html",
-      "bloc": "western",
-      "date": "2026-12-02",
-      "datetime": "2026-12-02T04:18:58Z",
-      "leaders": [
-        "Kim Jong-un",
-        "Vladimir Putin",
-        "General Asim Munir"
-      ],
-      "watch_terms": [
-        "nuclear signalling threat"
-      ],
-      "dimensions": [
-        "impulsivity",
-        "survival",
-        "narcissism"
-      ],
-      "variable_key": "nuclearSignalling",
-      "event_type": "static_variable",
-      "escalation": 4,
-      "persian_only": false,
-      "_from": "newsapi",
-      "first_seen": "2026-12-03T06:37:34.976Z",
-      "run_id": "2026-12-03T06:37"
-    },
     {
       "headline": "Trump Draws the Line on Iran: Nuclear Weapons Must Be Stopped, but Regime Change Isn’t His Goal",
       "summary": "President Donald Trump said that his war effort with Iran is “funded” through January 2027, as he criticized congressional Democrats threatening to bring a halt to the conflict, which the commander in chief said would turn a “total win” into “a loss” [1]. In …",
@@ -83,117 +26,6 @@
       "variable_key": "diplomaticChannels",
       "event_type": "static_variable",
       "escalation": 4,
-      "persian_only": false,
-      "_from": "newsapi",
-      "first_seen": "2026-12-04T07:37:25.200Z",
-      "run_id": "2026-12-04T07:37"
-    },
-    {
-      "headline": "State Dept slams UN’s ‘anti-American rhetoric’ and calls Lebanon war crimes report biased against Israel",
-      "summary": "The U.S. State Department slams a UN report claiming reasonable grounds to believe Israel committed war crimes in Lebanon, calling it biased.",
-      "source": "Fox News",
-      "url": "https://www.foxnews.com/world/state-dept-slams-uns-anti-american-rhetoric-calls-lebanon-war-crimes-report-biased-against-israel",
-      "bloc": "western",
-      "date": "2026-12-02",
-      "datetime": "2026-12-02T16:03:03Z",
-      "leaders": [
-        "Mojtaba Khamenei",
-        "Donald J. Trump",
-        "Benjamin Netanyahu"
-      ],
-      "watch_terms": [
-        "Iran war ceasefire"
-      ],
-      "dimensions": [
-        "survival",
-        "impulsivity"
-      ],
-      "variable_key": "diplomaticChannels",
-      "event_type": "static_variable",
-      "escalation": 2,
-      "persian_only": false,
-      "_from": "newsapi",
-      "first_seen": "2026-12-04T07:37:25.200Z",
-      "run_id": "2026-12-04T07:37"
-    },
-    {
-      "headline": "Everyone can break the Middle East, but who can rebuild it?",
-      "summary": "The forces that broke the old regional order are also preventing a new one from emerging.",
-      "source": "Al Jazeera English",
-      "url": "https://www.aljazeera.com/opinions/2026/12/2/everyone-can-break-the-middle-east-but-who-can-rebuild-it",
-      "bloc": "regional",
-      "date": "2026-12-02",
-      "datetime": "2026-12-02T07:07:44Z",
-      "leaders": [
-        "Mojtaba Khamenei",
-        "Donald J. Trump",
-        "Benjamin Netanyahu"
-      ],
-      "watch_terms": [
-        "Iran war ceasefire"
-      ],
-      "dimensions": [
-        "survival",
-        "impulsivity"
-      ],
-      "variable_key": "diplomaticChannels",
-      "event_type": "static_variable",
-      "escalation": 2,
-      "persian_only": false,
-      "_from": "newsapi",
-      "first_seen": "2026-12-04T07:37:25.200Z",
-      "run_id": "2026-12-04T07:37"
-    },
-    {
-      "headline": "India deploys 20 warships to protect maritime trade",
-      "summary": "India has deployed 20 warships in the western Arabian Sea to protect maritime trade, escorting 33 vessels carrying oil and cargo worth over $1.7 billion",
-      "source": "Rt-english.com",
-      "url": "https://rt-english.com/india/649606-india-warships-hormuz-security/",
-      "bloc": "western",
-      "date": "2026-12-02",
-      "datetime": "2026-12-02T11:54:16Z",
-      "leaders": [
-        "Mojtaba Khamenei",
-        "Mohammed bin Salman",
-        "Xi Jinping"
-      ],
-      "watch_terms": [
-        "Strait of Hormuz"
-      ],
-      "dimensions": [
-        "survival",
-        "impulsivity"
-      ],
-      "variable_key": null,
-      "event_type": "leader_watch_term",
-      "escalation": 3,
-      "persian_only": false,
-      "_from": "newsapi",
-      "first_seen": "2026-12-04T07:37:25.200Z",
-      "run_id": "2026-12-04T07:37"
-    },
-    {
-      "headline": "Why AI Is Artificial Idiocy",
-      "summary": "Nadezhda Azhgikhina\n\n\n\nAn interview with Grigory Yavlinsky.\r\n\n\r\n\n\nThe post Why AI Is Artificial Idiocy appeared first on The Nation.",
-      "source": "Thenation.com",
-      "url": "https://www.thenation.com/article/world/russian-opposition-yabloko-ukraine-ceasefire/",
-      "bloc": "western",
-      "date": "2026-12-02",
-      "datetime": "2026-12-02T10:00:00Z",
-      "leaders": [
-        "Vladimir Putin",
-        "Donald J. Trump"
-      ],
-      "watch_terms": [
-        "arms control New"
-      ],
-      "dimensions": [
-        "accountability",
-        "values"
-      ],
-      "variable_key": "armsControlArchitecture",
-      "event_type": "static_variable",
-      "escalation": 2,
       "persian_only": false,
       "_from": "newsapi",
       "first_seen": "2026-12-04T07:37:25.200Z",
@@ -5727,7 +5559,91 @@
       "_from": "newsapi",
       "first_seen": "2027-01-01T23:24:00.663Z",
       "run_id": "2027-01-01T23:24"
+    },
+    {
+      "headline": "Will the Iran war end in 2027? Why experts see a prolonged standoff",
+      "summary": "A June deal unraveled. The U.S. and Iran are at odds over sanctions and a naval blockade, and analysts differ on the prospects for a ceasefire in 2027",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2027/01/01/will-the-iran-war-end-in-2027.html",
+      "bloc": "western",
+      "date": "2027-01-01",
+      "datetime": "2027-01-01T05:01:01Z",
+      "leaders": [
+        "Mojtaba Khamenei",
+        "Donald J. Trump",
+        "Benjamin Netanyahu"
+      ],
+      "watch_terms": [
+        "Iran war ceasefire"
+      ],
+      "dimensions": [
+        "survival",
+        "impulsivity"
+      ],
+      "variable_key": "diplomaticChannels",
+      "event_type": "static_variable",
+      "escalation": 2,
+      "persian_only": false,
+      "_from": "newsapi",
+      "first_seen": "2027-01-02T05:26:49.943Z",
+      "run_id": "2027-01-02T05:26"
+    },
+    {
+      "headline": "European leaders address war, economic challenges in New Year messages",
+      "summary": "From Ukraine to Italy, leaders call for greater security and reflect on the financial pressures facing households.",
+      "source": "Al Jazeera English",
+      "url": "https://www.aljazeera.com/news/2027/1/1/european-leaders-address-war-economic-challenges-in-new-year-messages",
+      "bloc": "regional",
+      "date": "2027-01-01",
+      "datetime": "2027-01-01T01:05:39Z",
+      "leaders": [
+        "Mojtaba Khamenei",
+        "Donald J. Trump",
+        "Benjamin Netanyahu"
+      ],
+      "watch_terms": [
+        "Iran war ceasefire"
+      ],
+      "dimensions": [
+        "survival",
+        "impulsivity"
+      ],
+      "variable_key": "diplomaticChannels",
+      "event_type": "static_variable",
+      "escalation": 2,
+      "persian_only": false,
+      "_from": "newsapi",
+      "first_seen": "2027-01-02T05:26:49.943Z",
+      "run_id": "2027-01-02T05:26"
+    },
+    {
+      "headline": "Strait of Hormuz Latest: Iran Says 7 More Tankers Burned as Trump Weighs New Strikes and Oil Jumps Over 5%",
+      "summary": "Iran says seven more oil tankers caught fire in the Strait of Hormuz, while the US weighs possible strikes and renewed attacks push oil prices higher.",
+      "source": "Ibtimes.com.au",
+      "url": "https://www.ibtimes.com.au/iran-claims-more-tankers-hit-strait-hormuz-1882588",
+      "bloc": "western",
+      "date": "2027-01-01",
+      "datetime": "2027-01-01T04:04:16Z",
+      "leaders": [
+        "Mojtaba Khamenei",
+        "Mohammed bin Salman",
+        "Xi Jinping"
+      ],
+      "watch_terms": [
+        "Strait of Hormuz"
+      ],
+      "dimensions": [
+        "survival",
+        "impulsivity"
+      ],
+      "variable_key": null,
+      "event_type": "leader_watch_term",
+      "escalation": 3,
+      "persian_only": false,
+      "_from": "newsapi",
+      "first_seen": "2027-01-02T05:26:49.943Z",
+      "run_id": "2027-01-02T05:26"
     }
   ],
-  "total_items_ever": 4227
+  "total_items_ever": 4230
 }
